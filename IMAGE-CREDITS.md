@@ -1,0 +1,542 @@
+# Image credits
+
+All photos from Wikimedia Commons under free licences (PD / CC0 / CC BY / CC BY-SA).
+
+- Toyota Corolla (canada) exterior: AnalyserOP — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024_Toyota_Corolla_LE.jpg
+- Toyota Corolla (canada) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:TOYOTA_COROLLA_SEDAN_HYBRID_(E210)_CHINA_SPECIFICATION_INTERIOR.jpg
+- Toyota RAV4 (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:23_Toyota_RAV4_Prime_XSE.jpg
+- Toyota RAV4 (canada) interior: Alistair Fernandez — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Toyota_RAV4_2019_(XA50)_CUV_Interior.jpg
+- Toyota Camry (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Toyota_Camry_LE,_front_left,_05-24-2025.jpg
+- Toyota Camry (canada) interior: オーバードライブ83 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Toyota_Camry_2.5_Hybrid_AXVH71R_interior_(20211117).jpg
+- Honda Civic (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FE,FL)_China_(12).jpg
+- Honda Civic (canada) interior: オーバードライブ83 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Honda_Civic_RS_1.5_FE1_interior_(20211117).jpg
+- Honda CR-V (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_CR-V_EX-L_AWD,_front_right,_11-13-2022.jpg
+- Honda CR-V (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_CR-V_interior.jpg
+- Honda Accord (canada) exterior: LuvsMG481 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_2.0_front.jpg
+- Honda Accord (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_interior.jpg
+- Hyundai Elantra (canada) exterior: Bull-Doser — Public domain — https://commons.wikimedia.org/wiki/File:2024_Hyundai_Elantra_N_Line_au_SIAM_2024.jpg
+- Hyundai Elantra (canada) interior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Elantra_1.6_Premium_black_interior_view_in_Brunei.jpg
+- Hyundai Kona (canada) exterior: LuvsMG481 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Hyundai_Kona_Elite_Hybrid_front.jpg
+- Hyundai Kona (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Kona_Modern_SX2_Black_One-tone_(1).jpg
+- Hyundai Tucson (canada) exterior: Charles — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2025_Hyundai_Tucson_XRT_(United_States)_front_view.jpg
+- Hyundai Tucson (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_NX4_1.6_GLS_HEV_-_interior_view.jpg
+- Hyundai IONIQ 5 (canada) exterior: Harvey Bold — CC0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Ioniq_5_Premium_EV_-_54kWh_(170PS)_Electric_-_Silver_-_02-2025,_Front.jpg
+- Hyundai IONIQ 5 (canada) interior: Kalmarle — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg
+- Kia K4 (canada) exterior: Charles — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2025_Kia_K4_4DR_GT_Line_(United_States)_front_view_03.jpg
+- Kia K4 (canada) interior: YouTube – View/save archived versions on archive.org — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2025_Kia_K4_4DR_GT_Line_(United_States)_interior.png
+- Kia Sportage (canada) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Kia_Sportage_(NQ5)_in_White,_front_left.jpg
+- Kia Sportage (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_Sportage_Signature_NQ5_PE_Black_(1).jpg
+- Kia EV6 (canada) exterior: Corqe — CC0 — https://commons.wikimedia.org/wiki/File:2023_Denver_Auto_Show_Kia_EV6_front.jpg
+- Kia EV6 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_EV6_GT-Line_interior.jpg
+- Mazda Mazda3 (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MAZDA3_SEDAN_(BP)_China_(3).jpg
+- Mazda Mazda3 (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Mazda3_GT_Sport_2.0_Interior.jpg
+- Mazda CX-5 (canada) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mazda_CX-5_2.0_Sport_in_Sport_Red_Crystal,_06-09-2024.jpg
+- Mazda CX-5 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Mazda_CX-5_2.5_AWD_Turbo_interior.jpg
+- Ford F-150 (canada) exterior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024_Ford_F-150_King_Ranch_front_view.jpg
+- Ford F-150 (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_interior.jpg
+- Ford Maverick (canada) exterior: Mr.choppers — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_Area_51_(front_right).jpg
+- Ford Maverick (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_interior.jpg
+- Subaru Crosstrek (canada) exterior: Charles from Port Chester, New York — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Subaru_Crosstrek_Sport_(2024)_(53624455535).jpg
+- Subaru Crosstrek (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Subaru_Crosstrek_GU_2.0_e-Boxer_MHEV_interior.jpg
+- Tesla Model 3 (canada) exterior: Chanokchon — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Tesla_Model_3_Highland_Long_Range_AWD.jpg
+- Tesla Model 3 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tesla_Model_3_RWD_Facelift_-_interior_view.jpg
+- Tesla Model Y (canada) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Dual_Motor_First_Edition_Juniper_Quicksilver_(1).jpg
+- Tesla Model Y (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_2025_interior.jpg
+- Volkswagen Tiguan (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_(North_America)_DSC_0548.jpg
+- Volkswagen Tiguan (canada) interior: Tokumeigakarinoaoshima — CC0 — https://commons.wikimedia.org/wiki/File:Volkswagen_TIGUAN_eTSI_R-Line_(3AA-CT15)_interior.jpg
+- Nissan Rogue (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Nissan_Rogue_SV_Moonroof_in_Gun_Metallic,_front_right,_2026-06-14.jpg
+- Nissan Rogue (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Nissan_Rogue_interior.jpg
+- Acura Integra (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Acura_Integra_A-Spec,_front_12.29.22.jpg
+- Acura Integra (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Acura_Integra_interior.jpg
+- Acura RDX (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Acura_RDX_A-Spec_in_Modern_Steel_Metallic,_Front_Right,_09-27-2022.jpg
+- Acura RDX (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Acura_RDX_interior.jpg
+- Audi A4 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A6816.jpg
+- Audi A4 (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Audi_A4_S_Line_40_TDi_Quattro_S-Tronic_facelift_2.0_Interior.jpg
+- Audi Q5 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_Q5_GU_DSC_8460.jpg
+- Audi Q5 (canada) interior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_Q5_GU_DSC_8377.jpg
+- BMW 3 Series (canada) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G20_LCI_330e_M_Sport_M_Portimao_Blue_Metallic_(3).jpg
+- BMW 3 Series (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G20_LCI_Sensatec_Perforated_Cognac_(1).jpg
+- BMW X3 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G45_20_DSC_7119.jpg
+- BMW X3 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_X3_G45_xDrive30e_PHEV_M_Sport_Package_Dune_Grey_Metallic_03.jpg
+- Mercedes-Benz C-Class (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
+- Mercedes-Benz C-Class (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_220d_4MATIC_All-Terrain_(X206)_interior.jpg
+- Mercedes-Benz GLC (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X254_1X7A6345.jpg
+- Mercedes-Benz GLC (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_220d_4MATIC_(X254)_interior.jpg
+- Lexus ES (canada) exterior: Ohcock — CC0 — https://commons.wikimedia.org/wiki/File:Lexus-ES-2026.jpg
+- Lexus ES (canada) interior: Aos.1905 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Interior_of_Lexus_ES_350e_at_Grand_Front_Osaka.jpg
+- Lexus RX (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lexus_RX_450h%2B_(AALH16)_1X7A7074.jpg
+- Lexus RX (canada) interior: Szeremeta — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Lexus_RX_450h%2B_Interior.jpg
+- Volvo XC60 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volvo_XC60_(SPA)_FL_1X7A0185.jpg
+- Volvo XC60 (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Volvo_XC60_interior.jpg
+- Toyota Sienna (canada) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0_Toyota_Sienna_(XL40)_1.jpg
+- Toyota Sienna (canada) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:TOYOTA_GRANVIA_(XL40)_(TOYOTA_SIENNA_(XL40))_INTERIOR.jpg
+- Honda Odyssey (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_Touring_3.5L,_front_8.18.19.jpg
+- Honda Odyssey (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_Odyssey_interior.jpg
+- Kia Carnival (canada) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0_Kia_Carnival_(KA4).jpg
+- Kia Carnival (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_Carnival_KA4_1.6_SX%2B_Turbo_Hybrid_-_interior_view.jpg
+- Toyota Grand Highlander (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Toyota_Grand_Highlander_XLE_AWD_in_Blueprint,_Front_Right,_09-10-2023.jpg
+- Toyota Grand Highlander (canada) interior: Euro1212 — CC0 — https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%BE%D0%BD_Toyota_Grand_Highlander.png
+- Honda Pilot (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_Pilot_Touring_in_Crystal_Black_Pearl,_Front_Left,_04-07-2023.jpg
+- Honda Pilot (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_Pilot_interior.jpg
+- Kia Telluride (canada) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0_Kia_Telluride_1.jpg
+- Kia Telluride (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Kia_Telluride_interior.jpg
+- Hyundai Palisade (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:26_Hyundai_Palisade_Calligraphy.jpg
+- Hyundai Palisade (canada) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HYUNDAI_PALISADE_INTERIOR.jpg
+- Chevrolet Tahoe (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Tahoe_High_Country,_front_12.24.20.jpg
+- Chevrolet Tahoe (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tahoe_interior.jpg
+- Ford Mustang (canada) exterior: Crisco 1492 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Ford_Mustang_GT,_Kingsville,_Ontario,_2025-06-29.jpg
+- Ford Mustang (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ford_Mustang_S650_5.0_GT_interior.jpg
+- Chevrolet Corvette (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IMG_2537.jpg
+- Chevrolet Corvette (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MIAS_2024_-_2024_Chevrolet_Corvette_C8_6.2_LT2_V8_interior.jpg
+- Chevrolet Suburban (canada) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Suburban_5.3_Z71_V8,_front_left,_06-21-2024.jpg
+- Chevrolet Suburban (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MIAS_2024_-_2024_Chevrolet_Suburban_5.3_Z71_V8_(interior).jpg
+- Cadillac Escalade (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Cadillac_Escalade_Premium_Luxury,_front_3.7.22.jpg
+- Cadillac Escalade (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cadillac_Escalade_Premium_Luxury_Platinum_GMTT1UL_FL_Jet_Black_(1).jpg
+- Infiniti QX80 (canada) exterior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:Infiniti_QX80_Autograph.jpg
+- Infiniti QX80 (canada) interior: Charles — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2025_Infiniti_QX80_(United_States)_interior.jpg
+- Infiniti QX60 (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Infiniti_QX60_Luxe,_front_6.11.22.jpg
+- Infiniti QX60 (canada) interior: Kazyakuruma — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51),_2021,_instrument_panel.jpg
+- Toyota Highlander (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Highlander_Hybrid_(XU70)_1X7A6356.jpg
+- Toyota Highlander (canada) interior: Nissangeniss — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Highlander_2025_interior.jpg
+- Hyundai Santa Fe (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_(MX5)_IMG_5295.jpg
+- Hyundai Santa Fe (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe_MX5_1.6T_Calligraphy_HEV_-_interior_view.jpg
+- Kia Sorento (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Kia_Sorento_(MQ4)_Ditzingen_Mobil_IMG_9803.jpg
+- Kia Sorento (canada) interior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Kia_Sorento_AWD_white_interior_view_in_Brunei.jpg
+- Kia EV9 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_EV9_GT-Line_1X7A1984.jpg
+- Kia EV9 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_EV9_GT-Line_-_interior_view.jpg
+- Mazda CX-90 (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-90_Mild_Hybrid_Inline_6_Turbo_GS-L_AWD_in_Deep_Crystal_Blue_Mica,_Front_Left,_09-10-2023.jpg
+- Mazda CX-90 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mazda_CX-90_3.3_e-Skyactiv-G_AWD_HEV_Turbo_Exclusive_2024_(interior).jpg
+- Ford Explorer (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Ford_Explorer_ST-Line,_front_8.21.25.jpg
+- Ford Explorer (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_Explorer_interior.jpg
+- Ford Expedition (canada) exterior: Bull-Doser — Public domain — https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg
+- Chevrolet Silverado 1500 (canada) exterior: TaurusEmerald — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Silverado_1500_RST_Las_Vegas_Fall_2025.jpg
+- Chevrolet Silverado 1500 (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Silverado_facelift_interior.jpg
+- Chevrolet Traverse (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Traverse_RS_in_Mosaic_Black_Metallic,_front_right,_2024-11-14.jpg
+- Nissan Pathfinder (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:24_Nissan_Pathfinder_Rock_Creek.jpg
+- Nissan Pathfinder (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Nissan_Pathfinder_interior.jpg
+- Subaru Ascent (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:23_Subaru_Ascent_Touring.jpg
+- Subaru Ascent (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MIAS_2024_-_2024_Subaru_Evoltis_2.4_Touring_Eyesight_(interior).jpg
+- Volkswagen Atlas (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Atlas_Execline_in_Oryx_White_Pearl,_Front_Right,_10-01-2023.jpg
+- GMC Yukon (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:25_GMC_Yukon_AT4_Ultimate.jpg
+- GMC Yukon (canada) interior: Mr.choppers — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:2021_GMC_Yukon_Denali,_dashboard.jpg
+- GMC Sierra 1500 (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:23_GMC_Sierra_1500_Denali_Ultimate_(3).jpg
+- GMC Sierra 1500 (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:GMC_Sierra_Denali_GMTT1XX_Atomsphere_Brownstone_(1).jpg
+- GMC Acadia (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:24_GMC_Acadia_Denali.jpg
+- GMC Acadia (canada) interior: Deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_GMC_Acadia_Denali_interior.jpg
+- Jeep Wrangler (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:26_Jeep_Wrangler_Unlimited_Rubicon.jpg
+- Jeep Wrangler (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024_Jeep_Wrangler_Unlimited_interior.jpg
+- Porsche Macan (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Porsche_Macan_GTS_Auto_Zuerich_2021_IMG_0044.jpg
+- Porsche Macan (canada) interior: Kapursanjay — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Macan_Interior.jpg
+- Mitsubishi Outlander (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Outlander_SE_S-AWC,_07-29-2022.jpg
+- Mitsubishi Outlander (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_Outlander_interior.jpg
+- Mitsubishi Outlander PHEV (canada) exterior: Mr.choppers — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_Outlander_PHEV_SEL_in_Jet_Black_Mica,_front_left_(NYC).jpg
+- Mitsubishi Outlander PHEV (canada) interior: Daniel Przygoda — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mitsubishi-outlander-2024-armarturenbrett.jpg
+- Mitsubishi Eclipse Cross (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mitsubishi_Eclipse_Cross_PHEV_1X7A6477.jpg
+- Mitsubishi Eclipse Cross (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_Eclipse_Cross_interior.jpg
+- Mitsubishi RVR (canada) exterior: Jengtingchen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mitsubishi_ASX_third_facelift_001.jpg
+- Mitsubishi RVR (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Outlander_Sport_interior.jpg
+- Buick Envista (canada) exterior: Rtu718629 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Buick_Envista_GS_01_--_2022-12-16.jpg
+- Buick Envista (canada) interior: Deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Buick_Envista_interior.jpg
+- Buick Encore GX (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Buick_Encore_GX_Avenir_AWD,_front_left,_10-29-2023.jpg
+- Buick Encore GX (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Buick_Encore_GX_interior.jpg
+- Buick Envision (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:24_Buick_Envision_Avenir.jpg
+- Buick Envision (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Buick_Envision_interior.jpg
+- Buick Enclave (canada) exterior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Buick_Enclave_front_view.jpg
+- Buick Enclave (canada) interior: Deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Buick_Enclave_interior.jpg
+- Chrysler Pacifica (canada) exterior: Christopher Ziemnowicz (CZmarlin) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Chrysler_Pacifica_white_1of2.jpg
+- Chrysler Pacifica (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Chrysler_Pacifica_interior.jpg
+- Dodge Durango (canada) exterior: Calreyn88 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dodge_Durango_SRT_Hellcat.jpg
+- Dodge Durango (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Dodge_Durango_interior.jpg
+- Dodge Hornet (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Dodge_Hornet_GT,_front_right,_08-05-2023.jpg
+- Dodge Hornet (canada) interior: Deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Dodge_Hornet_interior.jpg
+- Ram 1500 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ram_1500_Rebel_(DT)_IMG_5357.jpg
+- Ram 1500 (canada) interior: Y.Leclercq — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ram_1500_Limited_(2022).jpg
+- Genesis G70 (canada) exterior: OWS Photography — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_G70_(IK)_Washington_DC_Metro_Area,_USA.jpg
+- Genesis G70 (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_G70_IK_PE2_SDS_II_Obsidian_Black_Monotone_(1).jpg
+- Genesis G80 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_G80_(RG3)_IAA_2021_1X7A0161.jpg
+- Genesis G80 (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_G80_RG3_PE_SDS_I_Ash_Gray_Vanilla_Beige_Two-tone_(1).jpg
+- Genesis GV60 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_GV60_1X7A5753.jpg
+- Genesis GV60 (canada) interior: Treeinkr — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Interior_%E2%80%93_Seoul_Mobility_Show_2025_(01).jpg
+- Genesis GV70 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_GV70_1X7A5740.jpg
+- Genesis GV70 (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_GV70_Sport_JK1_PE_SDS_I_Obsidian_Black_Mono-tone_(3).jpg
+- Genesis GV80 (canada) exterior: JustAnotherCarDesigner — CC0 — https://commons.wikimedia.org/wiki/File:Genesis_GV80_facelift_001.jpg
+- Genesis GV80 (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Genesis_GV80_JX1_PE_SD_Smoky_Green_Vanilla_Beige_Two-tone_(5).jpg
+- Lincoln Corsair (canada) exterior: SkyHigh757 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Lincoln_Corsair_Reserve_III.jpg
+- Lincoln Corsair (canada) interior: Charles from Port Chester, New York — CC0 — https://commons.wikimedia.org/wiki/File:Lincoln_Corsair_Grand_Touring_(2026)_(55211478646).jpg
+- Lincoln Nautilus (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:24_Lincoln_Nautilus_Black_Label.jpg
+- Lincoln Nautilus (canada) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LINCOLN_NAUTILUS_(CDX707)_CHINA_VERSION_INTERIOR.jpg
+- Lincoln Aviator (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LINCOLN_AVIATOR_(U611)_China_(2).jpg
+- Lincoln Aviator (canada) interior: Euro1212 — CC0 — https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%BE%D0%BD_Lincoln_Aviator_(U611).jpg
+- Lincoln Navigator (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Lincoln_Navigator,_front_5.16.25.jpg
+- Lincoln Navigator (canada) interior: Baron Maddock — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Lincoln_Navigator_dashboard.jpg
+- Land Rover Defender (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_90_(L663)_IMG_9441.jpg
+- Land Rover Defender (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Defender_interior.jpg
+- Land Rover Discovery (canada) exterior: Matti Blume — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_5,_IAA_2017,_Frankfurt_(1Y7A3088).jpg
+- Land Rover Discovery (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Land_Rover_Discovery_HSE_SDV6_Interior.jpg
+- Land Rover Range Rover (canada) exterior: OWS Photography — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Range_Rover_(L460)_Washington_DC_Metro_Area,_USA_(8).jpg
+- Land Rover Range Rover (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Autobiography_L460_Deep_Garnet_(1).jpg
+- Land Rover Range Rover Sport (canada) exterior: Calreyn88 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Range_Rover_Sport_Dynamic_SE_PHEV.jpg
+- Land Rover Range Rover Velar (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Land_Rover_Range_Rover_Velar_front_3.17.18.jpg
+- Land Rover Range Rover Velar (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Land_Rover_Range_Rover_Velar_interior.jpg
+- Land Rover Range Rover Evoque (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Range_Rover_Evoque_(L551)_IMG_3588.jpg
+- Land Rover Range Rover Evoque (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_D180_SE_Interior.jpg
+- Mini Cooper (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mini_Hatch_(F66)_IMG_8765.jpg
+- Mini Cooper (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Mini_Cooper_S_Electric_Favoured_interior.jpg
+- Mini Countryman (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_SE_IAA_2023_1X7A0735.jpg
+- Mini Countryman (canada) interior: Tokumeigakarinoaoshima — CC0 — https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_S_ALL4_(3BA-22GA20)_interior.jpg
+- Alfa Romeo Tonale (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Tonale_1X7A0309.jpg
+- Alfa Romeo Tonale (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Tonale_PLUG-IN_HYBRID_Q4_VELOCE_(3LA-AV113_0001)_interior.jpg
+- Alfa Romeo Giulia (canada) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_952_Veloce_Banchise_White_01.jpg
+- Alfa Romeo Giulia (canada) interior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:2025_Alfa_Romeo_Giulia_Sprint_interior.jpg
+- Alfa Romeo Stelvio (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Stelvio_(2023)_1X7A1915.jpg
+- Alfa Romeo Stelvio (canada) interior: Jjamieallen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Stelvio_Interior.jpg
+- Polestar 3 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Polestar_3_Auto_Zuerich_2023_1X7A1307.jpg
+- Polestar 3 (canada) interior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Polestar_3_IAA_2023_1X7A0703.jpg
+- Polestar 4 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Polestar_4_Auto_Zuerich_2024_DSC_6364.jpg
+- Polestar 4 (canada) interior: JustAnotherCarDesigner — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Polestar_4_010.jpg
+- VinFast VF 8 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:VinFast_VF_8_DSC_8470.jpg
+- VinFast VF 8 (canada) interior: Meiko — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Interior_of_VinFast_VF8_car.jpg
+- VinFast VF 9 (canada) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MIAS_2025_-_VinFast_VF_9_01.jpg
+- VinFast VF 9 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MIAS_2025_-_VinFast_VF_9_03.jpg
+- Rivian R1T (canada) exterior: Photo by Rivian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rivian-r1t-2021.jpg
+- Rivian R1S (canada) exterior: Mliu92 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Rivian_R1S_at_Hillsdale_Shopping_Center.jpg
+- Rivian R1S (canada) interior: Oleg Yunakov — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rivian_R1S_-_6.jpg
+- Lucid Air (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lucid_Air_IAA_2023_1X7A0548.jpg
+- Lucid Air (canada) interior: Flying dumplings — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lucid_Air_fresh_off_the_lot_%28driver%27s_seat%29.jpg
+- Lucid Gravity (canada) exterior: Matti Blume — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0054-3-RR).jpg
+- Lucid Gravity (canada) interior: Premeditated — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Insude_Lucid_Gravity_at_Lucid_Studio_Oslo.jpg
+- Maserati Grecale (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Maserati_Grecale_GT_1X7A6371.jpg
+- Fiat 500e (canada) exterior: AuHaidhausen — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Fiat_500e_in_M%C3%BCnchen.jpg
+- Fiat 500e (canada) interior: Oleg Yunakov — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_FIAT_500e_%28interior%29.jpg
+- Mazda CX-70 (canada) exterior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:Mazda_CX-70_3.3_Turbo_S_Premium.jpg
+- Mazda CX-70 (canada) interior: Pixelatedfacealex — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:MazdaCX-70Interior.jpg
+- Mazda CX-30 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mazda_CX-30_IMG_3760.jpg
+- Mazda CX-30 (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Mazda_CX-30_Interior.jpg
+- Mazda CX-50 (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mazda_CX-50_GT_in_Zircon_Sand_Metallic,_Front_Left,_06-18-2022.jpg
+- Mazda MX-5 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mazda_MX-5_(ND)_1X7A7471.jpg
+- Mazda MX-5 (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2017_Mazda_MX-5_RF_Interior.jpg
+- Ford Escape (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Ford_Escape_Plug-In_Hybrid,_front_NYIAS_2023.jpg
+- Ford Escape (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_Escape_interior.jpg
+- Ford Bronco (canada) exterior: SsmIntrigue — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Ford_Bronco_Big_Bend,_Front_Left,_07-11-2021.jpg
+- Ford Bronco (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_interior.jpg
+- Ford Bronco Sport (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ford_Bronco_Sport_Badlands_1X7A0168.jpg
+- Ford Bronco Sport (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_Sport_interior.jpg
+- Ford Ranger (canada) exterior: Just a Man — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024_Ford_Ranger_V6_Limited_(Argentina),_front_side.jpg
+- Ford Ranger (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024_Ford_Ranger_interior.jpg
+- Ford Mustang Mach-E (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_IAA_2021_1X7A0236.jpg
+- Ford Mustang Mach-E (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E_Standard_Range_Interior.jpg
+- Chevrolet Trax (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Trax_2RS,_front_left,_12-10-2023.jpg
+- Chevrolet Equinox (canada) exterior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Equinox_front_view.jpg
+- Chevrolet Equinox (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Equinox_interior.jpg
+- Chevrolet Equinox EV (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Equinox_EV_2LT_in_Summit_White,_front_right,_2024-06-30.jpg
+- Chevrolet Equinox EV (canada) interior: Booredatwork.com — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Equinox_EV_AWD_(United_States)_interior.png
+- Chevrolet Blazer EV (canada) exterior: Mliu92 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chevrolet_Blazer_EV_(LT,_Riptide_Blue)_-_front_quarter_left.jpg
+- Chevrolet Blazer EV (canada) interior: Booredatwork.com — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Blazer_EV_SS_(United_States)_interior.png
+- Chevrolet Colorado (canada) exterior: Bull-Doser — Public domain — https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Colorado_Z71_Crew_Cab.jpg
+- GMC Terrain (canada) exterior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_GMC_Terrain_front_view.jpg
+- GMC Terrain (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_GMC_Terrain_interior.jpg
+- GMC Canyon (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_GMC_Canyon_AT4,_front_8.26.23.jpg
+- GMC Canyon (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_GMC_Canyon_Denali_interior.jpg
+- Honda HR-V (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_HR-V_LX_AWD,_front_right,_11-13-2022.jpg
+- Honda HR-V (canada) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HONDA_HR-V_(THIRD_GENERATION,_CHINA)_INTERIOR.jpg
+- Honda Passport (canada) exterior: Aos.1905 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_Passport_TrailSport_Elite_(front_three-quarter_view1)_at_Osaka_Auto_Messe_2026.jpg
+- Honda Passport (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Honda_Passport_interior.jpg
+- Honda Ridgeline (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:22_Honda_Ridgeline_Black_Edition.jpg
+- Honda Ridgeline (canada) interior: Dogs 2C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL-E_Interior-Dash.jpg
+- Nissan Kicks (canada) exterior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:2026_Nissan_Kicks_X.jpg
+- Nissan Kicks (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_interior.jpg
+- Nissan Sentra (canada) exterior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Nissan_Sentra_front_view.jpg
+- Nissan Sentra (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Nissan_Sentra_interior.jpg
+- Nissan Murano (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:25_Nissan_Murano_Platinum.jpg
+- Nissan Murano (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_Nissan_Murano_interior.jpg
+- Nissan Armada (canada) exterior: OWS Photography — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Nissan_Armada_(Y63)_Washington_DC_Metro_Area,_USA.jpg
+- Nissan Armada (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Nissan_Armada_interior.jpg
+- Nissan Frontier (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nissan_Frontier_(D41)_Pro-4X_Automesse_Ludwigsburg_2022_1X7A5885.jpg
+- Nissan Frontier (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Nissan_Frontier_interior.jpg
+- Nissan Ariya (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nissan_Ariya_1X7A1793.jpg
+- Nissan Ariya (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B6_(ZAA-FE0)_interior.jpg
+- Infiniti QX50 (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:INFINITI_QX50_(J55)_China.jpg
+- Hyundai Sonata (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Hyundai_Sonata_SEL,_front_right,_07-22-2024.jpg
+- Hyundai IONIQ 6 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_1X7A7083.jpg
+- Hyundai Venue (canada) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Venue_QX1_1.6_GLS_Ecotronic_Gray_Pearl_01.jpg
+- Hyundai Venue (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_Venue_QX1_1.6_GLS_interior.jpg
+- Hyundai Santa Cruz (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:25_Hyundai_Santa_Cruz_Limited.jpg
+- Kia Niro (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_Niro_(SG2)_HEV_IMG_8250.jpg
+- Kia Seltos (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_Seltos_IMG_9125.jpg
+- Subaru Forester (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8809.jpg
+- Subaru Outback (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_Wilderness,_front_left,_05-24-2026.jpg
+- Subaru Outback (canada) interior: Baron Maddock — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_dashboard.jpg
+- Subaru Impreza (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Subaru_Impreza_Base,_front_right,_03-02-2024.jpg
+- Subaru WRX (canada) exterior: MercurySable99 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Subaru_WRX,_front_right,_06-19-2023.jpg
+- Toyota Corolla Cross (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Toyota_Corolla_Cross_L_FWD,_Front_Left,_11-21-2021.jpg
+- Toyota Corolla Cross (canada) interior: Nissangeniss — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_2026_interior.jpg
+- Toyota Prius (canada) exterior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg
+- Toyota Prius (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_Z_(6AA-MXWH60-AHXHB)_interior.jpg
+- Toyota Tacoma (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_TRD_Off_Road_(N400)_IMG_9727.jpg
+- Toyota Tacoma (canada) interior: Deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Toyota_Tacoma_TRD_Sport_interior.jpg
+- Toyota Tundra (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:22_Toyota_Tundra_Limited.jpg
+- Toyota 4Runner (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:25_Toyota_4Runner_TRD_Sport_LA.jpg
+- Toyota Land Cruiser (canada) exterior: Charles — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_(United_States)_front_view.jpg
+- Toyota Land Cruiser (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_LAND_CRUISER_VX_(3BA-TRJ250W-GZTTK)_interior.jpg
+- Toyota Sequoia (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:23_Toyota_Sequoia_Capstone.jpg
+- Toyota Sequoia (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024_Toyota_Sequoia_interior.jpg
+- Toyota bZ4X (canada) exterior: Matti Blume — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_bZ4X,_Auto_2024,_Zurich_(PANA0765).jpg
+- Toyota bZ4X (canada) interior: Mariordo (Mario Roberto Durán Ortiz) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg
+- Volkswagen Jetta (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Volkswagen_Jetta_VII_DSC_7405.jpg
+- Volkswagen Golf (canada) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_GTI_Mk8_Dolphin_Gray_Metallic_(1).jpg
+- Volkswagen Golf (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Golf_GTI_interior.jpg
+- Volkswagen Taos (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Volkswagen_Taos_DSC_9371.jpg
+- Volkswagen Atlas Cross Sport (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ATLAS_CROSS_SPORT_TERAMONT_X_China_(4).jpg
+- Volkswagen Atlas Cross Sport (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Atlas_Cross_Sport_interior.jpg
+- Volkswagen ID.4 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_1X7A0360.jpg
+- Volkswagen ID.4 (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:The_interior_of_Volkswagen_ID.4.jpg
+- Volkswagen ID. Buzz (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_1X7A6256.jpg
+- Volkswagen ID. Buzz (canada) interior: AutobildEs — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_interior.jpg
+- Jeep Compass (canada) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0_Jeep_Compass_(MP)_1.jpg
+- Jeep Compass (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Jeep_Compass_interior.jpg
+- Jeep Grand Cherokee (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_(WL)_IMG_7791.jpg
+- Jeep Cherokee (canada) exterior: Mr.choppers — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2026_Jeep_Cherokee_Laredo_in_Bright_White,_front_left.jpg
+- Jeep Cherokee (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Jeep_Cherokee_interior.jpg
+- Jeep Gladiator (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_(JT),_front_6.6.20.jpg
+- Jeep Gladiator (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Jeep_Gladiator_interior.jpg
+- Acura MDX (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Acura_MDX_Technology,_front_7.2.22.jpg
+- Acura MDX (canada) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2018_Acura_MDX_interior.jpg
+- Acura ADX (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Acura_ADX_A-Spec,_front_7.19.25.jpg
+- Audi A3 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Audi_A3_8Y_Sedan_IMG_1019.jpg
+- Audi A3 (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Audi_A3_interior.jpg
+- Audi A5 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7178.jpg
+- Audi Q3 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_Q3_FJ_IAA_2025_DSC_2505.jpg
+- Audi Q7 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Audi_Q7_(4M)_DSC_7473.jpg
+- Audi Q7 (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Audi_Q7_facelift_Interior.jpg
+- Audi Q8 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_Q8_Facelift_DSC_7380.jpg
+- Audi Q8 (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Audi_Q8_interior.jpg
+- BMW 5 Series (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg
+- BMW 5 Series (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_Espresso_Brown_(1).jpg
+- BMW X1 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_U11_X1_M35i_DSC_9809.jpg
+- BMW X1 (canada) interior: Pixelatedfacealex — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_X1_U11_Interior1.jpg
+- BMW X5 (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_X5_(G05)_China.jpg
+- BMW X5 (canada) interior: User3204 — CC0 — https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg
+- BMW X7 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G07_X7_M60i_1X7A7226.jpg
+- BMW X7 (canada) interior: Pixelatedfacealex — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2025_BMW_X7_M60i_Interior.jpg
+- BMW iX (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_BMW_iX_DSC_2685.jpg
+- BMW iX (canada) interior: Mariordo (Mario Roberto Durán Ortiz) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_iX_Dashboard_CRI_04_2022_5612.jpg
+- Cadillac CT5 (canada) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Cadillac_CT5-V,_Front_Right_2,_11-21-2021.jpg
+- Cadillac XT5 (canada) exterior: Bull-Doser — Public domain — https://commons.wikimedia.org/wiki/File:2020_Cadillac_XT5_au_SIAM_2020.jpg
+- Cadillac Lyriq (canada) exterior: Matti Blume — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cadillac_Lyriq,_Auto_2024,_Zurich_(PANA0503).jpg
+- Cadillac Lyriq (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Cadillac_Lyriq_L233_Oxford_Stone_(2).jpg
+- Cadillac Optiq (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Cadillac_Optiq,_front_5.3.25.jpg
+- Lexus IS (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Lexus_IS_300_AWD,_front_3.26.21.jpg
+- Lexus IS (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lexus_IS_350_F_Sport_GSE31_FL3_interior.jpg
+- Lexus NX (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LEXUS_NX_250_(NX_260)_China.jpg
+- Lexus NX (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_F_SPORT_2WD_(6AA-AAZH20-AWXLB(F))_interior.jpg
+- Lexus TX (canada) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:24_Lexus_TX_350_Luxury.jpg
+- Lexus UX (canada) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0_Lexus_UX_250h_1.jpg
+- Lexus UX (canada) interior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2020_Lexus_UX_200_Premium_interior_view_in_Brunei.jpg
+- Lexus RZ (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LEXUS_RZ_450e_(XEBM15)_China.jpg
+- Lexus RZ (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:The_interior_of_RZ_450e_PROTOTYPE.jpg
+- Lexus GX (canada) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Lexus_GX_550_Luxury%2B,_front_12.8.24.jpg
+- Lexus GX (canada) interior: Autosdeprimera — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2024_Lexus_GX_550_Luxury%2B_(United_States)_interior.png
+- Mercedes-Benz CLA (canada) exterior: © M 93 — CC BY-SA 3.0 de — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_AMG_Line_Plus_(C_174)_%E2%80%93_f_11102025.jpg
+- Mercedes-Benz GLA (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China.jpg
+- Mercedes-Benz GLA (canada) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLA_35_4MATIC_(H247)_interior.jpg
+- Mercedes-Benz GLB (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLB_China.jpg
+- Mercedes-Benz GLB (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Mercedes-Benz_GLB_interior.jpg
+- Mercedes-Benz GLE (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_GLE_53_4MATIC_1X7A7376.jpg
+- Mercedes-Benz GLE (canada) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Mercedes-Benz_GLE63_AMG_interior.jpg
+- Mercedes-Benz E-Class (canada) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_E_CLASS_(W214)_China.jpg
+- Mercedes-Benz E-Class (canada) interior: Tokumeigakarinoaoshima — CC0 — https://commons.wikimedia.org/wiki/File:Mercedes-AMG_E_53_HYBRID_4MATIC%2B_(W214)_interior.jpg
+- Porsche Cayenne (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(2023%E2%80%93)_IMG_5392.jpg
+- Porsche Cayenne (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_S_Interior.jpg
+- Porsche Taycan (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg
+- Porsche Taycan (canada) interior: Aos.1905 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Porsche_Taycan_GTS_(interior)_(taken_in_2022)_(Kyoto,_Japan).jpg
+- Porsche 911 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_4_GTS_1X7A7209.jpg
+- Tesla Cybertruck (canada) exterior: A1C6 — CC0 — https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck,_Moab_02.jpg
+- Tesla Cybertruck (canada) interior: Mpelas199 — CC0 — https://commons.wikimedia.org/wiki/File:Tesla_Cybertruck_-_Interior_-_Tesla_Store_Athens_2024.jpg
+- Volvo XC40 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volvo_XC40_1X7A6310.jpg
+- Volvo XC40 (canada) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Volvo_XC40_Interior.jpg
+- Volvo XC90 (canada) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_2665.jpg
+- Volvo XC90 (canada) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Volvo_XC90_B6_Inscription_AWD_MHEV_dashboard,_06-21-2024.jpg
+- Volvo EX30 (canada) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volvo_EX30_1X7A1945.jpg
+- Volvo EX30 (canada) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_SEA_Mist_(1).jpg
+- Maruti Suzuki Swift (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Swift_(2024)_hybrid_DSC_6076.jpg
+- Maruti Suzuki Swift (india) interior: Suzuki-Ham — CC0 — https://commons.wikimedia.org/wiki/File:Suzuki_Swift_HYBRID_MX_5MT_2023_JAPAN_Interior.jpg
+- Maruti Suzuki Baleno (india) exterior: Milind Kwatra — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_front_view.jpg
+- Maruti Suzuki Baleno (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Baleno_Alpha_(India)_interior.jpg
+- Maruti Suzuki Brezza (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Brezza_ZXi%2B_(India)_front_view_03.png
+- Maruti Suzuki Brezza (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Brezza_ZXi%2B_(India)_interior.png
+- Maruti Suzuki Grand Vitara (india) exterior: Siddharth Antre — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Maruti_Suzuki_Grand_Vitara_Zeta_Smart_Hybrid_(India)_front_view.jpg
+- Maruti Suzuki Grand Vitara (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Suzuki_Grand_Vitara_GL_Smart_Hybrid_interior_(Indonesia).jpg
+- Hyundai Creta (india) exterior: Alex Neman — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Hyundai_Creta_Alpha,_Pakuwon_Mall,_West_Surabaya.jpg
+- Hyundai Creta (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Creta_1.5_Trend_(SU2id,_Indonesia)_interior.jpg
+- Hyundai Venue (india) exterior: Elise240SX — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Hyundai_Venue_Preferred_in_Polar_White,_Front_Right,_09-12-2023.jpg
+- Hyundai Venue (india) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Hyundai_Venue_interior.jpg
+- Hyundai i20 (india) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hyundai_i20_1.0_T-GDi_48V_MHEV_BC3_Atlas_White_(1).jpg
+- Hyundai i20 (india) interior: The Drivers Hub — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2020_Hyundai_i20_1.5_Asta_(O)_Diesel_(India)_interior.png
+- Tata Nexon (india) exterior: Dairokkan9 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Tata_Nexon_XZA%2B_front_view.jpg
+- Tata Punch (india) exterior: Athira Murali — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Tata_Punch_Creative_(India)_front_view_01.png
+- Tata Harrier (india) exterior: Gpkp — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_110.jpg
+- Tata Nexon EV (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2020_Tata_Nexon_EV_(India)_front_view.png
+- Mahindra Scorpio-N (india) exterior: LuvsMG481 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Mahindra_Scorpio_Z8L_front.jpg
+- Mahindra Thar (india) exterior: Ank Kumar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mahindra_Thar_SUV_in_%22Red_Rage%22_color_at_Ashiana_Brahmanda,_East_Singbhum_India_(Ank_Kumar,_Infosys_limited)_01.jpg
+- Mahindra XUV700 (india) exterior: LuvsMG481 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mahindra_XUV700_AX7L_front.jpg
+- Mahindra XUV700 (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Mahindra_XUV700_2.2_AX7_(India)_interior.png
+- Kia Seltos (india) exterior: Benespit — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:0_Kia_Seltos_1.jpg
+- Kia Seltos (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Kia_Seltos_1.4_GT_Line_(SP2i,_Indonesia)_interior.jpg
+- Kia Sonet (india) exterior: Captainmorlypogi1959 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_Sonet_1.5_EX_2024.jpg
+- Kia Sonet (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Kia_Sonet_interior_(India).png
+- Toyota Innova Hycross (india) exterior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Toyota_Kijang_Innova_Zenix_V_(Indonesia)_front_view.jpg
+- Toyota Innova Hycross (india) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Zenix_MAGH10_2.0_Q_HEV_interior.jpg
+- Toyota Fortuner (india) exterior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Toyota_Fortuner_SRZ_2.7_4x2_(Indonesia)_front_view_01.jpg
+- Toyota Fortuner (india) interior: オーバードライブ83 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Toyota_Fortuner_2.4_VRZ_TRD_Sportivo_4x2_GUN165R_interior_(20190722).jpg
+- Honda Elevate (india) exterior: Hulchul TV — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2023_Honda_Elevate_VX_(India)_front_view.jpg
+- Honda Elevate (india) interior: Autosdeprimera — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2026_Honda_WR-V_Prestige_(Colombia)_interior.jpg
+- MG Hector (india) exterior: Ank Kumar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MG(Morris_Garages)_Hector_SUV_in_Jamshedpur,_Jharkhand,_India_(Ank_Kumar,_Infosys_Limited))_02.jpg
+- BMW 3 Series (india) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G20_LCI_330e_M_Sport_M_Portimao_Blue_Metallic_(3).jpg
+- BMW 3 Series (india) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_BMW_320d_xDrive_M_Sport_2.0_Interior.jpg
+- BMW X1 (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_U11_X1_M35i_DSC_9809.jpg
+- BMW X1 (india) interior: Pixelatedfacealex — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_X1_U11_Interior1.jpg
+- Mercedes-Benz A-Class Limousine (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_A_250_e_(V177,_2022)_1X7A1651.jpg
+- Mercedes-Benz A-Class Limousine (india) interior: Bindydad123 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Mercedes_Benz_A-Class_Limousine_A_200_(49).jpg
+- Mercedes-Benz GLC (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X254_1X7A6345.jpg
+- Mercedes-Benz GLC (india) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_220d_4MATIC_(X254)_interior.jpg
+- Audi A4 (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A6816.jpg
+- Audi A4 (india) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Audi_A4_S_Line_40_TDi_Quattro_S-Tronic_facelift_2.0_Interior.jpg
+- Audi Q3 (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_Q3_FJ_IMG_4232.jpg
+- Audi Q3 (india) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Audi_Q3_TFSi_35_Interior.jpg
+- Lexus ES (india) exterior: Ohcock — CC0 — https://commons.wikimedia.org/wiki/File:Lexus-ES-2026.jpg
+- Lexus ES (india) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LEXUS_ES_300h_(XZ10)_SECOND_FACELIFT_INTERIOR.jpg
+- Lexus NX (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lexus_NX_350_(TAZA25)_1X7A0305.jpg
+- Lexus NX (india) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_F_SPORT_2WD_(6AA-AAZH20-AWXLB(F))_interior.jpg
+- Volvo XC60 (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volvo_XC60_(SPA)_FL_1X7A0185.jpg
+- Volvo XC60 (india) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Volvo_XC60_interior.jpg
+- Toyota Innova Crysta (india) exterior: Premnath Kudva — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Innova_Crysta_2.4_Z_front_right.jpg
+- Toyota Innova Crysta (india) interior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Toyota_Innova_2.4G_diesel_6AT_grey_interior_view_in_Brunei.jpg
+- Skoda Slavia (india) exterior: Athira Murali — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_%C5%A0koda_Slavia_1.5_TSI_Style_(India)_front_view.png
+- Skoda Kushaq (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_%C5%A0koda_Kushaq_(India)_front_view.png
+- Volkswagen Virtus (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Volkswagen_Virtus_1.5_GT_(India)_front_view_02.png
+- Volkswagen Virtus (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Volkswagen_Virtus_1.5_GT_(India)_interior.png
+- Volkswagen Taigun (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Volkswagen_Taigun_1.5_TSI_GT_(India)_front_view_02.png
+- Volkswagen Taigun (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Volkswagen_Taigun_1.5_TSI_GT_(India)_interior.png
+- Renault Triber (india) exterior: Gpkp — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_26.jpg
+- Nissan Magnite (india) exterior: NaBUru38 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_03.jpg
+- Nissan Magnite (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Nissan_Magnite_Premium_(Indonesia)_interior.jpg
+- Maruti Suzuki Ertiga (india) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Suzuki_Ertiga_1.5_GLX_Hybrid_in_Snow_White_Pearl,_front_right,_06-16-2024.jpg
+- Maruti Suzuki Ertiga (india) interior: Areaseven — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Suzuki_Ertiga_Interior.jpg
+- Maruti Suzuki Fronx (india) exterior: HARSHIT 0008 — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2023_Suzuki_Fronx_1.2_Delta+_(India)_front_view.png
+- Maruti Suzuki Fronx (india) interior: HARSHIT 0008 — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2023_Suzuki_Fronx_1.2_Delta%2B_(India)_interior.png
+- Tata Safari (india) exterior: Filza Fathima — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:SUV_parked_on_the_roadside_in_Dhanushkodi.png
+- Mahindra XUV 3XO (india) exterior: Sreedit — CC0 — https://commons.wikimedia.org/wiki/File:Mahindra_XUV_3XO_2025.jpg
+- Kia Carens (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Kia_Carens_1.4_(India)_front_view_02.jpg
+- Kia Carens (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Kia_Carens_1.4_Premiere_(Indonesia)_interior.jpg
+- Honda City (india) exterior: Captainmorlypogi1959 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_City_1.5_RS_2020_(1).jpg
+- Honda City (india) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Honda_City_GN2_1.5_V_-_interior_view.jpg
+- Citroen C3 (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Citro%C3%ABn_C3_Feel_Puretech_110_(India)_front_view_01.png
+- Citroen C3 (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File%3A2022_Citro%C3%ABn_C3_Feel_Puretech_110_%28India%29_interior.png
+- Citroen eC3 (india) exterior: Andra Febrian — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2023_Citro%C3%ABn_%C3%AB-C3_(Indonesia)_front_view.jpg
+- Citroen eC3 (india) interior: MoCars — CC0 — https://commons.wikimedia.org/wiki/File%3A2024_Citro%C3%ABn_%C3%AB-C3_%28Indian_model%29_Interior_in_TSM_Bandung.jpg
+- Citroen Basalt (india) exterior: Gpkp — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:4th_International_Auto_Show,_Bangalore_(2025)_153.jpg
+- Citroen Basalt (india) interior: Celica21gtfour — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3ACitro%C3%ABn_BasaltCC26PuretechGIIAS25Interior.jpg
+- Citroen C5 Aircross (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Citro%C3%ABn_C5_Aircross_Automesse_Ludwigsburg_2024_IMG_1342.jpg
+- Citroen C5 Aircross (india) interior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3A2022_Citroen_C5_Aircross_SUV_blue_interior_view_in_Brunei.jpg
+- Jeep Compass (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Jeep_Compass_(MP)_PHEV_Facelift_1X7A0140.jpg
+- Jeep Compass (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3A2022_Jeep_Compass_1.4_%28Indonesia%29_interior.jpg
+- Jeep Meridian (india) exterior: Autosdeprimera — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2023_Jeep_Commander_Overland_T270_(Colombia)_front_view.jpg
+- Jeep Wrangler (india) exterior: Kevauto — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Jeep_Wrangler_Unlimited_Sport_4-door_front_6.10.18.jpg
+- Jeep Wrangler (india) interior: Deathpallie325 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File%3A2024_Jeep_Wrangler_Unlimited_interior.jpg
+- Jeep Grand Cherokee (india) exterior: HJUdall — CC0 — https://commons.wikimedia.org/wiki/File:25_Jeep_Grand_Cherokee_Laredo.jpg
+- Jeep Grand Cherokee (india) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3A2021_Jeep_Grand_Cherokee_L_interior.jpg
+- BYD Atto 3 (india) exterior: Hubert Berberich (HubiB) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:BYD_Atto_3_front-left.jpg
+- BYD Atto 3 (india) interior: Kazyakuruma — CC0 — https://commons.wikimedia.org/wiki/File%3ABYD_Atto_3%2C_2023%2C_Japan%2C_interior.jpg
+- BYD Seal (india) exterior: User3204 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg
+- BYD Seal (india) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3AThe_interior_of_BYD_SEAL.jpg
+- BYD eMAX 7 (india) exterior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BYD_eMAX_7_Superior_Captain_Crystal_White.jpg
+- BYD eMAX 7 (india) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File%3ABYD_eMAX_7_Superior_Captain_interior.jpg
+- BYD Sealion 7 (india) exterior: LuvsMG481 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_BYD_Sealion_7_Performance_front.jpg
+- BYD Sealion 7 (india) interior: Kazyakuruma — CC0 — https://commons.wikimedia.org/wiki/File%3ABYD_Sealion_7%2C_RWD%2C_Japan%2C_2025%2C_interior.jpg
+- Land Rover Defender (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_(L663)_V8_IMG_6604.jpg
+- Land Rover Defender (india) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_S_Diesel_Automatic_2.0_Interior.jpg
+- Land Rover Discovery (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LAND_ROVER_DISCOVERY_(L462)_China_(1).jpg
+- Land Rover Discovery (india) interior: Iamjosemon — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:L462_Land_Rover_Discovery_Interior.jpg
+- Land Rover Discovery Sport (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LAND_ROVER_DISCOVERY_SPORT_China_(1).jpg
+- Land Rover Discovery Sport (india) interior: Land Rover MENA — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_Sport_-_Interior_(14916407768).jpg
+- Land Rover Range Rover (india) exterior: Aos.1905 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_(L460)_(front_three-quarter_view)_at_Grand_Green_Osaka.jpg
+- Land Rover Range Rover (india) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Autobiography_L460_Deep_Garnet_(1).jpg
+- Land Rover Range Rover Evoque (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Range_Rover_Evoque_(L551)_IMG_3586.jpg
+- Land Rover Range Rover Velar (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:LAND_ROVER_RANGE_ROVER_VELAR_China.jpg
+- Land Rover Range Rover Velar (india) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg
+- Land Rover Range Rover Sport (india) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Sport_L461_Carpathian_Grey_(1).jpg
+- Porsche Macan (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Porsche_Macan_1X7A6048.jpg
+- Porsche Macan (india) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Porsche_Macan_S_(3BA-J1K30)_interior.jpg
+- Porsche Cayenne (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Porsche_Cayenne_S_IMG_0521.jpg
+- Porsche Taycan (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_IMG_0046.jpg
+- Porsche 911 (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7024.jpg
+- Mini Cooper (india) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MINI_F56_Hatch_Cooper_Blazing_Red_(2).jpg
+- Mini Cooper (india) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Mini_Cooper_S_Electric_Favoured_interior.jpg
+- Mini Countryman (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_1X7A1818.jpg
+- Mini Countryman (india) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_E_(U25)_interior.jpg
+- BMW 5 Series (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg
+- BMW X5 (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_X5_(G05)_China.jpg
+- BMW X5 (india) interior: User3204 — CC0 — https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg
+- BMW iX (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_iX_1X7A0304.jpg
+- BMW iX (india) interior: Mariordo (Mario Roberto Durán Ortiz) — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:BMW_iX_Dashboard_CRI_04_2022_5612.jpg
+- Mercedes-Benz C-Class (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_C-CLASS_LWB_(V206)_China.jpg
+- Mercedes-Benz E-Class (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg
+- Mercedes-Benz E-Class (india) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Mercedes-Benz_E-Class_interior.jpg
+- Mercedes-Benz GLA (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China.jpg
+- Mercedes-Benz GLA (india) interior: Tokumeigakarinoaoshima — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLA_200d_4MATIC_(H247)_interior.jpg
+- Mercedes-Benz GLE (india) exterior: Matti Blume — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_450,_GIMS_2019,_Le_Grand-Saconnex_(GIMS1254).jpg
+- Mercedes-Benz GLE (india) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLE_(W167)_CHINA_VERSION_INTERIOR.jpg
+- Audi A6 (india) exterior: Wikimedia Commons contributor — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:18_Audi_A6_C8_sedans_1.jpg
+- Audi Q5 (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Audi_Q5_FY_Facelift_IMG_4139.jpg
+- Audi Q5 (india) interior: Shixart1985 — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Audi_Q5_interior.jpg
+- Audi Q7 (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2025_Audi_Q7_(4M)_DSC_7473.jpg
+- Audi Q7 (india) interior: Vauxford — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2019_Audi_Q7_facelift_Interior.jpg
+- Lexus RX (india) exterior: OWS Photography — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Lexus_RX350h_(ALA10)_Washington_DC_Metro_Area,_USA.jpg
+- Lexus RX (india) interior: Szeremeta — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2026_Lexus_RX_450h%2B_Interior.jpg
+- Volvo XC90 (india) exterior: Flickr contributor via Wikimedia Commons — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Volvo_XC90_B5_AWD_(2021)_(52202750781).jpg
+- Volvo XC90 (india) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volvo_XC90_II_FL2_T8_AWD_Recharge_PHEV_interior.jpg
+- Maruti Suzuki Dzire (india) exterior: Sant1207ug — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Suzuki_Dzire_2024_ZXI%2B.jpg
+- Maruti Suzuki Jimny (india) exterior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:2021-2024_Suzuki_Jimny_XL.jpg
+- Maruti Suzuki Alto K10 (india) exterior: Vis M — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Alto_K10.jpg
+- Maruti Suzuki Wagon R (india) exterior: Agratsa — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Maruti_Wagon_R_2019_(rear).png
+- Maruti Suzuki XL6 (india) exterior: Agratsa — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_XL6_(front).jpg
+- Hyundai Exter (india) exterior: Dibyam Das — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2023_Hyundai_Exter.jpg
+- Hyundai Alcazar (india) exterior: AMAN AUTOMOBILES — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_1.5_Prestige_(India)_front_view.png
+- Hyundai Alcazar (india) interior: Hindi DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_2.0_Signature_(India)_interior.png
+- Hyundai Grand i10 Nios (india) exterior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_front_view_in_Brunei.jpg
+- Hyundai Grand i10 Nios (india) interior: AIMHO'S REBELLION 8490s — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_interior_view_in_Brunei.jpg
+- Hyundai Tucson (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_(NX4)_China.jpg
+- Hyundai Tucson (india) interior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_HYBRID_(NX4)_CHINA_VERSION_INTERIOR.jpg
+- Hyundai Ioniq 5 (india) exterior: TTTNIS — CC0 — https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5.jpg
+- Hyundai Ioniq 5 (india) interior: Kalmarle — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg
+- Tata Altroz (india) exterior: Matti Blume — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tata_Altroz,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0646).jpg
+- Tata Curvv (india) exterior: Manish Bhardwaj — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2025_Tata_Curvv_Creative%2B_S_Petrol_(India)_front_view.png
+- Tata Tiago (india) exterior: Dairokkan9 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2022_Tata_Tiago_XZA%2B_front_20230512.jpg
+- Mahindra BE 6 (india) exterior: Cppfront — CC0 — https://commons.wikimedia.org/wiki/File:Mahindra_BE6_pic_1.jpg
+- Mahindra XEV 9e (india) exterior: Cppfront — CC0 — https://commons.wikimedia.org/wiki/File:Mahindra_XEV_9E.jpg
+- Mahindra Bolero (india) exterior: Apurv013 — CC0 — https://commons.wikimedia.org/wiki/File:Mahindra_Bolero_police_vehicle.jpg
+- Kia Syros (india) exterior: The Drivers Hub — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2025_Kia_Syros_1.5_HTX%2B_(O)_(India)_front_view_01.jpg
+- Kia Syros (india) interior: The Drivers Hub — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2025_Kia_Syros_1.5_HTX%2B_(O)_(India)_interior.png
+- Kia EV6 (india) exterior: Ganesh Mohan T — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_EV6.jpg
+- Kia EV6 (india) interior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_EV6_CV_Brown_(10).jpg
+- Kia Carnival (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:KIA_CARNIVAL_(KA4)_China.jpg
+- Kia Carnival (india) interior: Ethan Llamas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Kia_Carnival_2.2_SX_2023_(interior).jpg
+- Toyota Urban Cruiser Hyryder (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2022_Toyota_Urban_Cruiser_Hyryder_V_Hybrid_(India)_front_view.jpg
+- Toyota Glanza (india) exterior: Agratsa — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Glanza_(front).jpg
+- Toyota Camry (india) exterior: Dinkun Chen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:TOYOTA_CAMRY_(XV80)_China_(25).jpg
+- Toyota Hilux (india) exterior: الدعوة السلفية في السعودية 2025 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Toyota_Hilux_2024_(48021).jpg
+- Honda Amaze (india) exterior: Ashwin's Garage — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2024_Honda_Amaze_ZX.png
+- Skoda Kylaq (india) exterior: Faisal Khan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2025_Skoda_Kylaq.png
+- Skoda Kodiaq (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%C5%A0koda_Kodiaq_II_IMG_9428.jpg
+- Volkswagen Tiguan (india) exterior: Alexander-93 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_1X7A2498.jpg
+- Volkswagen Golf GTI (india) exterior: Damian B Oh — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_GTI_Mk8_Dolphin_Gray_Metallic_(10).jpg
+- Volkswagen Golf GTI (india) interior: deathpallie325 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Golf_GTI_interior.jpg
+- MG Astor (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_MG_Astor_Sharp_220_Turbo_(India)_front_view.png
+- MG ZS EV (india) exterior: Alexander Migl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:MG_ZS_EV_Facelift_1X7A5867.jpg
+- MG ZS EV (india) interior: Andra Febrian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2021_MG_ZS_EV_(Indonesia)_interior.jpg
+- MG Comet EV (india) exterior: News18 Assam/Northeast — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2023_MG_Comet_EV_Plush_(India).png
+- MG Comet EV (india) interior: News18 Assam/Northeast — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:MG_Comet_EV_Plush_Interior.png
+- Renault Kwid (india) exterior: The Drivers Hub — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2019_Renault_Kwid_RXT_Facelift.png
+- Renault Kiger (india) exterior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Renault_Kiger_RXZ_(India)_front_view.png
+- Renault Kiger (india) interior: DriveSpark — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:2021_Renault_Kiger_RXZ_(India).png
+- Citroen Aircross (india) interior: MoCars — CC0 — https://commons.wikimedia.org/wiki/File:2024_Citro%C3%ABn_C3_Aircross_(Indian_model)_Interior_in_TSM_Bandung.jpg

@@ -1,0 +1,13 @@
+{
+  "Kia Sportage": {"colors": ["Snow White Pearl", "Steel Grey", "Gravity Grey", "Fusion Black", "Dawning Red", "Vesta Blue"], "sourceUrl": "https://www.kia.ca/content/dam/marketing/content/vehicles/brochures/2025/sportage-hev-phev/MY25_Sportage_HEV_ENG.pdf"},
+  "Kia EV6": {"colors": [], "sourceUrl": ""},
+  "Mazda Mazda3": {"colors": ["Snowflake White Pearl", "Jet Black Mica", "Deep Crystal Blue Mica", "Machine Grey Metallic", "Soul Red Crystal Metallic", "Polymetal Grey", "Platinum Quartz Metallic", "Ceramic Metallic"], "sourceUrl": "https://en.media.mazda.ca/download/2026+Mazda3+Specifications+%26+Features.pdf"},
+  "Mazda CX-5": {"colors": [], "sourceUrl": ""},
+  "Ford F-150": {"colors": [], "sourceUrl": ""},
+  "Ford Maverick": {"colors": [], "sourceUrl": ""},
+  "Subaru Crosstrek": {"colors": [], "sourceUrl": ""},
+  "Tesla Model 3": {"colors": [], "sourceUrl": ""},
+  "Tesla Model Y": {"colors": [], "sourceUrl": ""},
+  "Volkswagen Tiguan": {"colors": ["Pure White", "Pyrite Silver Metallic", "Platinum Grey Metallic", "Deep Black Pearl", "Monterey Blue Pearl", "Ascot Grey", "Avocado Green Pearl", "Oryx White Pearl", "Oryx White Pearl with Black Roof", "Pyrite Silver Metallic with Black Roof", "Platinum Grey Metallic with Black Roof", "Monterey Blue Pearl with Black Roof", "Ascot Grey with Black Roof", "Avocado Green Pearl with Black Roof"], "sourceUrl": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2024/en/showroom/buyers-guide/MY25_BG_Tiguan_EN.pdf"},
+  "Nissan Rogue": {"colors": [], "sourceUrl": ""}
+}

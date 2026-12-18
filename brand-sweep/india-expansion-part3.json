@@ -1,0 +1,3984 @@
+[
+  {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Dzire",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The Dzire is Maruti Suzuki's sub-4-metre sedan with a 1.2-litre Z-Series petrol engine, S-CNG options, 5-speed manual and AMT gearboxes, a 382-litre boot and a 5-star Global NCAP safety rating with 6 airbags as standard.",
+    "keySpecs": {
+      "engine": "1197 cc",
+      "power": "69 - 80 bhp",
+      "torque": "111.7 Nm (petrol)",
+      "safetyRating": null,
+      "fuelEconomyKmL": 24.79,
+      "cargoL": 382,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "5-star Global NCAP safety rating",
+      "6 airbags as standard",
+      "Electric sunroof (ZXI Plus)",
+      "9-inch SmartPlay Pro+ touchscreen (ZXI Plus)",
+      "360-degree camera (ZXI Plus)"
+    ],
+    "variants": [
+      {
+        "name": "LXI",
+        "price": 630600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.79
+      },
+      {
+        "name": "VXI",
+        "price": 727100,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.79
+      },
+      {
+        "name": "VXI AMT",
+        "price": 772100,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 25.71
+      },
+      {
+        "name": "VXI CNG",
+        "price": 818100,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI",
+        "price": 827700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.79
+      },
+      {
+        "name": "VXI CNG AMT",
+        "price": 853100,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI AMT",
+        "price": 872700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 25.71
+      },
+      {
+        "name": "ZXI Plus",
+        "price": 896300,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.79
+      },
+      {
+        "name": "ZXI CNG",
+        "price": 918700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI Plus AMT",
+        "price": 941300,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 25.71
+      },
+      {
+        "name": "ZXI CNG AMT",
+        "price": 953700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Maruti Suzuki Dzire price page for Pune (ex-showroom Pune basis). CNG fuel economy is quoted by CarDekho in km/kg, so fuelEconomyKmL is null for CNG variants.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/maruti/dzire/price-in-pune",
+    "freightPdi": null,
+    "colours": [
+      "Pearl Arctic White",
+      "Nutmeg Brown",
+      "Magma Grey",
+      "Bluish Black",
+      "Alluring Blue",
+      "Gallant Red",
+      "Splendid Silver"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Suzuki_Dzire_2024_ZXI%2B.jpg/1024px-Suzuki_Dzire_2024_ZXI%2B.jpg",
+    "imageCredit": "Sant1207ug",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Suzuki_Dzire_2024_ZXI%2B.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Jimny",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 4,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "4WD",
+    "overview": "The Jimny is Maruti Suzuki's 5-door ladder-frame off-road SUV for India, with a 1.5-litre petrol engine, AllGrip Pro 4WD with low-range transfer gear as standard, 210 mm ground clearance and a 211-litre boot.",
+    "keySpecs": {
+      "engine": "1462 cc",
+      "power": "103 bhp",
+      "torque": "134.2 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 16.94,
+      "cargoL": 211,
+      "groundClearanceMm": 210
+    },
+    "features": [
+      "AllGrip Pro 4WD with low-range transfer gear",
+      "6 airbags as standard",
+      "9-inch SmartPlay Pro+ touchscreen (Alpha)",
+      "LED headlamps with washer (Alpha)",
+      "Hill Hold and Hill Descent Control"
+    ],
+    "variants": [
+      {
+        "name": "Zeta",
+        "price": 1259000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16.94
+      },
+      {
+        "name": "Alpha",
+        "price": 1346000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16.94
+      },
+      {
+        "name": "Alpha Dual Tone",
+        "price": 1361000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16.94
+      },
+      {
+        "name": "Zeta AT",
+        "price": 1365000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16.39
+      },
+      {
+        "name": "Alpha AT",
+        "price": 1452000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16.39
+      },
+      {
+        "name": "Alpha Dual Tone AT",
+        "price": 1467000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16.39
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Maruti Suzuki Jimny model page (Delhi basis; on-road Delhi pricing shown on the same page). Alpha Dual Tone AT price is the page's stated range top of Rs.14.67 Lakh (Alpha AT Rs.14.52 Lakh + Rs.15,400 dual-tone upgrade shown on page).",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/maruti/jimny?amp=1",
+    "freightPdi": null,
+    "colours": [
+      "Pearl Arctic White",
+      "Sizzling Red/Bluish Black Roof",
+      "Granite Grey",
+      "Bluish Black",
+      "Sizzling Red",
+      "Nexa Blue",
+      "Kinetic Yellow/Bluish Black Roof"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2021-2024_Suzuki_Jimny_XL.jpg/1024px-2021-2024_Suzuki_Jimny_XL.jpg",
+    "imageCredit": "TTTNIS",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2021-2024_Suzuki_Jimny_XL.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Alto K10",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The Alto K10 is Maruti Suzuki's entry hatchback with a 1.0-litre K10 petrol engine, S-CNG options, 5-speed manual and AGS automatic gearboxes, and 6 airbags as standard.",
+    "keySpecs": {
+      "engine": "998 cc",
+      "power": "65.71 bhp",
+      "torque": "89 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 24.39,
+      "cargoL": 214,
+      "groundClearanceMm": 167
+    },
+    "features": [
+      "6 airbags as standard",
+      "7-inch SmartPlay Studio touchscreen (VXI Plus)",
+      "ESP with Hill Hold",
+      "Apple CarPlay and Android Auto (VXI Plus)",
+      "Rear parking sensors"
+    ],
+    "variants": [
+      {
+        "name": "STD (O)",
+        "price": 369853,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.39
+      },
+      {
+        "name": "LXI (O)",
+        "price": 399852,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.39
+      },
+      {
+        "name": "VXI (O)",
+        "price": 452353,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.39
+      },
+      {
+        "name": "LXI (O) S-CNG",
+        "price": 484353,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "VXI (O) AT",
+        "price": 497353,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 24.9
+      },
+      {
+        "name": "VXI Plus (O)",
+        "price": 499852,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.39
+      },
+      {
+        "name": "VXI (O) S-CNG",
+        "price": 534350,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "VXI Plus (O) AT",
+        "price": 544853,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 24.9
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Maruti Suzuki Alto K10 price page for Thane (ex-showroom Thane basis). CNG fuel economy is quoted in km/kg, so fuelEconomyKmL is null for CNG variants.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/maruti/alto-k10/price-in-thane?more=moretab",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Maruti_Suzuki_Alto_K10.jpg/1024px-Maruti_Suzuki_Alto_K10.jpg",
+    "imageCredit": "Vis M",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Alto_K10.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Wagon R",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The Wagon R is Maruti Suzuki's tall-boy hatchback with 1.0-litre and 1.2-litre petrol engines, S-CNG options and a new Flex Fuel variant (E85-capable), with 5-speed manual and AGS gearboxes, a 341-litre boot and 6 airbags as standard.",
+    "keySpecs": {
+      "engine": "998 cc - 1197 cc",
+      "power": "65.71 - 88.5 bhp",
+      "torque": "89 - 113 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 24.35,
+      "cargoL": 341,
+      "groundClearanceMm": 165
+    },
+    "features": [
+      "6 airbags as standard",
+      "7-inch SmartPlay Studio touchscreen (ZXI and above)",
+      "S-CNG factory-fitted option",
+      "Flex Fuel variant runs on ethanol blends up to E85",
+      "Alloy wheels and push-button start (ZXI and above)"
+    ],
+    "variants": [
+      {
+        "name": "LXI",
+        "price": 498900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.35
+      },
+      {
+        "name": "VXI",
+        "price": 554400,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 24.35
+      },
+      {
+        "name": "LXI CNG",
+        "price": 593900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI",
+        "price": 598400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 23.56
+      },
+      {
+        "name": "VXI AT",
+        "price": 599400,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 25.19
+      },
+      {
+        "name": "ZXI Plus",
+        "price": 641400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 23.56
+      },
+      {
+        "name": "ZXI AT",
+        "price": 643400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 24.43
+      },
+      {
+        "name": "VXI CNG",
+        "price": 649400,
+        "priceType": "ex-showroom",
+        "engine": "1.0L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI Plus Dual Tone",
+        "price": 652400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 23.56
+      },
+      {
+        "name": "ZXI Plus AT",
+        "price": 686400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 24.43
+      },
+      {
+        "name": "ZXI Plus AT Dual Tone",
+        "price": 697400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 24.43
+      },
+      {
+        "name": "Flex Fuel",
+        "price": 723900,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Maruti Suzuki Wagon R price page for New Delhi (ex-showroom New Delhi basis). CNG fuel economy is quoted in km/kg, so fuelEconomyKmL is null for CNG variants; the Flex Fuel variant is listed by CarDekho as Petrol (flex fuel) with no published km/l figure, so its fuelEconomyKmL is null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/maruti/wagon-r/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Maruti_Wagon_R_2019_%28rear%29.png/1024px-Maruti_Wagon_R_2019_%28rear%29.png",
+    "imageCredit": "Agratsa",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Maruti_Wagon_R_2019_(rear).png",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Maruti Suzuki",
+    "model": "XL6",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "MPV",
+    "seating": 6,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The XL6 is Maruti Suzuki's premium 6-seater MPV sold through Nexa, with a 1.5-litre Smart Hybrid petrol engine, a Zeta CNG option, 5-speed manual and 6-speed automatic gearboxes, and second-row captain seats.",
+    "keySpecs": {
+      "engine": "1462 cc",
+      "power": "101.64 bhp",
+      "torque": "136.8 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 20.97,
+      "cargoL": 209,
+      "groundClearanceMm": 180
+    },
+    "features": [
+      "6-seater with second-row captain seats",
+      "360 View Camera (Alpha Plus)",
+      "Ventilated front seats (Alpha Plus)",
+      "Head Up Display (Alpha Plus)",
+      "7-inch SmartPlay Pro touchscreen"
+    ],
+    "variants": [
+      {
+        "name": "Zeta",
+        "price": 1162300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.97
+      },
+      {
+        "name": "Alpha",
+        "price": 1258800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.97
+      },
+      {
+        "name": "Zeta CNG",
+        "price": 1260800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Zeta AT",
+        "price": 1297300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 20.27
+      },
+      {
+        "name": "Alpha Plus",
+        "price": 1317100,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.97
+      },
+      {
+        "name": "Alpha Plus Dual Tone",
+        "price": 1332500,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.97
+      },
+      {
+        "name": "Alpha AT",
+        "price": 1374100,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 20.27
+      },
+      {
+        "name": "Alpha Plus AT",
+        "price": 1452100,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 20.27
+      },
+      {
+        "name": "Alpha Plus AT Dual Tone",
+        "price": 1467500,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 20.27
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Maruti Suzuki XL6 price page for New Delhi (ex-showroom New Delhi basis). CNG fuel economy is quoted in km/kg, so fuelEconomyKmL is null for the CNG variant.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/maruti/xl6/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Maruti_Suzuki_XL6_%28front%29.jpg/1024px-Maruti_Suzuki_XL6_%28front%29.jpg",
+    "imageCredit": "Agratsa",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_XL6_(front).jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Victoris",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "The Victoris is Maruti Suzuki's mid-size SUV launched in India on 15 September 2025 at Rs.10.50 lakh (ex-showroom), sold through Arena. It offers a 1.5-litre Smart Hybrid petrol, S-CNG, a 1.5-litre Strong Hybrid (eCVT) and AllGrip AWD automatic lineups, with Level 2 ADAS and a panoramic sunroof on higher variants. It is on sale new and priced on CarDekho with 36 variants.",
+    "keySpecs": {
+      "engine": "1462 cc - 1490 cc",
+      "power": "103 PS (petrol) / 116 PS (strong hybrid, combined)",
+      "torque": "139 Nm (petrol) / 141 Nm (strong hybrid, combined)",
+      "safetyRating": null,
+      "fuelEconomyKmL": 21.18,
+      "cargoL": null,
+      "groundClearanceMm": 210
+    },
+    "features": [
+      "Level 2 ADAS (ZXI Plus and above)",
+      "Panoramic sunroof (ZXI Plus)",
+      "360 View Camera",
+      "Head Up Display",
+      "10.25-inch SmartPlay Pro+ touchscreen with wireless CarPlay"
+    ],
+    "variants": [
+      {
+        "name": "LXI",
+        "price": 1049844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "LXI CNG",
+        "price": 1154844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "VXI",
+        "price": 1184844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "VXI CNG",
+        "price": 1289844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "VXI AT",
+        "price": 1340844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI",
+        "price": 1361844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI (O)",
+        "price": 1368944,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI DT",
+        "price": 1377244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI (O) DT",
+        "price": 1384344,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI CNG",
+        "price": 1466844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI CNG DT",
+        "price": 1482243,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "ZXI AT",
+        "price": 1517844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI (O) AT",
+        "price": 1524944,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI AT DT",
+        "price": 1533244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI Plus",
+        "price": 1538844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI (O) AT DT",
+        "price": 1540344,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI Plus (O)",
+        "price": 1547944,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI Plus DT",
+        "price": 1554300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "ZXI Plus (O) DT",
+        "price": 1563344,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 21.18
+      },
+      {
+        "name": "VXI Strong Hybrid",
+        "price": 1642844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI Plus AT",
+        "price": 1733844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI Plus AT DT",
+        "price": 1739244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI Plus (O) AT",
+        "price": 1742944,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI Plus (O) AT DT",
+        "price": 1758344,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 21.06
+      },
+      {
+        "name": "ZXI Strong Hybrid",
+        "price": 1784844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI Strong Hybrid DT",
+        "price": 1800244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI (O) Strong Hybrid",
+        "price": 1843844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI (O) Strong Hybrid DT",
+        "price": 1859244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI Plus AT AWD",
+        "price": 1868843,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 19.07
+      },
+      {
+        "name": "ZXI Plus AWD AT DT",
+        "price": 1868844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 19.07
+      },
+      {
+        "name": "ZXI Plus (O) AT AWD",
+        "price": 1926844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 19.07
+      },
+      {
+        "name": "ZXI Plus (O) AWD AT DT",
+        "price": 1942244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Smart Hybrid",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 19.07
+      },
+      {
+        "name": "ZXI Plus Strong Hybrid",
+        "price": 1951844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI Plus Strong Hybrid DT",
+        "price": 1967244,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI Plus (O) Strong Hybrid DT",
+        "price": 1998843,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      },
+      {
+        "name": "ZXI Plus (O) Strong Hybrid",
+        "price": 1998844,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Strong Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 28.65
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Maruti Suzuki Victoris price page for Sira (ex-showroom Sira basis; CarDekho's model page range is Rs.10.50-19.99 Lakh ex-showroom). CNG fuel economy is quoted in km/kg (27.02 km/kg), so fuelEconomyKmL is null for CNG variants. Strong Hybrid variants are labelled Petrol on the city page; they are recorded here as Hybrid (eCVT automatic).",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/maruti/victoris/price-in-sira",
+    "freightPdi": null,
+    "colours": [
+      "Eternal Blue",
+      "Sizzling Red",
+      "Mystic Green",
+      "Bluish Black",
+      "Splendid Silver",
+      "Magma Grey",
+      "Pearl Arctic White",
+      "Eternal Blue/Bluish Black Roof",
+      "Sizzling Red/Bluish Black Roof",
+      "Splendid Silver/Bluish Black Roof"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "imageLicense": null,
+    "imagePage": null,
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Exter",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Hyundai's micro SUV (facelift) with 1.2L Kappa petrol and bi-fuel CNG options, 5-speed manual or AMT, and six airbags standard across the range.",
+    "keySpecs": {
+      "engine": "1.2L Kappa petrol (1197 cc), also with factory CNG",
+      "power": "82 bhp (petrol) / 68 bhp (CNG)",
+      "torque": "113.8 Nm (petrol) / 95.2 Nm (CNG)",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 391,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Six airbags standard",
+      "8-inch touchscreen with wireless Android Auto and Apple CarPlay",
+      "Electronic Stability Control and hill-start assist",
+      "Single-pane sunroof on higher variants",
+      "Bluelink connected car tech and dashcam on HX10"
+    ],
+    "variants": [
+      {
+        "name": "HX2",
+        "price": 580600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX3",
+        "price": 633600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX3 AMT",
+        "price": 698600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX2 CNG",
+        "price": 699900,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX4",
+        "price": 731600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX3 CNG",
+        "price": 749600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6",
+        "price": 802600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX4 Plus AMT",
+        "price": 813600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Knight",
+        "price": 817500,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 DT",
+        "price": 817600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX4 CNG",
+        "price": 832600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8",
+        "price": 843600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 AMT",
+        "price": 862600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Knight AMT",
+        "price": 877500,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 AMT DT",
+        "price": 877600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 CNG",
+        "price": 899600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Knight CNG",
+        "price": 914500,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 CNG DT",
+        "price": 914600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 AMT",
+        "price": 915600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 CNG",
+        "price": 946600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 AMT",
+        "price": 949600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 Knight AMT",
+        "price": 964500,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 AMT DT",
+        "price": 964600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Hyundai Exter price page for New Delhi (ex-showroom New Delhi basis). CarDekho did not publish ARAI fuel economy or ground clearance figures on the pages opened, so those fields are null. CNG fuel economy is quoted in km/kg in any case, so CNG variants are null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/hyundai/exter/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Titanium Black Matte",
+      "Ecotonic Grey",
+      "Ecotonic Grey Matte",
+      "Golden Bronze",
+      "Starry Night",
+      "Atlas White",
+      "Titanium Black",
+      "Ranger Khaki"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2023_Hyundai_Exter.jpg/1024px-2023_Hyundai_Exter.jpg",
+    "imageCredit": "Dibyam Das",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Exter.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Alcazar",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Three-row SUV based on the Creta, offered in 7-seat, 6-seat captain-chair and 5-seat Lounge Edition layouts, with 1.5L turbo-petrol (6MT/7DCT) and 1.5L diesel (6MT/6AT) powertrains.",
+    "keySpecs": {
+      "engine": "1.5L Turbo petrol (1482 cc) / 1.5L diesel (1493 cc)",
+      "power": "158 bhp (petrol) / 114 bhp (diesel)",
+      "torque": "253 Nm (petrol) / 250 Nm (diesel)",
+      "safetyRating": null,
+      "fuelEconomyKmL": 20.4,
+      "cargoL": 180,
+      "groundClearanceMm": 200
+    },
+    "features": [
+      "Level 2 ADAS on Platinum and above",
+      "Voice-enabled panoramic sunroof",
+      "Ventilated front and second-row seats",
+      "8-speaker Bose sound system",
+      "360-degree surround view camera"
+    ],
+    "variants": [
+      {
+        "name": "Executive",
+        "price": 1450700,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 17.5
+      },
+      {
+        "name": "Executive Diesel",
+        "price": 1549800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.4
+      },
+      {
+        "name": "Prestige Diesel",
+        "price": 1662325,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.4
+      },
+      {
+        "name": "Prestige",
+        "price": 1681300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 17.5
+      },
+      {
+        "name": "Corporate Diesel",
+        "price": 1744300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.4
+      },
+      {
+        "name": "Prestige DCT",
+        "price": 1808300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Corporate Diesel AT",
+        "price": 1881300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Platinum",
+        "price": 1901300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 17.5
+      },
+      {
+        "name": "Platinum Diesel",
+        "price": 1901300,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.4
+      },
+      {
+        "name": "Platinum DT",
+        "price": 1906600,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 17.5
+      },
+      {
+        "name": "Platinum DT Diesel",
+        "price": 1906600,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 20.4
+      },
+      {
+        "name": "Platinum DCT",
+        "price": 2022462,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Platinum Diesel AT",
+        "price": 2022462,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Platinum 6Str DCT",
+        "price": 2031152,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Platinum 6Str Diesel AT",
+        "price": 2031152,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Platinum DT DCT",
+        "price": 2036945,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Platinum Diesel AT DT",
+        "price": 2036945,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Platinum 6Str DT DCT",
+        "price": 2045634,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Platinum 6Str Diesel AT DT",
+        "price": 2045634,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature DCT",
+        "price": 2095800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Signature Diesel AT",
+        "price": 2095800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature DCT Knight",
+        "price": 2109800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Signature Diesel AT Knight",
+        "price": 2109800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature DT DCT",
+        "price": 2110800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Signature Diesel AT DT",
+        "price": 2110800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature 6Str DCT",
+        "price": 2114800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Signature 6Str Diesel AT",
+        "price": 2114800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature 6Str Diesel AT DT",
+        "price": 2124800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature 6Str DT DCT",
+        "price": 2129800,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.0
+      },
+      {
+        "name": "Signature Lounge Edition Diesel AT",
+        "price": 2180700,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      },
+      {
+        "name": "Signature Lounge Edition Diesel AT DT",
+        "price": 2195700,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18.1
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Hyundai Alcazar price page for New Delhi (ex-showroom New Delhi basis). Per-variant fuel economy and power are as listed on the CarDekho Alcazar model page. Boot space 180 litres is with all three rows up (579 litres with third row folded).",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/hyundai/alcazar/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2021_Hyundai_Alcazar_1.5_Prestige_%28India%29_front_view.png/1024px-2021_Hyundai_Alcazar_1.5_Prestige_%28India%29_front_view.png",
+    "imageCredit": "AMAN AUTOMOBILES",
+    "imageLicense": "CC BY 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_1.5_Prestige_(India)_front_view.png",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2021_Hyundai_Alcazar_2.0_Signature_%28India%29_interior.png/1024px-2021_Hyundai_Alcazar_2.0_Signature_%28India%29_interior.png",
+    "interiorCredit": "Hindi DriveSpark",
+    "interiorLicense": "CC BY 3.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Alcazar_2.0_Signature_(India)_interior.png"
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Verna",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Facelifted mid-size sedan (2026) with 1.5L naturally aspirated petrol (6MT/iVT) and 1.5L turbo-petrol (6MT/7DCT) options; 5-star Global NCAP rated generation.",
+    "keySpecs": {
+      "engine": "1.5L MPi petrol (1497 cc) / 1.5L Turbo GDi petrol (1482 cc)",
+      "power": "113.18 bhp (MPi) / 157.57 bhp (Turbo)",
+      "torque": "143.8 Nm (MPi) / 253 Nm (Turbo)",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 528,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Level 2 ADAS on Turbo and HX10 variants",
+      "Dual 10.25-inch screens (infotainment and digital cluster)",
+      "Ventilated front seats",
+      "8-speaker Bose sound system",
+      "Six airbags standard, seven on HX10"
+    ],
+    "variants": [
+      {
+        "name": "HX2",
+        "price": 1099200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX4",
+        "price": 1231200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6",
+        "price": 1325200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 DT",
+        "price": 1340200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Plus",
+        "price": 1387200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Plus DT",
+        "price": 1402200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 iVT",
+        "price": 1446200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 iVT DT",
+        "price": 1461200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8",
+        "price": 1494200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Plus iVT",
+        "price": 1503200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 DT",
+        "price": 1509200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX6 Plus iVT DT",
+        "price": 1518200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 iVT",
+        "price": 1615200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 iVT DT",
+        "price": 1630200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 Turbo",
+        "price": 1634200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 Turbo DT",
+        "price": 1649200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 iVT",
+        "price": 1721200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 iVT DT",
+        "price": 1736200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 Turbo DCT",
+        "price": 1763200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX8 Turbo DCT DT",
+        "price": 1778200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 Turbo DCT",
+        "price": 1831200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HX10 Turbo DCT DT",
+        "price": 1846200,
+        "priceType": "ex-showroom",
+        "engine": "1.5L Turbo",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Hyundai Verna price page for New Delhi (ex-showroom New Delhi basis). CarDekho did not publish ARAI fuel economy or a ground clearance figure on the pages opened, so those fields are null. safetyRating is null per schema although CarDekho lists a 5-star Global NCAP rating for the Verna.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/hyundai/verna/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Classy Blue",
+      "Titan Grey Matte",
+      "Starry Night",
+      "Titan Grey",
+      "Atlas White",
+      "Titanium Black"
+    ],
+    "image": null,
+    "imageCredit": null,
+    "imageLicense": null,
+    "imagePage": null,
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Grand i10 Nios",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Premium hatchback with 1.2L Kappa petrol (5MT/AMT) and factory CNG options, including dual-cylinder Duo CNG and the Vibe Edition packs.",
+    "keySpecs": {
+      "engine": "1.2L Kappa petrol (1197 cc), also with factory CNG",
+      "power": "82 bhp (petrol) / 68 bhp (CNG)",
+      "torque": "113.8 Nm (petrol) / 95.2 Nm (CNG)",
+      "safetyRating": null,
+      "fuelEconomyKmL": 18,
+      "cargoL": 260,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Six airbags standard",
+      "8-inch touchscreen with wireless Android Auto and Apple CarPlay on Asta",
+      "Dual-cylinder CNG option (Sportz Duo CNG)",
+      "ESC and hill assist on Sportz and above",
+      "Wireless phone charger on Asta"
+    ],
+    "variants": [
+      {
+        "name": "Era",
+        "price": 559700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Magna",
+        "price": 637400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Corporate",
+        "price": 660400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Magna AMT",
+        "price": 685035,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Sportz",
+        "price": 692900,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Sportz DT",
+        "price": 701500,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Sportz VIBE Edition",
+        "price": 715800,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Sportz Opt",
+        "price": 717900,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Corporate AMT",
+        "price": 721400,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Magna CNG",
+        "price": 732700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Sportz AMT",
+        "price": 744900,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Asta VIBE Edition",
+        "price": 750700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Asta",
+        "price": 757100,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Sportz CNG",
+        "price": 758945,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Sportz VIBE Edition AMT",
+        "price": 767800,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Sportz Opt AMT",
+        "price": 771900,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Sportz Opt VIBE Edition AMT",
+        "price": 779800,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Sportz Duo CNG",
+        "price": 782700,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Asta VIBE Edition AMT",
+        "price": 802600,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "Asta AMT",
+        "price": 809000,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 16
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Hyundai Grand i10 Nios price page for Panoor (ex-showroom basis as listed on that page). Per-variant fuel economy is as listed on the CarDekho Grand i10 Nios model page (petrol MT 18 kmpl, AMT 16 kmpl); CNG economy is quoted in km/kg (27 km/kg), so CNG variants are null. Ground clearance was not published on the pages opened, so it is null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/hyundai/grand-i10-nios/price-in-panoor",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_front_view_in_Brunei.jpg/1024px-2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_front_view_in_Brunei.jpg",
+    "imageCredit": "AIMHO'S REBELLION 8490s",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_front_view_in_Brunei.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_interior_view_in_Brunei.jpg/1024px-2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_interior_view_in_Brunei.jpg",
+    "interiorCredit": "AIMHO'S REBELLION 8490s",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2021_Hyundai_Grand_i10_Nios_1.0AT_Standard_red_interior_view_in_Brunei.jpg"
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Tucson",
+    "year": 2025,
+    "status": "discontinued",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "DISCONTINUED: Hyundai India discontinued the Tucson in November 2025 (per CarDekho). CarDekho's Tucson pages state 'This model has been discontinued' and show last recorded prices only; it is not on sale new in India. Premium 5-seat SUV last sold with 2.0L petrol and 2.0L diesel automatics, with AWD on top diesel variants.",
+    "keySpecs": {
+      "engine": "2.0L petrol (1999 cc) / 2.0L diesel (1997 cc)",
+      "power": "153.81 bhp (petrol) / 183.72 bhp (diesel)",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyKmL": 13,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Level 2 ADAS (Hyundai SmartSense)",
+      "Panoramic sunroof",
+      "Dual 10.25-inch screens",
+      "Bose premium sound system",
+      "Ventilated and heated front seats"
+    ],
+    "variants": [
+      {
+        "name": "Platinum AT",
+        "price": 2731661,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 13
+      },
+      {
+        "name": "Platinum AT BSVI",
+        "price": 2863100,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Platinum Diesel AT",
+        "price": 2953793,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 18
+      },
+      {
+        "name": "Signature AT",
+        "price": 2965273,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature AT DT",
+        "price": 2979273,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 13
+      },
+      {
+        "name": "Signature AT BSVI",
+        "price": 3110000,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Platinum Diesel AT BSVI",
+        "price": 3112700,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature AT DT BSVI",
+        "price": 3125000,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel AT",
+        "price": 3206258,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel AT DT",
+        "price": 3220258,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel 4WD AT",
+        "price": 3349897,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel 4WD AT DT",
+        "price": 3363897,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel AT BSVI",
+        "price": 3379600,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel AT DT BSVI",
+        "price": 3394600,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel 4WD AT BSVI",
+        "price": 3531400,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Signature Diesel 4WD AT DT BSVI",
+        "price": 3546300,
+        "priceType": "ex-showroom",
+        "engine": "2.0L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "DISCONTINUED MODEL - last recorded ex-showroom prices as listed on CarDekho Hyundai Tucson price page for Kotma and its variants page (both state 'This model has been discontinued / Last recorded price'). Per-variant fuel economy is shown only where CarDekho's variants page published it; torque, boot space and ground clearance were not published on the pages opened, so they are null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/hyundai/tucson/price-in-kotma",
+    "freightPdi": null,
+    "colours": [
+      "Fiery Red Dual Tone",
+      "Fiery Red",
+      "Starry Night",
+      "Atlas White",
+      "Amazon Grey",
+      "Abyss Black Pearl",
+      "Atlas White Dual Tone"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/HYUNDAI_TUCSON_%28NX4%29_China.jpg/1024px-HYUNDAI_TUCSON_%28NX4%29_China.jpg",
+    "imageCredit": "Dinkun Chen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_(NX4)_China.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/HYUNDAI_TUCSON_HYBRID_%28NX4%29_CHINA_VERSION_INTERIOR.jpg/1024px-HYUNDAI_TUCSON_HYBRID_%28NX4%29_CHINA_VERSION_INTERIOR.jpg",
+    "interiorCredit": "Dinkun Chen",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:HYUNDAI_TUCSON_HYBRID_(NX4)_CHINA_VERSION_INTERIOR.jpg"
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Ioniq 5",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD",
+    "overview": "Facelifted flagship electric crossover (launched April 28, 2026) with a larger 84 kWh battery, 690 km ARAI range, rear-wheel drive and ultra-fast 350 kW DC charging. Sold in a single fully loaded variant. Note: CarDekho's Delhi price page intro still mentions the older 72.6 kWh/631 km figures, but its model page and variant card confirm the 84 kWh facelift at the same Rs 55.70 lakh ex-showroom price.",
+    "keySpecs": {
+      "engine": "84 kWh battery, single rear electric motor",
+      "power": "225 bhp",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 584,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "84 kWh battery with 690 km ARAI range",
+      "350 kW DC fast charging, 10-80% in 18 minutes",
+      "Vehicle-to-Load (V2L) socket",
+      "Level 2 ADAS suite",
+      "Dual 12.3-inch displays and panoramic sunroof"
+    ],
+    "variants": [
+      {
+        "name": "Long Range RWD",
+        "price": 5570000,
+        "priceType": "ex-showroom",
+        "engine": "84 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Hyundai Ioniq 5 price page for New Delhi (ex-showroom New Delhi basis). Torque and ground clearance were not published on the pages opened, so they are null; fuelEconomyKmL is null for EVs per schema.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/hyundai/ioniq-5/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Optic White",
+      "Gravity Gold Matte",
+      "Midnight Black Pearl",
+      "Titan Grey"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hyundai_Ioniq_5.jpg/1024px-Hyundai_Ioniq_5.jpg",
+    "imageCredit": "TTTNIS",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg/1024px-2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg",
+    "interiorCredit": "Kalmarle",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Ioniq_5_Voyage_AWD_Japan_Interior.jpg"
+  },
+  {
+    "manufacturer": "Tata",
+    "model": "Altroz",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Facelifted premium hatchback with 1.2L petrol, twin-cylinder iCNG (now also with AMT) and the segment's only diesel option; DCA dual-clutch automatic on top petrol variants.",
+    "keySpecs": {
+      "engine": "1.2L petrol (1199 cc) / 1.2L iCNG / 1.5L diesel (1497 cc)",
+      "power": "86.79 bhp (petrol) / 72.49 bhp (CNG) / 88.76 bhp (diesel)",
+      "torque": "103 Nm - 200 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 345,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Six airbags standard",
+      "Dual 10.25-inch screens",
+      "360-degree camera",
+      "Single-pane sunroof on S variants",
+      "Twin-cylinder iCNG technology with AMT option"
+    ],
+    "variants": [
+      {
+        "name": "Smart",
+        "price": 599990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure",
+        "price": 714990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Smart CNG",
+        "price": 729990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure S",
+        "price": 744990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure AMT",
+        "price": 771990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure S AMT",
+        "price": 801990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative",
+        "price": 809990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure CNG",
+        "price": 819990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Diesel",
+        "price": 829990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative S",
+        "price": 844990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure S CNG",
+        "price": 849990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative AMT",
+        "price": 866990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure AMT CNG",
+        "price": 874990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative S AMT",
+        "price": 901990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure S AMT CNG",
+        "price": 904990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative CNG",
+        "price": 914990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished S",
+        "price": 929990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative S CNG",
+        "price": 949990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative S Diesel",
+        "price": 959990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative S DCA",
+        "price": 964990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative AMT CNG",
+        "price": 969990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative S AMT CNG",
+        "price": 999990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished S CNG",
+        "price": 1034990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished S Diesel",
+        "price": 1044990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished S DCA",
+        "price": 1049990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished Plus S DCA",
+        "price": 1074990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished S AMT CNG",
+        "price": 1089990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Tata Altroz price page for New Delhi (ex-showroom New Delhi basis). CarDekho did not publish per-variant ARAI fuel economy or ground clearance on the pages opened, so those fields are null; CNG economy is quoted in km/kg in any case.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/tata/altroz/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tata_Altroz%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0646%29.jpg/1024px-Tata_Altroz%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0646%29.jpg",
+    "imageCredit": "Matti Blume",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Tata_Altroz,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0646).jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Tata",
+    "model": "Curvv",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "SUV-coupe with 1.2L Revotron petrol, 1.5L Hyperion T-GDi petrol and 1.5L Kryojet diesel engines; variant lineup rejigged on September 3, 2026 into the 'X' range priced Rs 10-19 lakh ex-showroom. The Curvv EV is a separate model and is not included here.",
+    "keySpecs": {
+      "engine": "1.2L Revotron petrol (1199 cc) / 1.5L T-GDi petrol / 1.5L diesel (1497 cc)",
+      "power": "118 bhp (1.2L petrol) / 123 bhp (T-GDi) / 116 bhp (diesel)",
+      "torque": "170 Nm - 260 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 500,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "SUV-coupe design with full LED lighting",
+      "Level 2 ADAS on top variants",
+      "Panoramic sunroof",
+      "Powered tailgate with gesture control",
+      "360-degree camera with blind view monitor"
+    ],
+    "variants": [
+      {
+        "name": "Smart X",
+        "price": 999990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X",
+        "price": 1099990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Plus",
+        "price": 1179990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Plus Dark",
+        "price": 1199990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X DCT",
+        "price": 1229990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Diesel",
+        "price": 1229990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative X Plus",
+        "price": 1290990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Plus DCT",
+        "price": 1309990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Plus Diesel",
+        "price": 1309990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative X Plus Dark",
+        "price": 1315990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Plus Dark DCT",
+        "price": 1329990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure X Plus Dark Diesel",
+        "price": 1329990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X",
+        "price": 1399990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative X Plus DCT",
+        "price": 1420990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative X Plus Diesel",
+        "price": 1420990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Dark",
+        "price": 1424990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative X Plus Dark DCT",
+        "price": 1445990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative X Plus Dark Diesel",
+        "price": 1445990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X DCT",
+        "price": 1529990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Diesel",
+        "price": 1529990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Dark DCT",
+        "price": 1554990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Dark Diesel",
+        "price": 1554990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Plus T-GDi DCT",
+        "price": 1849990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Plus Diesel DCT",
+        "price": 1874990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Plus T-GDi Dark DCT",
+        "price": 1874990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Accomplished X Plus Dark Diesel DCT",
+        "price": 1899990,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Tata Curvv price page for Chandigarh (ex-showroom Chandigarh basis). Tata has not published claimed fuel efficiency figures for the Curvv (per CarDekho Q&A on the page opened), so fuelEconomyKmL is null for all variants; ground clearance was not published on the pages opened, so it is null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/tata/curvv/price-in-chandigarh",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_front_view.png/1024px-2025_Tata_Curvv_Creative%2B_S_Petrol_%28India%29_front_view.png",
+    "imageCredit": "Manish Bhardwaj",
+    "imageLicense": "CC BY 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Tata_Curvv_Creative%2B_S_Petrol_(India)_front_view.png",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Tata",
+    "model": "Tiago",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "CNG"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The Tiago is Tata's entry hatchback, facelifted in May 2026, with a 1.2-litre Revotron petrol engine plus a twin-cylinder iCNG option, 5-speed manual and 5-speed AMT gearboxes, a 242-litre boot (petrol) and 6 airbags as standard. Tata has not announced official ARAI mileage for the facelift, so fuelEconomyKmL is null.",
+    "keySpecs": {
+      "engine": "1199 cc",
+      "power": "84.8 bhp (petrol) / 74.4 bhp (CNG)",
+      "torque": "113 Nm (petrol) / 96.5 Nm (CNG)",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 242,
+      "groundClearanceMm": 170
+    },
+    "features": [
+      "6 airbags as standard",
+      "10.25-inch touchscreen with wireless Android Auto and Apple CarPlay (Creative and above)",
+      "360-degree camera with blind view monitor (higher variants)",
+      "Twin-cylinder iCNG technology",
+      "LED headlamps and LED tail lamps"
+    ],
+    "variants": [
+      {
+        "name": "Smart",
+        "price": 476990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure",
+        "price": 556990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Smart CNG",
+        "price": 586990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure AMT",
+        "price": 609990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus",
+        "price": 609990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus A",
+        "price": 655990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure CNG",
+        "price": 657990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus AMT",
+        "price": 664990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus CNG",
+        "price": 709990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus A AMT",
+        "price": 710990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure CNG AMT",
+        "price": 712990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative Plus",
+        "price": 735990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus A CNG",
+        "price": 756990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative",
+        "price": 760990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative AMT",
+        "price": 760990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus CNG AMT",
+        "price": 764990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative Plus AMT",
+        "price": 790990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative CNG",
+        "price": 806990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pure Plus A CNG AMT",
+        "price": 811990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Creative CNG AMT",
+        "price": 861990,
+        "priceType": "ex-showroom",
+        "engine": "1.2L",
+        "fuel": "CNG",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Tata Tiago price page (Alagappapuram page; ex-showroom figures match the New Delhi ex-showroom range of Rs.4.77-8.62 Lakh stated on CarDekho's Tiago variants page). Creative AMT is listed at the same ex-showroom price as Creative on this page.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/tata/tiago/price-in-alagappapuram",
+    "freightPdi": null,
+    "colours": [
+      "Pristine White",
+      "Daytona Grey",
+      "Pure Grey",
+      "Pangong Pulse",
+      "Sobo Surge",
+      "Varanasi Vibrance"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Tata_Tiago_XZA%2B_front_20230512.jpg/1024px-2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+    "imageCredit": "Dairokkan9",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Mahindra",
+    "model": "BE 6",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD",
+    "overview": "Born-electric SUV-coupe on Mahindra's INGLO platform. CarDekho now lists it as the 'BE 6 SPORTEQ' (SPORTEQ series introduced August 2026), replacing the earlier Pack One/Two/Three lineup; 10 variants with 59, 70 and 79 kWh batteries, rear-wheel drive. Prices shown are the outright (battery-included) ex-showroom prices, not the lower BaaS (battery-as-a-service) figures.",
+    "keySpecs": {
+      "engine": "59 kWh / 70 kWh / 79 kWh battery, single rear motor",
+      "power": "228 bhp (59/70 kWh) / 282 bhp (79 kWh)",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 455,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Dual 12.3-inch screens",
+      "Level 2 ADAS with adaptive cruise on higher packs",
+      "Harman Kardon 16-speaker Dolby Atmos audio",
+      "Vision X augmented-reality head-up display on top pack",
+      "Infinity glass panoramic sunroof"
+    ],
+    "variants": [
+      {
+        "name": "One 59kWh",
+        "price": 1945000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Two 59kWh",
+        "price": 2095000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Three 59kWh",
+        "price": 2195000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Three 70kWh",
+        "price": 2295000,
+        "priceType": "ex-showroom",
+        "engine": "70 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Three Plus 70kWh",
+        "price": 2395000,
+        "priceType": "ex-showroom",
+        "engine": "70 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "FE 79kWh",
+        "price": 2445000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Three Plus 79kWh",
+        "price": 2495000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "FE Four 79kWh",
+        "price": 2695000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Four 79kWh",
+        "price": 2695000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Launch Edition 79kWh",
+        "price": 2695000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Mahindra BE 6 SPORTEQ price page for New Town (ex-showroom basis as listed on that page; battery included). Torque and ground clearance were not published on the pages opened, so they are null; fuelEconomyKmL is null for EVs per schema.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/mahindra/be-6-sporteq/price-in-new-town",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Mahindra_BE6_pic_1.jpg/1024px-Mahindra_BE6_pic_1.jpg",
+    "imageCredit": "Cppfront",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mahindra_BE6_pic_1.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Mahindra",
+    "model": "XEV 9e",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD",
+    "overview": "Born-electric SUV-coupe (electric counterpart of the XUV700) on the INGLO platform, with 59 kWh (522 km claimed) and 79 kWh (656 km claimed) batteries and optional 7.2/11.2 kW AC chargers; Cineluxe Edition is a special edition based on the 79 kWh Pack Three.",
+    "keySpecs": {
+      "engine": "59 kWh / 79 kWh battery, single rear motor",
+      "power": "228 bhp (59 kWh) / 282 bhp (79 kWh)",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 663,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Triple 12.3-inch screen setup including passenger display",
+      "Level 2 ADAS with Smart Pilot Assist",
+      "Harman Kardon 16-speaker Dolby Atmos audio",
+      "Vision X augmented-reality head-up display on Pack Three",
+      "Auto park assist and driver monitoring system"
+    ],
+    "variants": [
+      {
+        "name": "Pack One",
+        "price": 2190000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack One 7.2kw Charger",
+        "price": 2240001,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack One 11.2kw Charger",
+        "price": 2265000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Two",
+        "price": 2490000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Two 7.2kw Charger",
+        "price": 2540001,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Two 11.2kw Charger",
+        "price": 2565001,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Two 79kWh",
+        "price": 2650000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Two 79kwh 7.2kw Charger",
+        "price": 2700001,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Two 79kwh 11.2kw Charger",
+        "price": 2725001,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Three Select",
+        "price": 2790000,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Three Select 7.2kw Charger",
+        "price": 2840001,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Three Select 11.2kw Charger",
+        "price": 2865001,
+        "priceType": "ex-showroom",
+        "engine": "59 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Cineluxe Edition",
+        "price": 2935000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Three",
+        "price": 3050000,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Three 7.2kw Charger",
+        "price": 3100001,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "Pack Three 11.2kw Charger",
+        "price": 3125001,
+        "priceType": "ex-showroom",
+        "engine": "79 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Mahindra XEV 9e price page for New Delhi (ex-showroom New Delhi basis, battery included). Variant battery sizes are as listed on the CarDekho XEV 9e model page (note: Pack Three Select is 59 kWh). Torque and ground clearance were not published on the pages opened, so they are null; fuelEconomyKmL is null for EVs per schema.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/mahindra/xev-9e/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Tango Red",
+      "Nebula Blue",
+      "Desert Myst",
+      "Deep Forest",
+      "Ruby Velvet",
+      "Everest White",
+      "Stealth Black"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mahindra_XEV_9E.jpg/1024px-Mahindra_XEV_9E.jpg",
+    "imageCredit": "Cppfront",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mahindra_XEV_9E.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Mahindra",
+    "model": "Bolero",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Diesel"
+    ],
+    "transmissions": [
+      "Manual"
+    ],
+    "driveTrain": "RWD",
+    "overview": "Rugged ladder-frame 7-seat workhorse SUV with a single 1.5L mHawk diesel and 5-speed manual; rear-wheel drive.",
+    "keySpecs": {
+      "engine": "1.5L mHawk diesel (1493 cc)",
+      "power": "74.96 bhp",
+      "torque": "210 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 16,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Ladder-frame chassis with rear-wheel drive",
+      "Dual airbags and ABS with EBD",
+      "7-inch touchscreen with Android Auto and Apple CarPlay on B8",
+      "All-four power windows and alloy wheels on B8",
+      "Metal skid plate"
+    ],
+    "variants": [
+      {
+        "name": "B4",
+        "price": 856999,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "B6",
+        "price": 937000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "B6 Opt",
+        "price": 969000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16
+      },
+      {
+        "name": "B8",
+        "price": 999000,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": 16
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Mahindra Bolero pages for New Delhi. The B4 price (Rs 8,56,999) is the exact figure from CarDekho's detailed Delhi price page; the B6 (Rs 9.37 lakh), B6 Opt (Rs 9.69 lakh) and B8 (Rs 9.99 lakh) are as listed on the CarDekho Bolero model page, which publishes them rounded to the nearest thousand - CarDekho's city pages did not render exact rupee figures for those three variants, so they are recorded at the listed lakh value. Boot space and ground clearance were not published on the pages opened, so they are null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/mahindra/bolero/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/34/Mahindra_Bolero_%2810589214186%29.jpg",
+    "imageCredit": "TuRbO_J from Adelaide, Australia",
+    "imageLicense": "CC BY 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mahindra_Bolero_(10589214186).jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Kia",
+    "model": "Syros",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Boxy sub-4m premium SUV with 1.0L turbo-petrol (6MT/7DCT) and 1.5L diesel (6MT/6AT) options, Level 2 ADAS standard and a 465-litre boot.",
+    "keySpecs": {
+      "engine": "1.0L T-GDi turbo petrol (998 cc) / 1.5L diesel (1493 cc)",
+      "power": "118 bhp (petrol) / 114 bhp (diesel)",
+      "torque": "172 Nm (petrol) - 250 Nm (diesel)",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 465,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Level 2 ADAS standard across the range",
+      "30-inch panoramic dual-display setup on higher variants",
+      "Panoramic sunroof",
+      "Ventilated front and rear seats",
+      "6 airbags standard",
+      "Bose premium audio on HTX Turbo DCT"
+    ],
+    "variants": [
+      {
+        "name": "HTE Turbo",
+        "price": 841900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTE Opt Turbo",
+        "price": 921900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK EX Turbo",
+        "price": 981900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTE Opt Diesel",
+        "price": 999900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK EX Diesel",
+        "price": 1061900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Turbo",
+        "price": 1075900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Diesel",
+        "price": 1155900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Turbo DCT",
+        "price": 1195900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Opt Turbo",
+        "price": 1201900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Diesel AT",
+        "price": 1275900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Opt Diesel",
+        "price": 1281900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Opt Turbo DCT",
+        "price": 1321900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTX Turbo DCT",
+        "price": 1401900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTK Plus Opt Diesel AT",
+        "price": 1401900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTX Diesel AT",
+        "price": 1481900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTX Opt Turbo DCT",
+        "price": 1499900,
+        "priceType": "ex-showroom",
+        "engine": "1.0L T-GDi",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "HTX Opt Diesel AT",
+        "price": 1581900,
+        "priceType": "ex-showroom",
+        "engine": "1.5L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Kia Syros price page for New Delhi (all 17 variants with exact rupee figures). CarDekho did not publish ARAI fuel-economy figures or ground clearance on the pages opened, so those fields are null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/kia/syros/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Glacier White Pearl",
+      "Ivory Silver Gloss",
+      "Pewter Olive",
+      "Frost Blue",
+      "Aurora Black Pearl",
+      "Magma Red",
+      "Imperial Blue",
+      "Ivory Silver Matte",
+      "Gravity Gray"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2025_Kia_Syros_1.5_HTX%2B_%28O%29_%28India%29_front_view_01.jpg/1024px-2025_Kia_Syros_1.5_HTX%2B_%28O%29_%28India%29_front_view_01.jpg",
+    "imageCredit": "The Drivers Hub",
+    "imageLicense": "CC BY 3.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Kia_Syros_1.5_HTX%2B_(O)_(India)_front_view_01.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/2025_Kia_Syros_1.5_HTX%2B_%28O%29_%28India%29_interior.png/1024px-2025_Kia_Syros_1.5_HTX%2B_%28O%29_%28India%29_interior.png",
+    "interiorCredit": "The Drivers Hub",
+    "interiorLicense": "CC BY 3.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_Kia_Syros_1.5_HTX%2B_(O)_(India)_interior.png"
+  },
+  {
+    "manufacturer": "Kia",
+    "model": "EV6",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Facelifted CBU-import electric crossover on the E-GMP platform, sold in India only as the dual-motor AWD GT Line with an 84 kWh battery and 663 km claimed range.",
+    "keySpecs": {
+      "engine": "84 kWh dual-motor electric (E-GMP)",
+      "power": "321 bhp",
+      "torque": "605 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": 520,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "84 kWh battery with 663 km ARAI-claimed range",
+      "800V architecture, 350 kW DC fast charging 10-80% in 18 minutes",
+      "Vehicle-to-Load (V2L) 3.6 kW output",
+      "Dual 12.3-inch curved displays and augmented-reality head-up display",
+      "Level 2 ADAS with Smart Cruise Control",
+      "14-speaker Meridian audio and 8 airbags"
+    ],
+    "variants": [
+      {
+        "name": "GT Line",
+        "price": 6597937,
+        "priceType": "ex-showroom",
+        "engine": "84 kWh",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Kia EV6 price page for New Delhi (single GT Line variant, exact figure Rs 65,97,937). Ground clearance was not published on the pages opened, so it is null. Boot space is 520 litres per CarDekho, plus a 20-litre frunk.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/kia/ev6/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Snow White Pearl",
+      "Runway Red",
+      "Wolf Grey",
+      "Aurora Black Pearl",
+      "Yacht Blue Matt"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kia_EV6.jpg/1024px-Kia_EV6.jpg",
+    "imageCredit": "Ganesh Mohan T",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Kia_EV6.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Kia_EV6_CV_Brown_%2810%29.jpg/1024px-Kia_EV6_CV_Brown_%2810%29.jpg",
+    "interiorCredit": "Damian B Oh",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Kia_EV6_CV_Brown_(10).jpg"
+  },
+  {
+    "manufacturer": "Kia",
+    "model": "Carnival",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "MUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Diesel"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Premium 7-seat (2+2+3) luxury MPV sold in a single fully-loaded Limousine Plus variant with a 2.2L diesel and 8-speed automatic.",
+    "keySpecs": {
+      "engine": "2.2L diesel (2151 cc)",
+      "power": "190 bhp",
+      "torque": "441 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 14.85,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Second-row VIP lounge captain seats with ventilation, heating and leg support",
+      "Level 2 ADAS with 23 features and 360-degree camera",
+      "Dual electric sunroof and powered sliding doors",
+      "12-speaker Bose audio with dual 12.3-inch displays",
+      "8 airbags and smart power tailgate"
+    ],
+    "variants": [
+      {
+        "name": "Limousine Plus",
+        "price": 5964900,
+        "priceType": "ex-showroom",
+        "engine": "2.2L",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 14.85
+      }
+    ],
+    "priceNote": "Ex-showroom price as listed on CarDekho Kia Carnival price page for New Delhi (single Limousine Plus variant, exact figure Rs 59,64,900). Boot space and ground clearance were not published numerically on the pages opened, so they are null.",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/kia/carnival/price-in-new-delhi",
+    "freightPdi": null,
+    "colours": [
+      "Glacier White Pearl",
+      "Fusion Black"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/KIA_CARNIVAL_%28KA4%29_China.jpg/1024px-KIA_CARNIVAL_%28KA4%29_China.jpg",
+    "imageCredit": "Dinkun Chen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:KIA_CARNIVAL_(KA4)_China.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Kia_Carnival_2.2_SX_2023_%28interior%29.jpg/1024px-Kia_Carnival_2.2_SX_2023_%28interior%29.jpg",
+    "interiorCredit": "Ethan Llamas",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_2.2_SX_2023_(interior).jpg"
+  }
+]

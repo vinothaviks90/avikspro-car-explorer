@@ -1,0 +1,38 @@
+Acura MDX|Acura MDX
+Acura TLX|Acura TLX
+Acura ADX|Acura ADX
+Audi A3|Audi A3
+Audi A5|Audi A5
+Audi Q3|Audi Q3
+Audi Q7|Audi Q7
+Audi Q8|Audi Q8
+BMW 5 Series|BMW 5 Series
+BMW X1|BMW X1
+BMW X5|BMW X5
+BMW X7|BMW X7
+BMW iX|BMW iX
+Cadillac CT5|Cadillac CT5
+Cadillac XT5|Cadillac XT5
+Cadillac Lyriq|Cadillac Lyriq
+Cadillac Optiq|Cadillac Optiq
+Lexus IS|Lexus IS
+Lexus NX|Lexus NX
+Lexus TX|Lexus TX
+Lexus UX|Lexus UX
+Lexus RZ|Lexus RZ
+Lexus GX|Lexus GX
+Mercedes-Benz CLA|Mercedes-Benz CLA
+Mercedes-Benz GLA|Mercedes-Benz GLA
+Mercedes-Benz GLB|Mercedes-Benz GLB
+Mercedes-Benz GLE|Mercedes-Benz GLE
+Mercedes-Benz E-Class|Mercedes-Benz E-Class
+Porsche Cayenne|Porsche Cayenne
+Porsche Taycan|Porsche Taycan
+Porsche 911|Porsche 911
+Tesla Model S|Tesla Model S
+Tesla Model X|Tesla Model X
+Tesla Cybertruck|Tesla Cybertruck
+Volvo XC40|Volvo XC40
+Volvo XC90|Volvo XC90
+Volvo EX30|Volvo EX30
+Volvo EX90|Volvo EX90

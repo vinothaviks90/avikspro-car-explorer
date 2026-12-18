@@ -1,0 +1,1334 @@
+[
+ {
+  "manufacturer": "Citroen",
+  "model": "C3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Hatchback",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol",
+   "CNG"
+  ],
+  "transmissions": [
+   "Manual",
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "The C3 (sold as the C3 X) is Citroen's sub-4-metre hatchback for India, offered with a 1.2-litre naturally aspirated petrol, a 1.2-litre turbo-petrol and a CNG option, with 5-speed manual and 6-speed automatic gearboxes. It has 180 mm of ground clearance and a 315-litre boot.",
+  "keySpecs": {
+   "engine": "1198 cc - 1199 cc",
+   "power": "80.46 - 108.62 bhp",
+   "torque": "115 Nm - 205 Nm",
+   "safetyRating": null,
+   "mileageKmL": 19.3,
+   "bootSpaceL": 315,
+   "groundClearanceMm": 180
+  },
+  "features": [
+   "10.25-inch touchscreen with wireless Android Auto and Apple CarPlay",
+   "LED projector headlamps",
+   "Automatic climate control",
+   "15-inch dual-tone alloy wheels",
+   "6 airbags on top variants"
+  ],
+  "variants": [
+   {
+    "name": "Live",
+    "price": 499000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Live Optional",
+    "price": 569000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Live CNG",
+    "price": 573000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "CNG",
+    "transmission": "Manual",
+    "mileageKmL": null
+   },
+   {
+    "name": "Feel",
+    "price": 600000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Feel Optional",
+    "price": 703000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Turbo Feel",
+    "price": 758000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Feel Optional CNG",
+    "price": 758000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "CNG",
+    "transmission": "Manual",
+    "mileageKmL": null
+   },
+   {
+    "name": "Shine",
+    "price": 786000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Shine Dual Tone",
+    "price": 793000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Shine CNG",
+    "price": 816000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "CNG",
+    "transmission": "Manual",
+    "mileageKmL": null
+   },
+   {
+    "name": "Shine Dual Tone CNG",
+    "price": 831000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "CNG",
+    "transmission": "Manual",
+    "mileageKmL": null
+   },
+   {
+    "name": "Feel CNG",
+    "price": 845000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "CNG",
+    "transmission": "Manual",
+    "mileageKmL": null
+   },
+   {
+    "name": "Shine Turbo",
+    "price": 897000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Shine Turbo AT",
+    "price": 968000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Turbo Shine DT AT",
+    "price": 1015000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 19.3
+   },
+   {
+    "name": "Turbo Shine Sport Edition AT",
+    "price": 1021000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 19.3
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/citroen/c3",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Polar White",
+   "Perla Nera Black",
+   "Steel Grey",
+   "Garnet Red",
+   "Cosmo Blue"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/citroen/c3"
+ },
+ {
+  "manufacturer": "Citroen",
+  "model": "eC3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Hatchback",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "The eC3 (sold as the e-C3 X) is the all-electric version of the C3 hatchback, with a 29.2 kWh battery pack and a claimed range of 330 km (MIDC, updated September 2026). Its electric motor produces 57 PS and 143 Nm, and it retains the C3's 180 mm ground clearance and 315-litre boot.",
+  "keySpecs": {
+   "engine": "Electric motor, 29.2 kWh battery",
+   "power": "56.22 bhp",
+   "torque": "143 Nm",
+   "safetyRating": null,
+   "mileageKmL": null,
+   "bootSpaceL": 315,
+   "groundClearanceMm": 180
+  },
+  "features": [
+   "10.25-inch touchscreen with wireless Android Auto and Apple CarPlay",
+   "DC fast charging, 10-80% in 57 minutes",
+   "7-inch digital instrument cluster",
+   "Wireless phone charger",
+   "6 airbags on higher variants"
+  ],
+  "variants": [
+   {
+    "name": "Live",
+    "price": 1209000,
+    "priceType": "ex_showroom",
+    "engine": "29.2 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Live (O)",
+    "price": 1245000,
+    "priceType": "ex_showroom",
+    "engine": "29.2 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Shine",
+    "price": 1336000,
+    "priceType": "ex_showroom",
+    "engine": "29.2 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/citroen/ec3",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Cosmo Blue",
+   "Garnet Red",
+   "Deep Forest Green",
+   "Perla Nera Black",
+   "Steel Grey",
+   "Polar White"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/citroen/ec3"
+ },
+ {
+  "manufacturer": "Citroen",
+  "model": "Basalt",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Manual",
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "The Basalt (sold as the Basalt X) is Citroen's SUV-coupe for India, with a sloping roofline and a 470-litre boot. It is offered with a 1.2-litre naturally aspirated petrol and a 1.2-litre turbo-petrol, with manual and 6-speed automatic gearboxes.",
+  "keySpecs": {
+   "engine": "1199 cc",
+   "power": "80 - 109 bhp",
+   "torque": "115 Nm - 205 Nm",
+   "safetyRating": null,
+   "mileageKmL": 19.5,
+   "bootSpaceL": 470,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "360-degree camera",
+   "Ventilated front seats",
+   "Cruise control",
+   "25.6cm touchscreen with wireless Android Auto and Apple CarPlay",
+   "6 airbags on Max variants"
+  ],
+  "variants": [
+   {
+    "name": "You",
+    "price": 855000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 18
+   },
+   {
+    "name": "You Comfort Edition",
+    "price": 875000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 18
+   },
+   {
+    "name": "Plus",
+    "price": 999000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 18
+   },
+   {
+    "name": "Plus Comfort Edition",
+    "price": 999000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 18
+   },
+   {
+    "name": "You Turbo",
+    "price": 999000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 18
+   },
+   {
+    "name": "Max",
+    "price": 1134000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.5
+   },
+   {
+    "name": "Plus Turbo",
+    "price": 1157000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.5
+   },
+   {
+    "name": "Plus Turbo Comfort Edition",
+    "price": 1157000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.5
+   },
+   {
+    "name": "Max Turbo",
+    "price": 1262000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.5
+   },
+   {
+    "name": "Plus Turbo AT",
+    "price": 1282000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 18.7
+   },
+   {
+    "name": "Plus Turbo AT Comfort Edition",
+    "price": 1282000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 18.7
+   },
+   {
+    "name": "Max Turbo DT",
+    "price": 1284000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "mileageKmL": 19.5
+   },
+   {
+    "name": "Max Turbo AT",
+    "price": 1389000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 18.7
+   },
+   {
+    "name": "Max Turbo AT DT",
+    "price": 1411000,
+    "priceType": "ex_showroom",
+    "engine": "1.2L Turbo",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 18.7
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/citroen/basalt",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Galaxy Blue",
+   "Perla Nera Black",
+   "Polar White",
+   "Steel Grey",
+   "Garnet Red",
+   "Garnet Red With Perla Nera Black Roof",
+   "Polar White With Perla Nera Black Roof"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/citroen/basalt"
+ },
+ {
+  "manufacturer": "Citroen",
+  "model": "C5 Aircross",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "The C5 Aircross is Citroen's flagship premium SUV for India, sold in a single fully-loaded Shine trim (plus a Dual Tone version at the same price) powered by a 2.0-litre diesel engine producing 177 PS and 400 Nm with an 8-speed automatic. It rides on Citroen's Progressive Hydraulic Cushion suspension and has a 580-litre boot.",
+  "keySpecs": {
+   "engine": "1997 cc",
+   "power": "174.33 bhp",
+   "torque": "400 Nm",
+   "safetyRating": null,
+   "mileageKmL": 17.5,
+   "bootSpaceL": 580,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Progressive Hydraulic Cushion suspension",
+   "Panoramic sunroof",
+   "10-inch touchscreen with Android Auto and Apple CarPlay",
+   "Wireless phone charger",
+   "6 airbags",
+   "Individually sliding, reclining and foldable rear seats"
+  ],
+  "variants": [
+   {
+    "name": "Shine",
+    "price": 3732000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.5
+   },
+   {
+    "name": "Shine Dual Tone",
+    "price": 3732000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.5
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/citroen/c5-aircross",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Pearl White With Black Roof",
+   "Eclipse Blue With Black Roof",
+   "Pearl White",
+   "Cumulus Grey With Black Roof",
+   "Cumulus Grey",
+   "Pearl Nera Black",
+   "Eclipse Blue"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/citroen/c5-aircross"
+ },
+ {
+  "manufacturer": "Jeep",
+  "model": "Compass",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Diesel"
+  ],
+  "transmissions": [
+   "Manual",
+   "Automatic"
+  ],
+  "driveTrain": "FWD / 4WD",
+  "overview": "The Compass is Jeep's compact monocoque SUV for India, offered solely with a 2.0-litre Multijet II diesel engine with manual and 9-speed automatic gearboxes in FWD and 4x4 forms. It carries a 5-star Global NCAP safety rating.",
+  "keySpecs": {
+   "engine": "1956 cc",
+   "power": "168 bhp",
+   "torque": "350 Nm",
+   "safetyRating": "5 Star (Global NCAP)",
+   "mileageKmL": 17.1,
+   "bootSpaceL": 408,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "10.1-inch UConnect touchscreen with wireless Android Auto and Apple CarPlay",
+   "10.25-inch digital instrument cluster",
+   "Panoramic sunroof",
+   "Ventilated front seats",
+   "360-degree camera",
+   "ADAS Level 2 on Model S variants"
+  ],
+  "variants": [
+   {
+    "name": "2.0 Sport",
+    "price": 1829000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Sport AT",
+    "price": 2199000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "2.0 Longitude Opt",
+    "price": 2363000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "Trail Edition",
+    "price": 2366000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Limited Opt",
+    "price": 2483000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "Trail Edition AT",
+    "price": 2552000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Longitude Opt AT",
+    "price": 2570000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Model S Opt",
+    "price": 2670000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "85th Anniversary Edition",
+    "price": 2670000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Limited Opt FWD AT",
+    "price": 2690000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "Track Edition",
+    "price": 2695000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Model S Opt FWD AT",
+    "price": 2876000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "Track Edition AT",
+    "price": 2901000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 17.1
+   },
+   {
+    "name": "2.0 Model S Opt 4x4 AT",
+    "price": 3070000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 14.9
+   },
+   {
+    "name": "Track Edition AT 4X4",
+    "price": 3095000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 14.9
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/jeep/compass",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Grigio Magnesio",
+   "Galaxy Blue",
+   "Pearl White",
+   "Brilliant Black",
+   "Grigo Magnesio Grey",
+   "Exotica Red",
+   "Techno Metallic Green",
+   "Silvery Moon"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/jeep/compass"
+ },
+ {
+  "manufacturer": "Jeep",
+  "model": "Meridian",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Diesel"
+  ],
+  "transmissions": [
+   "Manual",
+   "Automatic"
+  ],
+  "driveTrain": "FWD / 4WD",
+  "overview": "The Meridian is Jeep's 7-seater monocoque SUV for India, offered solely with a 2.0-litre Multijet II diesel engine with manual and 9-speed automatic gearboxes in 4x2 and 4x4 forms. It carries a 5-star Global NCAP safety rating and is positioned as a Fortuner alternative.",
+  "keySpecs": {
+   "engine": "1956 cc",
+   "power": "168 - 172.36 bhp",
+   "torque": "350 Nm",
+   "safetyRating": "5 Star (Global NCAP)",
+   "mileageKmL": 14.1,
+   "bootSpaceL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "10.1-inch UConnect touchscreen",
+   "10.25-inch digital instrument cluster",
+   "Panoramic sunroof",
+   "Ventilated front seats",
+   "360-degree camera",
+   "ADAS Level 2 on Overland variants"
+  ],
+  "variants": [
+   {
+    "name": "Longitude 4x2",
+    "price": 2333000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 12
+   },
+   {
+    "name": "Longitude Plus 4x2",
+    "price": 2630000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 12
+   },
+   {
+    "name": "Longitude 4x2 AT",
+    "price": 2753000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 8.2
+   },
+   {
+    "name": "Longitude Plus 4x2 AT",
+    "price": 2939000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 8.2
+   },
+   {
+    "name": "Trail Edition",
+    "price": 3039000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 14.1
+   },
+   {
+    "name": "Limited Opt 4x2",
+    "price": 3045000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "mileageKmL": 12
+   },
+   {
+    "name": "Trail Edition AT",
+    "price": 3286000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 8.2
+   },
+   {
+    "name": "Limited Opt 4x2 AT",
+    "price": 3419000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 8.2
+   },
+   {
+    "name": "Limited Opt 4x4 AT",
+    "price": 3605000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 8.2
+   },
+   {
+    "name": "Overland 4x2 AT",
+    "price": 3605000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 8.5
+   },
+   {
+    "name": "Track Edition AT",
+    "price": 3639000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 14.1
+   },
+   {
+    "name": "Overland 4x4 AT",
+    "price": 3792000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 10
+   },
+   {
+    "name": "Track Edition 4x4 AT",
+    "price": 3826000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "mileageKmL": 10
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/jeep/meridian",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Galaxy Blue",
+   "Pearl White",
+   "Brilliant Black",
+   "Minimal Grey",
+   "Techno Metallic Green",
+   "Velvet Red",
+   "Silvery Moon",
+   "Magnesio Grey"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/jeep/meridian"
+ },
+ {
+  "manufacturer": "Jeep",
+  "model": "Wrangler",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "4WD",
+  "overview": "The Wrangler is Jeep's iconic off-roader for India, and the only SUV in India with a removable hardtop and doors. It is offered with a 2.0-litre GME T4 turbo-petrol engine and an 8-speed automatic with full-time 4WD.",
+  "keySpecs": {
+   "engine": "1995 cc",
+   "power": "268.2 bhp",
+   "torque": "400 Nm",
+   "safetyRating": null,
+   "mileageKmL": 11.4,
+   "bootSpaceL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Removable doors and rooftop with foldable windshield",
+   "12.3-inch Uconnect 5 touchscreen with wireless Android Auto and Apple CarPlay",
+   "6 airbags as standard",
+   "12-way power heated front seats",
+   "Rock-Trac 4WD with front and rear locking differentials on Rubicon",
+   "ADAS with adaptive cruise control"
+  ],
+  "variants": [
+   {
+    "name": "Unlimited",
+    "price": 6620000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 11.4
+   },
+   {
+    "name": "Rubicon",
+    "price": 7080000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 10.6
+   },
+   {
+    "name": "Whitecap Edition",
+    "price": 7355000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 10.6
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/jeep/wrangler",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Anvil Clear Coat",
+   "Back On Coloriser Olive",
+   "Fire Cracker Red",
+   "Black",
+   "Bright White",
+   "Billet"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/jeep/wrangler"
+ },
+ {
+  "manufacturer": "Jeep",
+  "model": "Grand Cherokee",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "4WD",
+  "overview": "The Grand Cherokee is Jeep's full-size 4x4 luxury flagship SUV for India, sold as a CBU in a single fully-loaded Limited (O) trim. It is powered by a 2.0-litre GME T4 turbo-petrol engine with an 8-speed automatic and Quadra-Trac I 4WD.",
+  "keySpecs": {
+   "engine": "1995 cc",
+   "power": "268.27 bhp",
+   "torque": "400 Nm",
+   "safetyRating": null,
+   "mileageKmL": 7.2,
+   "bootSpaceL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "ADAS Level 2 with adaptive cruise, blind spot and lane management",
+   "10.1-inch Uconnect 5 NAV touchscreen and 10.25-inch TFT cluster",
+   "Front passenger interactive display and head-up display",
+   "Dual-pane panoramic sunroof",
+   "9-speaker Alpine audio with subwoofer",
+   "8-way power heated and ventilated front leather seats with memory"
+  ],
+  "variants": [
+   {
+    "name": "Limited Opt",
+    "price": 6300000,
+    "priceType": "ex_showroom",
+    "engine": "2.0L",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "mileageKmL": 7.2
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/jeep/grand-cherokee",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Rocky Mountain",
+   "Diamond Black Crystal",
+   "Velvet Red",
+   "Bright White"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/jeep/grand-cherokee"
+ },
+ {
+  "manufacturer": "BYD",
+  "model": "Atto 3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "The Atto 3 is BYD's compact electric SUV for India, built on the born-EV e-Platform 3.0 with Blade Battery packs of 49.92 kWh (468 km ARAI claimed range) and 60.48 kWh (521 km ARAI claimed range). All variants use a 201 bhp front motor, and it carries a 5-star Global NCAP safety rating.",
+  "keySpecs": {
+   "engine": "Electric motor, 49.92 kWh / 60.48 kWh battery",
+   "power": "201 bhp",
+   "torque": "310 Nm",
+   "safetyRating": "5 Star (Global NCAP)",
+   "mileageKmL": null,
+   "bootSpaceL": 440,
+   "groundClearanceMm": 175
+  },
+  "features": [
+   "Rotating 12.8-inch touchscreen",
+   "Panoramic sunroof",
+   "7 airbags",
+   "Level 2 ADAS suite (Premium and above)",
+   "360-degree view monitor",
+   "V2L mobile power"
+  ],
+  "variants": [
+   {
+    "name": "Dynamic",
+    "price": 2499000,
+    "priceType": "ex_showroom",
+    "engine": "49.92 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Premium",
+    "price": 3035000,
+    "priceType": "ex_showroom",
+    "engine": "60.48 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Superior",
+    "price": 3449000,
+    "priceType": "ex_showroom",
+    "engine": "60.48 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/byd/atto-3",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Harbour Grey",
+   "Surf Blue",
+   "Ski White",
+   "Cosmos Black"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/byd/atto-3"
+ },
+ {
+  "manufacturer": "BYD",
+  "model": "Seal",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "The Seal is BYD's electric sports sedan for India, offered with a 61.44 kWh Blade Battery (510 km claimed range) and an 82.56 kWh pack (650 km in the Premium Range and 580 km in the Performance). The dual-motor Performance variant makes 523 bhp and does 0-100 km/h in 3.8 seconds, and the Seal carries a 5-star safety rating.",
+  "keySpecs": {
+   "engine": "Electric motor, 61.44 kWh / 82.56 kWh battery",
+   "power": "201.15 - 523 bhp",
+   "torque": "310 Nm - 670 Nm",
+   "safetyRating": "5 Star (Global NCAP)",
+   "mileageKmL": null,
+   "bootSpaceL": 400,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Rotating 15.6-inch touchscreen",
+   "9 airbags",
+   "Level 2 ADAS suite",
+   "12-speaker DYNAUDIO audio",
+   "Head-up display",
+   "Heated and ventilated front seats"
+  ],
+  "variants": [
+   {
+    "name": "Dynamic Range",
+    "price": 4150000,
+    "priceType": "ex_showroom",
+    "engine": "61.44 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Premium Range",
+    "price": 4620000,
+    "priceType": "ex_showroom",
+    "engine": "82.56 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Performance",
+    "price": 5365000,
+    "priceType": "ex_showroom",
+    "engine": "82.56 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/byd/seal",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Aurora White",
+   "Atlantic Grey",
+   "Arctic Blue",
+   "Cosmos Black"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/byd/seal"
+ },
+ {
+  "manufacturer": "BYD",
+  "model": "eMAX 7",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "MUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "The eMAX 7 is BYD's electric MPV for India, the facelifted successor to the e6, sold in 7-seat bench layout as the headline configuration with a 6-seat captain-seat option on every trim level. It offers 55.4 kWh (420 km claimed range) and 71.8 kWh (530 km claimed range) Blade Battery packs, with boot space of 180 litres with all rows up and 580 litres with the third row folded.",
+  "keySpecs": {
+   "engine": "Electric motor, 55.4 kWh / 71.8 kWh battery",
+   "power": "161 - 201 bhp",
+   "torque": "310 Nm",
+   "safetyRating": null,
+   "mileageKmL": null,
+   "bootSpaceL": 180,
+   "groundClearanceMm": 170
+  },
+  "features": [
+   "Rotating 12.8-inch touchscreen",
+   "6 airbags as standard",
+   "360-degree view monitor",
+   "V2L mobile power",
+   "Level 2 ADAS suite (Superior)",
+   "Panoramic glass roof (Superior)"
+  ],
+  "variants": [
+   {
+    "name": "Premium 6-Seater",
+    "price": 2690000,
+    "priceType": "ex_showroom",
+    "engine": "55.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Premium 7-Seater",
+    "price": 2750000,
+    "priceType": "ex_showroom",
+    "engine": "55.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Comfort 6-Seater",
+    "price": 2790000,
+    "priceType": "ex_showroom",
+    "engine": "71.8 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Comfort 7-Seater",
+    "price": 2830000,
+    "priceType": "ex_showroom",
+    "engine": "71.8 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Superior 6-Seater",
+    "price": 2930000,
+    "priceType": "ex_showroom",
+    "engine": "71.8 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Superior 7-Seater",
+    "price": 2990000,
+    "priceType": "ex_showroom",
+    "engine": "71.8 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/byd/emax-7",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Harbour Grey",
+   "Crystal White",
+   "Quartz Blue",
+   "Cosmos Black"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/byd/emax-7"
+ },
+ {
+  "manufacturer": "BYD",
+  "model": "Sealion 7",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "The Sealion 7 is BYD's electric coupe-SUV for India, built on the e-Platform 3.0 with Blade Battery packs of 71.8 kWh (520 km claimed range) and 82.56 kWh (567 km in the Premium and 542 km in the Performance). The dual-motor Performance variant makes 523 bhp and does 0-100 km/h in 4.5 seconds, and it carries a 5-star Euro NCAP safety rating.",
+  "keySpecs": {
+   "engine": "Electric motor, 71.8 kWh / 82.56 kWh battery",
+   "power": "228 - 523 bhp",
+   "torque": "380 Nm - 690 Nm",
+   "safetyRating": "5 Star (Euro NCAP)",
+   "mileageKmL": null,
+   "bootSpaceL": 500,
+   "groundClearanceMm": 163
+  },
+  "features": [
+   "Rotating 15.6-inch touchscreen",
+   "11 airbags",
+   "Level 2 ADAS suite",
+   "12-speaker DYNAUDIO audio",
+   "Panoramic glass roof",
+   "Head-up display"
+  ],
+  "variants": [
+   {
+    "name": "Dynamic",
+    "price": 4190000,
+    "priceType": "ex_showroom",
+    "engine": "71.8 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Premium",
+    "price": 4990000,
+    "priceType": "ex_showroom",
+    "engine": "82.56 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Premium Festive Edition",
+    "price": 5060000,
+    "priceType": "ex_showroom",
+    "engine": "82.56 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   },
+   {
+    "name": "Performance",
+    "price": 5590000,
+    "priceType": "ex_showroom",
+    "engine": "82.56 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "mileageKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom India prices, as listed on source",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/byd/sealion-7",
+  "priceVerifiedDate": "2026-11-09",
+  "colors": [
+   "Aurora White",
+   "Gray",
+   "Cosmic Black",
+   "Atlantis Gray"
+  ],
+  "colorsSourceName": "CarDekho",
+  "colorsSourceUrl": "https://www.cardekho.com/byd/sealion-7"
+ }
+]

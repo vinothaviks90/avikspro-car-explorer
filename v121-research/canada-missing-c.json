@@ -1,0 +1,691 @@
+[
+ {
+  "bodyType": "Sedan",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "10.25-inch navigation system with Apple CarPlay and Android Auto",
+   "Heated and ventilated front seats, heated steering wheel",
+   "Lexicon 15-speaker premium audio (Prestige and above)",
+   "Surround View Monitor (Prestige and above)",
+   "Wireless phone charging"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 297,
+   "engine": "2.5L turbocharged 4-cylinder",
+   "fuelEconomyL100km": 10.2,
+   "groundClearanceMm": null,
+   "power": "300 hp",
+   "safetyRating": null,
+   "torque": "311 lb-ft"
+  },
+  "manufacturer": "Genesis",
+  "model": "G70",
+  "overview": "Compact luxury sports sedan sold in Canada with standard all-wheel drive and seating for five. It offers a 300 hp 2.5L turbocharged four-cylinder or a 368 hp 3.3L twin-turbo V6, including a limited Graphite Special Edition for 2026. Genesis Canada sells it at a fixed all-inclusive price that includes freight/PDI and fees.",
+  "priceNote": "Genesis Canada all-inclusive One Price: MSRP includes freight/PDI and fees, before sales taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "AutoTrader.ca (The Car Guide data) / The Car Guide",
+  "sourceUrl": "https://www.autotrader.ca/research/genesis/g70/2026/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.2,
+    "name": "2.5T Advanced",
+    "price": 56000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.2,
+    "name": "2.5T Prestige",
+    "price": 61000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.3L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.7,
+    "name": "3.3T Sport",
+    "price": 67000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.3L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.7,
+    "name": "3.3T Graphite Special Edition",
+    "price": 69500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Sedan",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "27-inch OLED integrated display",
+   "Bang & Olufsen 18-speaker audio",
+   "Heated and ventilated front seats, heated rear seats",
+   "Head-up display",
+   "Sunroof"
+  ],
+  "freightPdi": 0,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 371,
+   "engine": "2.5L turbocharged 4-cylinder",
+   "fuelEconomyL100km": 10.4,
+   "groundClearanceMm": null,
+   "power": "300 hp",
+   "safetyRating": null,
+   "torque": "311 lb-ft"
+  },
+  "manufacturer": "Genesis",
+  "model": "G80",
+  "overview": "Mid-size luxury sedan sold in Canada with standard all-wheel drive and seating for five. It offers a 300 hp 2.5L turbocharged four-cylinder or a 375 hp 3.5L twin-turbo V6, and a new Prestige Black trim joins the range for 2026.",
+  "priceNote": "Genesis Canada all-inclusive One Price: MSRP includes freight/PDI (retailer lists Freight & PDI as $0), before sales taxes; Prestige Black totals $90,100 with the $100 A/C excise tax",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "AutoTrader.ca (The Car Guide data) / The Car Guide / Zanchin Automotive Group (Genesis retailer)",
+  "sourceUrl": "https://www.autotrader.ca/research/genesis/g80/2026/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.4,
+    "name": "2.5T Advanced",
+    "price": 74500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.9,
+    "name": "3.5T Sport",
+    "price": 90000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.9,
+    "name": "3.5T Prestige Black",
+    "price": 90000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "84 kWh battery with up to 430 km range (Advanced)",
+   "Surround-view camera",
+   "Head-up display",
+   "Heated and ventilated front seats, heated steering wheel",
+   "Wireless phone charging"
+  ],
+  "freightPdi": 0,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "keySpecs": {
+   "cargoL": 680,
+   "engine": "Dual electric motors, 84 kWh battery",
+   "fuelEconomyL100km": 2.5,
+   "groundClearanceMm": null,
+   "power": "429 hp (483 hp with Boost Mode)",
+   "safetyRating": null,
+   "torque": "516 lb-ft"
+  },
+  "manufacturer": "Genesis",
+  "model": "GV60",
+  "overview": "All-electric compact luxury SUV sold in Canada with dual-motor all-wheel drive, an 84 kWh battery and seating for five. The Advanced offers 314 hp and up to 430 km of range; the Sport offers 429 hp (483 hp with Boost Mode) and 406 km of range.",
+  "priceNote": "Genesis Canada all-inclusive One Price: MSRP includes freight/PDI (retailer lists Freight & PDI as $0), before sales taxes; totals are $75,600 (Advanced) and $84,100 (Sport) with the $100 A/C excise tax",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "Zanchin Automotive Group (Genesis retailer, Canada) / The Car Guide",
+  "sourceUrl": "https://www.zanchinauto.com/new/2026-Genesis-GV60.html",
+  "status": "current",
+  "transmissions": [
+   "Single-speed"
+  ],
+  "variants": [
+   {
+    "engine": "Dual electric motors, 84 kWh battery",
+    "fuel": "Electric",
+    "fuelEconomyL100km": 2.5,
+    "name": "Advanced AWD",
+    "price": 75500,
+    "priceType": "msrp",
+    "transmission": "Single-speed"
+   },
+   {
+    "engine": "Dual electric motors, 84 kWh battery",
+    "fuel": "Electric",
+    "fuelEconomyL100km": 2.6,
+    "name": "Sport AWD",
+    "price": 84000,
+    "priceType": "msrp",
+    "transmission": "Single-speed"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "27-inch OLED integrated display",
+   "Wireless Apple CarPlay and Android Auto",
+   "Forward Collision-Avoidance Assist",
+   "Blind-Spot Collision-Avoidance Assist",
+   "Smart Cruise Control with Stop & Go",
+   "Genesis Connected Services"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 819,
+   "engine": "2.5L turbocharged 4-cylinder",
+   "fuelEconomyL100km": 10.6,
+   "groundClearanceMm": 185,
+   "power": "300 hp",
+   "safetyRating": null,
+   "torque": "311 lb-ft"
+  },
+  "manufacturer": "Genesis",
+  "model": "GV70",
+  "overview": "Compact luxury SUV sold in Canada with a 2.5L turbocharged four-cylinder (300 hp) or a 3.5L twin-turbo V6 (375 hp), an 8-speed automatic and standard all-wheel drive, seating five. The Electrified GV70 is sold as a separate model and is not included here.",
+  "priceNote": "Genesis Canada One Price Promise: fixed all-in retail pricing includes freight, PDI and fees before sales taxes. Figures recorded are the published Canadian MSRPs as listed on source, recorded with priceType msrp. Electrified GV70 ($78,500-$88,500) is a separate model and is excluded.",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "Unhaggle / AutoTrader.ca (The Car Guide data)",
+  "sourceUrl": "https://unhaggle.com/2026-Genesis-GV70-Canada-Prices/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.6,
+    "name": "2.5T Advanced",
+    "price": 60000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.6,
+    "name": "2.5T Advanced Tech Pkg",
+    "price": 67500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.6,
+    "name": "2.5T Prestige",
+    "price": 73000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.4,
+    "name": "3.5T Sport (Quilting)",
+    "price": 84000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.4,
+    "name": "3.5T Sport (Suede)",
+    "price": 84000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "27-inch OLED integrated display",
+   "Panoramic sunroof",
+   "Nappa leather seating (Prestige)",
+   "Heated and ventilated front seats"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": null,
+   "engine": "2.5L turbocharged 4-cylinder",
+   "fuelEconomyL100km": 11.2,
+   "groundClearanceMm": null,
+   "power": "300 hp",
+   "safetyRating": null,
+   "torque": "311 lb-ft"
+  },
+  "manufacturer": "Genesis",
+  "model": "GV80",
+  "overview": "Midsize luxury SUV sold in Canada with a 2.5L turbocharged four-cylinder (300 hp) or a 3.5L twin-turbo V6 (375 hp), an 8-speed automatic and standard all-wheel drive. In Canada the 2.5T models are two-row, five-passenger vehicles, while the 3.5T models add a third row for up to seven passengers. The GV80 Coupe is a separate model and is not included here.",
+  "priceNote": "Genesis Canada One Price Promise: fixed all-in retail pricing includes freight, PDI and fees before sales taxes. Figures recorded are the published Canadian MSRPs as listed on source (source lists the GV80 SUV range as $76,500-$100,000), recorded with priceType msrp. The 2.5T Advanced Technology Package price is the $82,000 top of the Advanced 2.5T range listed on the source page. GV80 Coupe ($105,500-$108,000) is a separate model and is excluded.",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 7,
+  "sourceName": "AutoTrader.ca (The Car Guide data)",
+  "sourceUrl": "https://www.autotrader.ca/research/genesis/gv80/2026/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.2,
+    "name": "2.5T Advanced",
+    "price": 76500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.5L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.2,
+    "name": "2.5T Advanced Technology Package",
+    "price": 82000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.6,
+    "name": "3.5T Advanced",
+    "price": 87000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.6,
+    "name": "3.5T Prestige",
+    "price": 97500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.6,
+    "name": "3.5T Prestige Black",
+    "price": 100000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Heated front seats",
+   "Apple CarPlay and Android Auto",
+   "Adaptive cruise control",
+   "Blind spot detection",
+   "Forward collision warning",
+   "Remote engine start"
+  ],
+  "freightPdi": 2595,
+  "fuelTypes": [
+   "Gasoline",
+   "Plug-in Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 962,
+   "engine": "2.0L turbocharged 4-cylinder",
+   "fuelEconomyL100km": 9.9,
+   "groundClearanceMm": null,
+   "power": "250 hp",
+   "safetyRating": null,
+   "torque": "275 lb-ft"
+  },
+  "manufacturer": "Lincoln",
+  "model": "Corsair",
+  "overview": "Compact luxury SUV sold in Canada with a 2.0L turbocharged four-cylinder (250 hp) and standard all-wheel drive, seating five. A Grand Touring plug-in hybrid trim with a 2.5L powertrain (266 hp) is also sold in Canada.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source; freight/PDI (destination & delivery) of $2,595 is additional, per The Car Guide specifications page for the 2026 Corsair Premiere (MSRP $50,190, Fees $2,595)",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "AutoTrader.ca (The Car Guide data) / The Car Guide",
+  "sourceUrl": "https://www.autotrader.ca/research/lincoln/corsair/2026/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.9,
+    "name": "Premiere",
+    "price": 50190,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.0L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.9,
+    "name": "Reserve",
+    "price": 57600,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.5L plug-in hybrid",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": 7.1,
+    "name": "Grand Touring",
+    "price": 59990,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "48-inch panoramic dashboard display with 11.1-inch centre touchscreen (Lincoln Digital Experience)",
+   "Lincoln BlueCruise hands-free highway driving",
+   "Lincoln Co-Pilot360 driver assistance with 360-degree camera",
+   "Wireless charging pad",
+   "Power liftgate"
+  ],
+  "freightPdi": 2595,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 1053,
+   "engine": "2.0L turbocharged 4-cylinder",
+   "fuelEconomyL100km": 9.9,
+   "groundClearanceMm": null,
+   "power": "250 hp",
+   "safetyRating": null,
+   "torque": "280 lb-ft"
+  },
+  "manufacturer": "Lincoln",
+  "model": "Nautilus",
+  "overview": "Two-row midsize luxury SUV built in China, sold in Canada with a 2.0L turbocharged gas engine or a hybrid powertrain, both with standard all-wheel drive and seating for five. The hybrid returned to Canada in 2026 under the new quota for Chinese-made electrified vehicles after imports stopped in late 2024. The hybrid is offered on both the Premiere and Reserve trims as a $3,500 powertrain upgrade over the gas model.",
+  "priceNote": "Base MSRP before freight/PDI ($2,595) and taxes. Gas Premiere/Reserve MSRPs as listed on Unhaggle and AutoTrader.ca (The Car Guide data). Hybrid prices are the gas MSRP plus $3,500: CarGurus Canada's Nautilus buying guide (opened) states 2026 pricing of $63,545 for Premiere and $73,345 for Reserve including destination charges and fees (which equals gas MSRP + $2,595 freight + $100 A/C tax) and that adding the hybrid powertrain tacks $3,500 onto the price of each model. Note: a The Car Guide news article (opened) gave a conflicting hybrid starting figure of $63,096 described as retail/all-inclusive, which could not be reconciled with the MSRP sources above.",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "Unhaggle / AutoTrader.ca (The Car Guide data) / CarGurus Canada buying guide",
+  "sourceUrl": "https://unhaggle.com/2026-Lincoln-Nautilus-Canada-Prices/",
+  "status": "current",
+  "transmissions": [
+   "Automatic",
+   "eCVT"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.9,
+    "name": "Premiere",
+    "price": 60850,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.0L turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.9,
+    "name": "Reserve",
+    "price": 70650,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.0L turbo hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 7.9,
+    "name": "Premiere Hybrid",
+    "price": 64350,
+    "priceType": "msrp",
+    "transmission": "eCVT"
+   },
+   {
+    "engine": "2.0L turbo hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 7.9,
+    "name": "Reserve Hybrid",
+    "price": 74150,
+    "priceType": "msrp",
+    "transmission": "eCVT"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Lincoln BlueCruise hands-free highway driving (4 years included)",
+   "Panoramic Vista Roof",
+   "13.2-inch touchscreen with Lincoln Digital Experience and 5G modem",
+   "Lincoln Co-Pilot360 Drive 2.0 with 360-degree camera",
+   "Heated and ventilated front seats, PowerFold third row",
+   "Class III Trailer Tow Package (up to 2,268 kg / 5,000 lb towing)"
+  ],
+  "freightPdi": 2595,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 467,
+   "engine": "3.0L twin-turbocharged V6",
+   "fuelEconomyL100km": 11.9,
+   "groundClearanceMm": null,
+   "power": "400 hp",
+   "safetyRating": null,
+   "torque": "415 lb-ft"
+  },
+  "manufacturer": "Lincoln",
+  "model": "Aviator",
+  "overview": "Three-row midsize luxury SUV sold in Canada with a 3.0L twin-turbo V6 and standard all-wheel drive. In Canada it is offered in two retail trims, Premiere and Reserve (the Black Label and Livery versions listed in US/global data have no Canadian retail price). It seats a maximum of seven: it comes standard with second-row captain's chairs for six passengers, and an available second-row bench raises capacity to seven.",
+  "priceNote": "Base MSRP before freight/PDI ($2,595) and taxes, as listed on the AutoTrader.ca 2026 Aviator research page (opened, live crawl 2026-11-09). Note: AutoTrader.ca's Lincoln brand overview page (also opened) lists The Car Guide MSRPs $500 lower ($77,200 Premiere / $80,000 Reserve); the model-specific research page figures are used here. Canada trim availability (Premiere and Reserve only) confirmed on Bayfield Lincoln's 2026 Aviator Canada FAQ page (opened).",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 7,
+  "sourceName": "AutoTrader.ca (The Car Guide data) / Bayfield Lincoln Canada FAQ",
+  "sourceUrl": "https://www.autotrader.ca/research/lincoln/aviator/2026/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.9,
+    "name": "Premiere",
+    "price": 77700,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.9,
+    "name": "Reserve",
+    "price": 80500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "4WD",
+  "features": [
+   "Revel Ultima 3D audio system with 28 speakers",
+   "Lincoln Digital Experience with Google Maps and wireless Apple CarPlay/Android Auto",
+   "Lincoln Connectivity Package with 5G (4-year plan)",
+   "22-inch aluminum wheels",
+   "Tri-zone automatic climate control"
+  ],
+  "freightPdi": 2595,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": null,
+   "engine": "3.5L twin-turbocharged V6",
+   "fuelEconomyL100km": 13.6,
+   "groundClearanceMm": null,
+   "power": "440 hp",
+   "safetyRating": null,
+   "torque": "510 lb-ft"
+  },
+  "manufacturer": "Lincoln",
+  "model": "Navigator",
+  "overview": "Full-size three-row luxury SUV sold in Canada with a 3.5L twin-turbo V6 and standard four-wheel drive, in Premiere, Reserve and Black Label trims. Every trim is also sold as an extended-wheelbase Navigator L version for $4,000 more, giving six variants in total. It seats seven or eight depending on the second-row configuration (captain's chairs for seven, bench for eight), with the L adding cargo space behind the third row.",
+  "priceNote": "Base MSRP before freight/PDI ($2,595) and taxes. AutoTrader.ca's 2026 Navigator research page (opened) lists each trim as a range spanning the standard and L versions (Premiere $119,495-$123,495; Reserve $128,995-$132,995; Black Label $148,995-$152,995), and its Lincoln overview page (opened) confirms Navigator $119,495-$148,995 and Navigator L $123,495-$152,995 before $2,595 in fees. Reserve ($128,995) and Reserve L ($132,995) MSRPs were also individually confirmed on Sarnia Lincoln Canada trim pages (opened), each showing freight & PDI of $2,595 plus $100 A/C tax on top of MSRP.",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 8,
+  "sourceName": "AutoTrader.ca (The Car Guide data) / Sarnia Lincoln (Canada)",
+  "sourceUrl": "https://www.autotrader.ca/research/lincoln/navigator/2026/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.6,
+    "name": "Premiere",
+    "price": 119495,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.2,
+    "name": "Premiere L",
+    "price": 123495,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.6,
+    "name": "Reserve",
+    "price": 128995,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.2,
+    "name": "Reserve L",
+    "price": 132995,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.6,
+    "name": "Black Label",
+    "price": 148995,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.5L twin-turbo V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.2,
+    "name": "Black Label L",
+    "price": 152995,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ }
+]

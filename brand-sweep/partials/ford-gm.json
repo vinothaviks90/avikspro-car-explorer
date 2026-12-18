@@ -1,0 +1,1151 @@
+[
+  {
+    "manufacturer": "Ford",
+    "model": "Escape",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Compact SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid",
+      "Plug-in Hybrid"
+    ],
+    "transmissions": [
+      "8-speed automatic",
+      "CVT"
+    ],
+    "driveTrain": "FWD or AWD",
+    "overview": "Final model year for the Escape in North America: production ended in December 2025 and the 2026 model is sold new in Canada from remaining stock, with gas, hybrid and plug-in hybrid versions.",
+    "keySpecs": {
+      "engine": "1.5L EcoBoost I-3 turbo (2.0L EcoBoost I-4 and 2.5L hybrid/plug-in hybrid also offered)",
+      "power": "180 hp (1.5L); up to 250 hp (2.0L)",
+      "torque": "199 lb-ft (1.5L); up to 280 lb-ft (2.0L)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.0,
+      "cargoL": 1851,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Blind spot detection standard",
+      "Forward collision warning with automatic emergency braking standard",
+      "Apple CarPlay and Android Auto standard",
+      "Wi-Fi hotspot standard",
+      "Plug-in hybrid version rated at 5.9 L/100km combined"
+    ],
+    "variants": [
+      {
+        "name": "Active FWD",
+        "price": 33499,
+        "priceType": "msrp",
+        "engine": "1.5L EcoBoost I-3",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.0
+      },
+      {
+        "name": "Active AWD",
+        "price": 36099,
+        "priceType": "msrp",
+        "engine": "1.5L EcoBoost I-3",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.4
+      },
+      {
+        "name": "ST-Line",
+        "price": 38099,
+        "priceType": "msrp",
+        "engine": "1.5L EcoBoost I-3",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.4
+      },
+      {
+        "name": "ST-Line Select",
+        "price": 40599,
+        "priceType": "msrp",
+        "engine": "2.0L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 9.1
+      },
+      {
+        "name": "Plug-in Hybrid",
+        "price": 41599,
+        "priceType": "msrp",
+        "engine": "2.5L I-4 plug-in hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 5.9
+      },
+      {
+        "name": "Platinum",
+        "price": 42849,
+        "priceType": "msrp",
+        "engine": "2.0L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "ST-Line Elite",
+        "price": 44349,
+        "priceType": "msrp",
+        "engine": "2.0L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "ST-Line Select Hybrid",
+        "price": 44599,
+        "priceType": "msrp",
+        "engine": "2.5L I-4 hybrid",
+        "fuel": "Hybrid",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 6.0
+      },
+      {
+        "name": "ST-Line Elite Hybrid",
+        "price": 48349,
+        "priceType": "msrp",
+        "engine": "2.5L I-4 hybrid",
+        "fuel": "Hybrid",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 6.0
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "The Car Guide",
+    "sourceUrl": "https://www.guideautoweb.com/en/makes/ford/escape/2026/specifications/active-fwd/",
+    "freightPdi": 2295,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2023_Ford_Escape_Plug-In_Hybrid%2C_front_NYIAS_2023.jpg/1280px-2023_Ford_Escape_Plug-In_Hybrid%2C_front_NYIAS_2023.jpg",
+    "imageCredit": "Kevauto",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Ford_Escape_Plug-In_Hybrid,_front_NYIAS_2023.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2022_Ford_Escape_interior.jpg/1280px-2022_Ford_Escape_interior.jpg",
+    "interiorCredit": "deathpallie325",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Ford_Escape_interior.jpg"
+  },
+  {
+    "manufacturer": "Ford",
+    "model": "Bronco",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV (2-door and 4-door off-road)",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "7-speed manual",
+      "10-speed automatic"
+    ],
+    "driveTrain": "4WD",
+    "overview": "Body-on-frame off-road SUV with removable doors and roof, sold as a two-door (4 seats) or four-door (5 seats) with standard 4WD; a 7-speed manual is still offered with the 2.3L engine.",
+    "keySpecs": {
+      "engine": "2.3L EcoBoost I-4 (2.7L EcoBoost V6 and 3.0L EcoBoost V6 Raptor also offered)",
+      "power": "300 hp (2.3L); up to 418 hp (Raptor)",
+      "torque": "325 lb-ft (2.3L); up to 440 lb-ft (Raptor)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 12.0,
+      "cargoL": null,
+      "groundClearanceMm": 212
+    },
+    "features": [
+      "Removable doors and roof panels",
+      "Standard 4WD on every model",
+      "7-speed manual with crawler gear available (2.3L)",
+      "Sasquatch package with 35-inch tires and locking differentials available",
+      "Towing up to 3,500 lb (4,500 lb on Raptor)"
+    ],
+    "variants": [
+      {
+        "name": "Base",
+        "price": 51765,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "7-speed manual",
+        "fuelEconomyL100km": 12.1
+      },
+      {
+        "name": "Big Bend",
+        "price": 55465,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "7-speed manual",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Outer Banks",
+        "price": 63140,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 12.0
+      },
+      {
+        "name": "Badlands",
+        "price": 65660,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "7-speed manual",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Heritage Edition",
+        "price": 69010,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "7-speed manual",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Stroppe Edition",
+        "price": 93245,
+        "priceType": "msrp",
+        "engine": "2.7L EcoBoost V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 13.8
+      },
+      {
+        "name": "Raptor",
+        "price": 108690,
+        "priceType": "msrp",
+        "engine": "3.0L EcoBoost V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 15.3
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (The Car Guide MSRPs; Ford Canada figures for Raptor)",
+    "sourceUrl": "https://www.autotrader.ca/research/ford/bronco/",
+    "freightPdi": 2495,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2021_Ford_Bronco_Big_Bend%2C_Front_Left%2C_07-11-2021.jpg/1280px-2021_Ford_Bronco_Big_Bend%2C_Front_Left%2C_07-11-2021.jpg",
+    "imageCredit": "SsmIntrigue",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2021_Ford_Bronco_Big_Bend,_Front_Left,_07-11-2021.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2022_Ford_Bronco_interior.jpg/1280px-2022_Ford_Bronco_interior.jpg",
+    "interiorCredit": "deathpallie325",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_interior.jpg"
+  },
+  {
+    "manufacturer": "Ford",
+    "model": "Bronco Sport",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Compact SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "8-speed automatic"
+    ],
+    "driveTrain": "4x4",
+    "overview": "Unibody compact SUV on Ford's C2 platform with standard 4x4, G.O.A.T. Modes and Bronco styling; the Badlands gets a 2.0L EcoBoost and advanced 4x4.",
+    "keySpecs": {
+      "engine": "1.5L EcoBoost I-3 (2.0L EcoBoost I-4 on Badlands)",
+      "power": "180 hp (1.5L); 250 hp (2.0L Badlands)",
+      "torque": "200 lb-ft (1.5L); 280 lb-ft (Badlands)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.6,
+      "cargoL": 1846,
+      "groundClearanceMm": 198
+    },
+    "features": [
+      "Standard 4x4 on all models",
+      "G.O.A.T. Modes terrain management (5 modes; 7 on Badlands)",
+      "13.2-inch SYNC 4 touchscreen with wireless Apple CarPlay and Android Auto",
+      "Sasquatch package available on Outer Banks and Badlands",
+      "Towing up to 2,700 lb (Badlands)"
+    ],
+    "variants": [
+      {
+        "name": "Big Bend",
+        "price": 39395,
+        "priceType": "msrp",
+        "engine": "1.5L EcoBoost I-3",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.6
+      },
+      {
+        "name": "Heritage",
+        "price": 42795,
+        "priceType": "msrp",
+        "engine": "1.5L EcoBoost I-3",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.6
+      },
+      {
+        "name": "Outer Banks",
+        "price": 43495,
+        "priceType": "msrp",
+        "engine": "1.5L EcoBoost I-3",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.6
+      },
+      {
+        "name": "Badlands",
+        "price": 47795,
+        "priceType": "msrp",
+        "engine": "2.0L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 10.1
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca",
+    "sourceUrl": "https://www.autotrader.ca/editorial/fun-adventure/the-ford-bronco-sport-heritage-is-actually-a-gremlin/",
+    "freightPdi": 2395,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ford_Bronco_Sport_Badlands_1X7A0168.jpg/1280px-Ford_Bronco_Sport_Badlands_1X7A0168.jpg",
+    "imageCredit": "Alexander Migl",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Ford_Bronco_Sport_Badlands_1X7A0168.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2022_Ford_Bronco_Sport_interior.jpg/1280px-2022_Ford_Bronco_Sport_interior.jpg",
+    "interiorCredit": "deathpallie325",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_Sport_interior.jpg"
+  },
+  {
+    "manufacturer": "Ford",
+    "model": "Ranger",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Midsize pickup truck (crew cab)",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "10-speed automatic"
+    ],
+    "driveTrain": "4x4",
+    "overview": "Midsize pickup sold in Canada only as a four-door crew cab with 4x4 on every trim, a 10-speed automatic and up to 7,500 lb of towing; the Raptor tops the range with a 405 hp 3.0L V6.",
+    "keySpecs": {
+      "engine": "2.3L EcoBoost I-4 (2.7L and 3.0L EcoBoost V6 also offered)",
+      "power": "270 hp (2.3L); up to 405 hp (Raptor)",
+      "torque": "310 lb-ft (2.3L); up to 430 lb-ft (Raptor)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 11.2,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "4x4 standard on every trim in Canada",
+      "Towing up to 7,500 lb with the Trailer Tow Package",
+      "Crew cab with 5-ft bed only in Canada",
+      "Raptor model with 405 hp 3.0L twin-turbo V6",
+      "Built in Wayne, Michigan"
+    ],
+    "variants": [
+      {
+        "name": "XL",
+        "price": 42870,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.2
+      },
+      {
+        "name": "XLT",
+        "price": 46580,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.2
+      },
+      {
+        "name": "XLT V6",
+        "price": 52025,
+        "priceType": "msrp",
+        "engine": "2.7L EcoBoost V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.6
+      },
+      {
+        "name": "Lariat",
+        "price": 55095,
+        "priceType": "msrp",
+        "engine": "2.3L EcoBoost I-4",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.2
+      },
+      {
+        "name": "Lariat V6",
+        "price": 57990,
+        "priceType": "msrp",
+        "engine": "2.7L EcoBoost V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.6
+      },
+      {
+        "name": "Raptor",
+        "price": 79120,
+        "priceType": "msrp",
+        "engine": "3.0L EcoBoost V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 14.0
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (The Car Guide MSRPs)",
+    "sourceUrl": "https://www.autotrader.ca/research/ford/ranger/",
+    "freightPdi": 2495,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2024_Ford_Ranger_V6_Limited_%28Argentina%29%2C_front_side.jpg/1280px-2024_Ford_Ranger_V6_Limited_%28Argentina%29%2C_front_side.jpg",
+    "imageCredit": "Just a Man",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Ford_Ranger_V6_Limited_(Argentina),_front_side.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2024_Ford_Ranger_interior.jpg/1280px-2024_Ford_Ranger_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Ford_Ranger_interior.jpg"
+  },
+  {
+    "manufacturer": "Ford",
+    "model": "Mustang Mach-E",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Compact SUV (electric crossover)",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Single-speed automatic"
+    ],
+    "driveTrain": "RWD or eAWD",
+    "overview": "All-electric compact SUV with a 73 to 91 kWh battery, rear- or all-wheel drive and 380 to 515 km of range; GT and Rally models make 480 hp.",
+    "keySpecs": {
+      "engine": "Electric motor(s); 73 kWh Standard Range, 88 kWh Extended Range or 91 kWh (GT/Rally) battery",
+      "power": "264 hp (Standard Range RWD); up to 480 hp (GT/Rally)",
+      "torque": "387 lb-ft; up to 700 lb-ft (Rally)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Up to 515 km of range (Premium Extended Range RWD)",
+      "IIHS 2026 TOP SAFETY PICK",
+      "8-year/160,000 km high-voltage battery warranty",
+      "Six Select and Premium versions on Transport Canada's federal EV rebate list for 2026",
+      "Built in Cuautitlan Izcalli, Mexico"
+    ],
+    "variants": [
+      {
+        "name": "Select",
+        "price": 46590,
+        "priceType": "msrp",
+        "engine": "Electric motor, 73 kWh Standard Range battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Premium",
+        "price": 48590,
+        "priceType": "msrp",
+        "engine": "Electric motor, 73 kWh Standard Range battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "GT",
+        "price": 63090,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 91 kWh battery, eAWD",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Rally",
+        "price": 68590,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 91 kWh battery, eAWD",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (Ford Canada Build & Price starting prices)",
+    "sourceUrl": "https://www.autotrader.ca/research/ford/mustang mach-e/?srsltid=_removed_",
+    "freightPdi": 2595,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ford_Mustang_Mach-E_IAA_2021_1X7A0236.jpg/1280px-Ford_Mustang_Mach-E_IAA_2021_1X7A0236.jpg",
+    "imageCredit": "Alexander Migl",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_IAA_2021_1X7A0236.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2021_Ford_Mustang_Mach-E_Standard_Range_Interior.jpg/1280px-2021_Ford_Mustang_Mach-E_Standard_Range_Interior.jpg",
+    "interiorCredit": "Vauxford",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E_Standard_Range_Interior.jpg"
+  },
+  {
+    "manufacturer": "Chevrolet",
+    "model": "Trax",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Subcompact SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "6-speed automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Chevrolet's entry-level SUV: front-wheel drive only, with a 1.2L turbo three-cylinder, a 6-speed automatic and up to 1,531 L of cargo space. The base LS trim was dropped for 2026.",
+    "keySpecs": {
+      "engine": "ECOTEC 1.2L Turbo I-3",
+      "power": "137 hp",
+      "torque": "162 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.1,
+      "cargoL": 1531,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Chevrolet Safety Assist standard",
+      "Available 11-inch touchscreen",
+      "Wireless Apple CarPlay and Android Auto",
+      "Front-wheel drive only across the lineup",
+      "Maximum cargo volume of 1,531 L"
+    ],
+    "variants": [
+      {
+        "name": "1RS",
+        "price": 26899,
+        "priceType": "msrp",
+        "engine": "ECOTEC 1.2L Turbo I-3",
+        "fuel": "Gasoline",
+        "transmission": "6-speed automatic",
+        "fuelEconomyL100km": 8.1
+      },
+      {
+        "name": "LT",
+        "price": 27899,
+        "priceType": "msrp",
+        "engine": "ECOTEC 1.2L Turbo I-3",
+        "fuel": "Gasoline",
+        "transmission": "6-speed automatic",
+        "fuelEconomyL100km": 8.1
+      },
+      {
+        "name": "2RS",
+        "price": 30099,
+        "priceType": "msrp",
+        "engine": "ECOTEC 1.2L Turbo I-3",
+        "fuel": "Gasoline",
+        "transmission": "6-speed automatic",
+        "fuelEconomyL100km": 8.1
+      },
+      {
+        "name": "ACTIV",
+        "price": 30099,
+        "priceType": "msrp",
+        "engine": "ECOTEC 1.2L Turbo I-3",
+        "fuel": "Gasoline",
+        "transmission": "6-speed automatic",
+        "fuelEconomyL100km": 8.1
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (The Car Guide MSRPs)",
+    "sourceUrl": "https://www.autotrader.ca/research/chevrolet/trax/",
+    "freightPdi": 2300,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/2024_Chevrolet_Trax_2RS%2C_front_left%2C_12-10-2023.jpg/1280px-2024_Chevrolet_Trax_2RS%2C_front_left%2C_12-10-2023.jpg",
+    "imageCredit": "MercurySable99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Trax_2RS,_front_left,_12-10-2023.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Chevrolet",
+    "model": "Equinox",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Compact SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "CVT",
+      "8-speed automatic"
+    ],
+    "driveTrain": "FWD or AWD",
+    "overview": "Compact SUV with a 175 hp 1.5L turbo four; front-wheel drive is offered only on the base LT (with a CVT), while AWD models use an 8-speed automatic. Maximum cargo space is 1,798 L.",
+    "keySpecs": {
+      "engine": "1.5L Turbo I-4",
+      "power": "175 hp",
+      "torque": "184 lb-ft (FWD); 203 lb-ft (AWD)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.7,
+      "cargoL": 1798,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "11.3-inch touchscreen standard",
+      "Chevrolet Safety Assist standard",
+      "Drive mode selector",
+      "Up to 1,798 L of cargo space",
+      "AWD models tow up to 680 kg"
+    ],
+    "variants": [
+      {
+        "name": "LT FWD",
+        "price": 33999,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 8.7
+      },
+      {
+        "name": "LT AWD",
+        "price": 36299,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.9
+      },
+      {
+        "name": "RS AWD",
+        "price": 41099,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.9
+      },
+      {
+        "name": "ACTIV AWD",
+        "price": 41099,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.9
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research",
+    "sourceUrl": "https://www.autotrader.ca/research/chevrolet/equinox/",
+    "freightPdi": 2300,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2025_Chevrolet_Equinox_front_view.jpg/1280px-2025_Chevrolet_Equinox_front_view.jpg",
+    "imageCredit": "Deathpallie325",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Equinox_front_view.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2025_Chevrolet_Equinox_interior.jpg/1280px-2025_Chevrolet_Equinox_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Equinox_interior.jpg"
+  },
+  {
+    "manufacturer": "Chevrolet",
+    "model": "Equinox EV",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Compact SUV (electric)",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Single-speed automatic"
+    ],
+    "driveTrain": "FWD or AWD",
+    "overview": "All-electric compact SUV with an 85 kWh battery, up to 513 km of range in FWD form and DC fast charging up to 150 kW; LT versions are on Transport Canada's federal EV rebate list.",
+    "keySpecs": {
+      "engine": "Electric motor(s), 85 kWh battery",
+      "power": "220 hp (FWD); 300 hp (AWD)",
+      "torque": "243 lb-ft (FWD); 355 lb-ft (AWD)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": 1620,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Up to 513 km of range (FWD)",
+      "DC fast charging up to 150 kW",
+      "17.7-inch centre touchscreen standard",
+      "Super Cruise hands-free driving available",
+      "LT and LT AWD on Transport Canada's federal EV rebate list"
+    ],
+    "variants": [
+      {
+        "name": "LT FWD",
+        "price": 46199,
+        "priceType": "msrp",
+        "engine": "Single electric motor, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "LT AWD",
+        "price": 49699,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "RS FWD",
+        "price": 51199,
+        "priceType": "msrp",
+        "engine": "Single electric motor, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "RS AWD",
+        "price": 54699,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research",
+    "sourceUrl": "https://www.autotrader.ca/research/chevrolet/equinox-ev/",
+    "freightPdi": 2600,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2024_Chevrolet_Equinox_EV_2LT_in_Summit_White%2C_front_right%2C_2024-06-30.jpg/1280px-2024_Chevrolet_Equinox_EV_2LT_in_Summit_White%2C_front_right%2C_2024-06-30.jpg",
+    "imageCredit": "Elise240SX",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Equinox_EV_2LT_in_Summit_White,_front_right,_2024-06-30.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2024_Chevrolet_Equinox_EV_AWD_%28United_States%29_interior.png/1280px-2024_Chevrolet_Equinox_EV_AWD_%28United_States%29_interior.png",
+    "interiorCredit": "Booredatwork.com",
+    "interiorLicense": "CC BY 3.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Equinox_EV_AWD_(United_States)_interior.png"
+  },
+  {
+    "manufacturer": "Chevrolet",
+    "model": "Blazer EV",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Mid-size SUV (electric)",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Single-speed automatic"
+    ],
+    "driveTrain": "FWD or AWD",
+    "overview": "All-electric mid-size SUV on GM's Ultium platform with up to 502 km of range in FWD form; the SS flagship makes 615 hp with Wide Open Watts and sprints to 96 km/h in 3.4 seconds.",
+    "keySpecs": {
+      "engine": "Electric motor(s), 85 kWh battery (102 kWh on SS)",
+      "power": "220 hp (FWD); up to 615 hp (SS)",
+      "torque": "243 lb-ft (FWD); up to 650 lb-ft (SS)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": 1674,
+      "groundClearanceMm": 200
+    },
+    "features": [
+      "Up to 502 km of range (FWD models)",
+      "17.7-inch display screen",
+      "SS model with Wide Open Watts mode and standard Super Cruise",
+      "85 kWh Ultium battery (102 kWh on SS)",
+      "Ground clearance of 200 mm (190 mm on SS)"
+    ],
+    "variants": [
+      {
+        "name": "LT FWD",
+        "price": 55699,
+        "priceType": "msrp",
+        "engine": "Electric motor, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "LT AWD",
+        "price": 59199,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "RS FWD",
+        "price": 59399,
+        "priceType": "msrp",
+        "engine": "Electric motor, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "RS AWD",
+        "price": 62899,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 85 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "SS AWD",
+        "price": 71199,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 102 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "The Car Guide",
+    "sourceUrl": "https://www.guideautoweb.com/en/makes/chevrolet/blazer-ev/2026/specifications/ss/",
+    "freightPdi": 2600,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chevrolet_Blazer_EV_%28LT%2C_Riptide_Blue%29_-_front_quarter_left.jpg/1280px-Chevrolet_Blazer_EV_%28LT%2C_Riptide_Blue%29_-_front_quarter_left.jpg",
+    "imageCredit": "Mliu92",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Chevrolet_Blazer_EV_(LT,_Riptide_Blue)_-_front_quarter_left.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2024_Chevrolet_Blazer_EV_SS_%28United_States%29_interior.png/1280px-2024_Chevrolet_Blazer_EV_SS_%28United_States%29_interior.png",
+    "interiorCredit": "Booredatwork.com",
+    "interiorLicense": "CC BY 3.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Blazer_EV_SS_(United_States)_interior.png"
+  },
+  {
+    "manufacturer": "Chevrolet",
+    "model": "Colorado",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Midsize pickup truck (crew cab)",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "8-speed automatic"
+    ],
+    "driveTrain": "4x2 or 4x4",
+    "overview": "Midsize pickup sold as a crew cab with a short bed; every 2026 model uses the 310 hp 2.7L TurboMax four with an 8-speed automatic and tows up to 7,700 lb.",
+    "keySpecs": {
+      "engine": "2.7L TurboMax I-4",
+      "power": "310 hp",
+      "torque": "430 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 11.1,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "310 hp TurboMax engine standard on all trims",
+      "Towing up to 7,700 lb",
+      "Crew cab with 5 ft 2 in bed only",
+      "ZR2 with 3-inch lift and Multimatic DSSV dampers",
+      "ZR2 Bison with 35-inch tires, boron steel skid plates and 309 mm ground clearance"
+    ],
+    "variants": [
+      {
+        "name": "WT 4x2",
+        "price": 39099,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 11.1
+      },
+      {
+        "name": "WT 4x4",
+        "price": 43099,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "LT 4x4",
+        "price": 47399,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Trail Boss 4x4",
+        "price": 48399,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 12.3
+      },
+      {
+        "name": "Z71 4x4",
+        "price": 53399,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "ZR2 4x4",
+        "price": 60399,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 14.0
+      },
+      {
+        "name": "ZR2 Bison 4x4",
+        "price": 72279,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 14.9
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (The Car Guide MSRPs)",
+    "sourceUrl": "https://www.autotrader.ca/research/chevrolet/colorado/",
+    "freightPdi": 2600,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2023_Chevrolet_Colorado_Z71_Crew_Cab.jpg/1280px-2023_Chevrolet_Colorado_Z71_Crew_Cab.jpg",
+    "imageCredit": "Bull-Doser",
+    "imageLicense": "Public domain",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Colorado_Z71_Crew_Cab.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "GMC",
+    "model": "Terrain",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Compact SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "CVT",
+      "8-speed automatic"
+    ],
+    "driveTrain": "FWD or AWD",
+    "overview": "Compact SUV and upscale twin of the Chevrolet Equinox, redesigned for 2025 with a 175 hp 1.5L turbo, a 15-inch touchscreen and, for 2026, the return of the AT4 and Denali trims.",
+    "keySpecs": {
+      "engine": "1.5L Turbo I-4",
+      "power": "175 hp",
+      "torque": "184 lb-ft (FWD); 203 lb-ft (AWD)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.8,
+      "cargoL": 1798,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "15-inch touchscreen with Google built-in",
+      "11-inch digital instrument cluster",
+      "AT4 with metal underbody shield, all-terrain tires and Terrain Mode",
+      "Denali with Smart Frequency Dampers and heated rear seats",
+      "Towing up to 680 kg (AWD)"
+    ],
+    "variants": [
+      {
+        "name": "Elevation FWD",
+        "price": 35599,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 8.8
+      },
+      {
+        "name": "Elevation AWD",
+        "price": 37899,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 9.3
+      },
+      {
+        "name": "AT4",
+        "price": 43599,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 9.5
+      },
+      {
+        "name": "Denali",
+        "price": 49499,
+        "priceType": "msrp",
+        "engine": "1.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 9.5
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (The Car Guide MSRPs)",
+    "sourceUrl": "https://www.autotrader.ca/research/gmc/terrain/",
+    "freightPdi": 2300,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2025_GMC_Terrain_front_view.jpg/1280px-2025_GMC_Terrain_front_view.jpg",
+    "imageCredit": "Deathpallie325",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2025_GMC_Terrain_front_view.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2025_GMC_Terrain_interior.jpg/1280px-2025_GMC_Terrain_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_GMC_Terrain_interior.jpg"
+  },
+  {
+    "manufacturer": "GMC",
+    "model": "Canyon",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Midsize pickup truck (crew cab)",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "8-speed automatic"
+    ],
+    "driveTrain": "4x4",
+    "overview": "Midsize pickup closely related to the Chevrolet Colorado, sold in Canada as a 4x4 crew cab with a short bed, a single 310 hp 2.7L turbo engine and towing up to 7,700 lb.",
+    "keySpecs": {
+      "engine": "2.7L TurboMax I-4",
+      "power": "310 hp",
+      "torque": "430 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 12.3,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "4x4 standard on every trim in Canada",
+      "Towing up to 7,700 lb (Elevation, AT4, Denali)",
+      "Crew cab with short bed only",
+      "Denali luxury trim",
+      "AT4X AEV flagship off-road model"
+    ],
+    "variants": [
+      {
+        "name": "Elevation",
+        "price": 51799,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 12.3
+      },
+      {
+        "name": "AT4",
+        "price": 55799,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 12.3
+      },
+      {
+        "name": "Denali",
+        "price": 63399,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 12.3
+      },
+      {
+        "name": "AT4X",
+        "price": 68799,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 14.0
+      },
+      {
+        "name": "AT4X AEV",
+        "price": 79199,
+        "priceType": "msrp",
+        "engine": "2.7L TurboMax I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 14.9
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca research (The Car Guide MSRPs)",
+    "sourceUrl": "https://www.autotrader.ca/research/gmc/canyon/",
+    "freightPdi": 2600,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2023_GMC_Canyon_AT4%2C_front_8.26.23.jpg/1280px-2023_GMC_Canyon_AT4%2C_front_8.26.23.jpg",
+    "imageCredit": "Kevauto",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2023_GMC_Canyon_AT4,_front_8.26.23.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2023_GMC_Canyon_Denali_interior.jpg/1280px-2023_GMC_Canyon_Denali_interior.jpg",
+    "interiorCredit": "deathpallie325",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2023_GMC_Canyon_Denali_interior.jpg"
+  }
+]

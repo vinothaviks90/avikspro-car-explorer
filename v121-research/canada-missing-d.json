@@ -1,0 +1,914 @@
+[
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "3D surround-view camera",
+   "Adaptive cruise control",
+   "Heated front seats and steering wheel",
+   "Apple CarPlay and Android Auto",
+   "Wireless phone charging"
+  ],
+  "freightPdi": 2790,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 2291,
+   "engine": "2.0L turbo I4 / 3.0L I6 / 5.0L V8 / 4.4L twin-turbo V8",
+   "fuelEconomyL100km": 12.3,
+   "groundClearanceMm": null,
+   "power": "296-626 hp",
+   "safetyRating": null,
+   "torque": "295-553 lb-ft"
+  },
+  "manufacturer": "Land Rover",
+  "model": "Defender",
+  "overview": "Rugged off-road SUV offered in Canada in three body styles — the two-door 90 (5 seats), four-door 110 (5 seats) and extended 130 (8 seats) — with engines from a 296 hp 2.0L turbo four to a 626 hp 4.4L twin-turbo V8 mild-hybrid OCTA.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 8,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/land-rover/defender/2026/specifications/110-x-p400/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L I4 turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.3,
+    "name": "90 S P300",
+    "price": 74100,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L I6 turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.7,
+    "name": "110 S P400",
+    "price": 84350,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L I6 turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.5,
+    "name": "130 X-Dynamic SE P400",
+    "price": 98600,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L I6 turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 12.7,
+    "name": "110 X P400",
+    "price": 108000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "5.0L V8 supercharged",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 15.1,
+    "name": "110 V8 P525",
+    "price": 137400,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "5.0L V8 supercharged",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 15.0,
+    "name": "130 V8 P500",
+    "price": 145650,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L V8 twin-turbo mild-hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 14.2,
+    "name": "110 OCTA Black",
+    "price": 189300,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "7-seat three-row layout",
+   "3D surround camera",
+   "Adaptive cruise control",
+   "Apple CarPlay and Android Auto",
+   "Meridian sound system"
+  ],
+  "freightPdi": 2500,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 2104,
+   "engine": "3.0L I6 turbo mild-hybrid (P360)",
+   "fuelEconomyL100km": 12.1,
+   "groundClearanceMm": 283,
+   "power": "355 hp",
+   "safetyRating": null,
+   "torque": "369 lb-ft"
+  },
+  "manufacturer": "Land Rover",
+  "model": "Discovery",
+  "overview": "Seven-seat family SUV with standard three-row seating, offered in Canada with a 296 hp 2.0L turbo four (P300) or a 355 hp 3.0L inline-six mild-hybrid (P360), including Gemini and Tempest special editions for 2026.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 7,
+  "sourceName": "Unhaggle",
+  "sourceUrl": "https://unhaggle.com:443/2026-Land%20Rover-Discovery-Canada-Prices/Dynamic%20SE%20P300/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L I4 turbo",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 11.2,
+    "name": "Dynamic SE P300",
+    "price": 79900,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L I6 turbo mild-hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 12.1,
+    "name": "Dynamic SE P360",
+    "price": 85300,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L I6 turbo mild-hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 12.1,
+    "name": "Gemini Edition P360",
+    "price": 87000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L I6 turbo mild-hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 12.1,
+    "name": "Tempest Edition P360",
+    "price": 95000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "13.1-inch Pivi Pro touchscreen with wireless Apple CarPlay and Android Auto",
+   "360-degree surround camera",
+   "Adaptive cruise control with steering assist",
+   "Heated and ventilated front seats",
+   "Electronic air suspension"
+  ],
+  "freightPdi": 2900,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 1153,
+   "engine": "3.0L I-6",
+   "fuelEconomyL100km": 11.9,
+   "groundClearanceMm": 219,
+   "power": "395 hp",
+   "safetyRating": null,
+   "torque": "406 lb-ft"
+  },
+  "manufacturer": "Land Rover",
+  "model": "Range Rover",
+  "overview": "Land Rover's full-size luxury flagship SUV, offered in short- and long-wheelbase forms with a mild-hybrid inline-six, a twin-turbo V8 and plug-in hybrid powertrains. Long-wheelbase versions are available with seven seats.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "Unhaggle",
+  "sourceUrl": "https://unhaggle.com/2026-Land%20Rover-Range%20Rover-Canada-Prices/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.9,
+    "name": "SE P400",
+    "price": 133000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SE P400 7-Seat LWB",
+    "price": 136600,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SE P460e",
+    "price": 142400,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SE P530",
+    "price": 154600,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SE P550e",
+    "price": 155700,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SE P530 7-Seat LWB",
+    "price": 161400,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Autobiography P530",
+    "price": 194000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Autobiography P530 LWB",
+    "price": 197200,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Autobiography P530 7-Seat LWB",
+    "price": 197500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SV P615",
+    "price": 241500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SV Black P615",
+    "price": 260600,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SV LWB P615",
+    "price": 272000,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "SV Black LWB P615",
+    "price": 286900,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Panoramic sunroof",
+   "Surround-view camera",
+   "Heated front seats and heated steering wheel",
+   "Apple CarPlay and Android Auto",
+   "Electronic air suspension"
+  ],
+  "freightPdi": 3000,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 835,
+   "engine": "3.0L I-6",
+   "fuelEconomyL100km": 10.6,
+   "groundClearanceMm": null,
+   "power": "355 hp",
+   "safetyRating": null,
+   "torque": "369 lb-ft"
+  },
+  "manufacturer": "Land Rover",
+  "model": "Range Rover Sport",
+  "overview": "Land Rover's mid-size luxury performance SUV, positioned below the full-size Range Rover with a sportier focus, five seats, and a choice of mild-hybrid inline-six, twin-turbo V8 and plug-in hybrid powertrains.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/land-rover/range-rover-sport/2026/specifications/s-p360/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 10.6,
+    "name": "S P360",
+    "price": 94950,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.1,
+    "name": "Dynamic SE P400",
+    "price": 111400,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.1,
+    "name": "Dynamic HSE P400",
+    "price": 116400,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "4.4L",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 12.6,
+    "name": "Dynamic SE P530",
+    "price": 128800,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Autobiography P550e",
+    "price": 143200,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Panoramic sunroof",
+   "Heated front seats and heated steering wheel",
+   "Surround-view camera",
+   "Adaptive cruise control",
+   "Apple CarPlay and Android Auto with wireless phone charging"
+  ],
+  "freightPdi": 2790,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "keySpecs": {
+   "cargoL": 748,
+   "engine": "2.0L turbocharged I-4",
+   "fuelEconomyL100km": 10.0,
+   "groundClearanceMm": 213,
+   "power": "246 hp @ 5,500 rpm",
+   "safetyRating": null,
+   "torque": "269 lb-ft @ 1,300-4,500 rpm"
+  },
+  "manufacturer": "Land Rover",
+  "model": "Range Rover Velar",
+  "overview": "The 2026 Range Rover Velar is a compact luxury SUV built in Solihull, UK, seating 5 with a choice of a 2.0L turbocharged four-cylinder or 3.0L inline-six mild-hybrid powertrains, all with an 8-speed automatic and AWD. The Car Guide lists Canadian MSRPs from $69,500 for the Dynamic SE P250 to $89,950 for the Autobiography P400.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/land-rover/range-rover-velar/2026/specifications/dynamic-se-p250/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbocharged I-4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.0,
+    "name": "Dynamic SE P250",
+    "price": 69500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.0L turbocharged I-4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.0,
+    "name": "Belgravia Edition P250",
+    "price": 71500,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L turbocharged I-6 MHEV",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 10.7,
+    "name": "Dynamic SE P340",
+    "price": 78200,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "3.0L turbocharged I-6 MHEV",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.1,
+    "name": "Autobiography P400",
+    "price": 89950,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Panoramic sunroof",
+   "Heated front seats and heated steering wheel",
+   "Blind spot detection",
+   "Adaptive cruise control",
+   "Apple CarPlay and Android Auto with wireless phone charging"
+  ],
+  "freightPdi": 2790,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 591,
+   "engine": "2.0L turbocharged I-4",
+   "fuelEconomyL100km": 10.5,
+   "groundClearanceMm": null,
+   "power": "246 hp @ 5,500 rpm",
+   "safetyRating": null,
+   "torque": "269 lb-ft @ 1,300-4,500 rpm"
+  },
+  "manufacturer": "Land Rover",
+  "model": "Range Rover Evoque",
+  "overview": "The 2026 Range Rover Evoque is a compact luxury SUV built in Halewood, UK, seating 5 and powered in Canada by a 2.0L turbocharged four-cylinder P250 engine with a 9-speed automatic and AWD. The Car Guide lists Canadian MSRPs from $57,600 for the S P250 to $64,950 for the Autobiography P250; the model remains on sale for 2026, with production of the current generation reported to end around mid-2027.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/land-rover/range-rover-evoque/2026/specifications/s-p250/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbocharged I-4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.5,
+    "name": "S P250",
+    "price": 57600,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.0L turbocharged I-4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.5,
+    "name": "Dynamic SE P250",
+    "price": 61250,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   },
+   {
+    "engine": "2.0L turbocharged I-4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.5,
+    "name": "Autobiography P250",
+    "price": 64950,
+    "priceType": "msrp",
+    "transmission": "Automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Hatchback",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "FWD",
+  "features": [
+   "Panoramic sunroof",
+   "9.4-inch circular OLED display",
+   "Heated front seats and heated steering wheel",
+   "Apple CarPlay and Android Auto",
+   "Wireless phone charging"
+  ],
+  "freightPdi": 2520,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 252,
+   "engine": "2.0L turbocharged I-4",
+   "fuelEconomyL100km": 7.4,
+   "groundClearanceMm": null,
+   "power": "161 hp",
+   "safetyRating": null,
+   "torque": "184 lb-ft"
+  },
+  "manufacturer": "Mini",
+  "model": "Cooper",
+  "overview": "Mini's subcompact hatchback sold in Canada in 3-door and 5-door forms, all with a turbocharged 2.0L four-cylinder, a 7-speed dual-clutch automatic and front-wheel drive. The 3-door seats four (the 5-door seats five); trims run from the 161 hp Cooper C to the 201 hp Cooper S and the 228 hp John Cooper Works.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 4,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/mini/3-door/2026/specifications/c/",
+  "status": "current",
+  "transmissions": [
+   "7-speed dual-clutch automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 7.4,
+    "name": "Cooper C 3-Door",
+    "price": 35990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 7.4,
+    "name": "Cooper C 5-Door",
+    "price": 36990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 7.4,
+    "name": "Cooper S 3-Door",
+    "price": 39990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 7.3,
+    "name": "Cooper S 5-Door",
+    "price": 40990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 7.7,
+    "name": "John Cooper Works 3-Door",
+    "price": 51990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Panoramic sunroof",
+   "Heated front seats and heated steering wheel",
+   "Wireless phone charging",
+   "Apple CarPlay and Android Auto",
+   "Remote engine start"
+  ],
+  "freightPdi": 2520,
+  "fuelTypes": [
+   "Gasoline",
+   "Electric"
+  ],
+  "keySpecs": {
+   "cargoL": 707,
+   "engine": "2.0L turbocharged I-4",
+   "fuelEconomyL100km": 8.7,
+   "groundClearanceMm": null,
+   "power": "241 hp",
+   "safetyRating": null,
+   "torque": "295 lb-ft"
+  },
+  "manufacturer": "Mini",
+  "model": "Countryman",
+  "overview": "Mini's largest model, a subcompact luxury SUV with standard ALL4 all-wheel drive, sold in Canada as the 241 hp Countryman S, the 312 hp John Cooper Works and the all-electric Countryman SE ALL4 with 308 hp, a 66.4 kWh battery and a 341 km range.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/mini/countryman/2026/specifications/s-all4/",
+  "status": "current",
+  "transmissions": [
+   "7-speed dual-clutch automatic",
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 8.7,
+    "name": "Cooper S ALL4",
+    "price": 45990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.2,
+    "name": "John Cooper Works ALL4",
+    "price": 55990,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "Electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "SE ALL4",
+    "price": 59990,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Heated front seats",
+   "Heated steering wheel",
+   "Blind-spot detection",
+   "Adaptive cruise control",
+   "Wireless phone charging"
+  ],
+  "freightPdi": 2195,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 765,
+   "engine": "2.0L Turbocharged I4",
+   "fuelEconomyL100km": 10.0,
+   "groundClearanceMm": null,
+   "power": "268 hp",
+   "safetyRating": null,
+   "torque": "295 lb-ft"
+  },
+  "manufacturer": "Alfa Romeo",
+  "model": "Tonale",
+  "overview": "Subcompact luxury SUV refreshed for 2026 with a restyled front fascia and a new Speciale trim, powered by a 268-hp 2.0L turbo engine with standard AWD. The plug-in hybrid version was discontinued in Canada for 2026 after Stellantis ended its PHEV models in North America.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/articles/80066/refreshed-2026-alfa-romeo-tonale-kills-phev-model/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L Turbocharged I4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.0,
+    "name": "Sprint",
+    "price": 49995,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "2.0L Turbocharged I4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.0,
+    "name": "Veloce",
+    "price": 52500,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "2.0L Turbocharged I4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.0,
+    "name": "Speciale",
+    "price": 54995,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Sedan",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Heated front and rear seats",
+   "Heated steering wheel",
+   "Blind-spot detection",
+   "Adaptive cruise control",
+   "Wireless phone charging"
+  ],
+  "freightPdi": 2195,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 380,
+   "engine": "2.0L Turbocharged I4",
+   "fuelEconomyL100km": 9.2,
+   "groundClearanceMm": null,
+   "power": "280 hp",
+   "safetyRating": null,
+   "torque": "306 lb-ft"
+  },
+  "manufacturer": "Alfa Romeo",
+  "model": "Giulia",
+  "overview": "Compact luxury sports sedan sold in Canada for 2026 in a single AWD configuration, powered by a 280-hp turbocharged 2.0L engine with an 8-speed automatic transmission.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/alfa-romeo/giulia/2026/specifications/base/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L Turbocharged I4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.2,
+    "name": "Base",
+    "price": 62995,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": "",
+  "driveTrain": "AWD",
+  "features": [
+   "Heated front and rear seats",
+   "Heated steering wheel",
+   "Blind-spot detection",
+   "Adaptive cruise control",
+   "Wireless phone charging"
+  ],
+  "freightPdi": 2195,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "keySpecs": {
+   "cargoL": 525,
+   "engine": "2.0L Turbocharged I4",
+   "fuelEconomyL100km": 9.6,
+   "groundClearanceMm": null,
+   "power": "280 hp",
+   "safetyRating": null,
+   "torque": "306 lb-ft"
+  },
+  "manufacturer": "Alfa Romeo",
+  "model": "Stelvio",
+  "overview": "Compact luxury SUV sold in Canada for 2026 in a single AWD configuration, powered by a 280-hp turbocharged 2.0L engine with an 8-speed automatic transmission.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-09",
+  "seating": 5,
+  "sourceName": "The Car Guide",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/alfa-romeo/stelvio/2026/specifications/base/",
+  "status": "current",
+  "transmissions": [
+   "Automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L Turbocharged I4",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.6,
+    "name": "Base",
+    "price": 64995,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ }
+]

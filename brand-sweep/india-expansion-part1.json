@@ -1,0 +1,1200 @@
+[
+ {
+  "manufacturer": "Land Rover",
+  "model": "Defender",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Petrol",
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Land Rover Defender luxury off-road SUV sold in India in 90, 110 and 130 body styles; the 110 X-Dynamic HSE range was localised in 2026 with prices starting at Rs 99 lakh, while V8 and OCTA versions remain flagship imports. CarDekho lists 7 variants on the page opened.",
+  "keySpecs": {
+   "engine": "1997 cc - 4395 cc petrol and diesel",
+   "power": "296.3 - 626 bhp",
+   "torque": "400 - 750 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": null,
+   "cargoL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Terrain Response 2 with multiple off-road modes",
+   "3D surround camera with ClearSight Ground View",
+   "11.4-inch Pivi Pro touchscreen (10-inch listed in feature highlights)",
+   "Meridian sound system",
+   "Electronic air suspension with 900 mm wading depth"
+  ],
+  "variants": [
+   {
+    "name": "2.0L Petrol 110 X-Dynamic HSE",
+    "price": 9900000,
+    "priceType": "ex-showroom",
+    "engine": "1997 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 8.3
+   },
+   {
+    "name": "3.0L Petrol 110 X-Dynamic HSE",
+    "price": 11800000,
+    "priceType": "ex-showroom",
+    "engine": "2996 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "3.0L Diesel 110 X-Dynamic HSE",
+    "price": 11800000,
+    "priceType": "ex-showroom",
+    "engine": "2997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 10.8
+   },
+   {
+    "name": "3.0L Diesel 130 X-Dynamic HSE",
+    "price": 14600000,
+    "priceType": "ex-showroom",
+    "engine": "2997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 10.8
+   },
+   {
+    "name": "3.0L Diesel 130 X",
+    "price": 15600000,
+    "priceType": "ex-showroom",
+    "engine": "2997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 10.8
+   },
+   {
+    "name": "4.4L V8 Petrol 110 OCTA",
+    "price": 24200000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L V8 Petrol 110 OCTA Edition One",
+    "price": 26200000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/land-rover/defender",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Land_Rover_Defender_%28L663%29_V8_IMG_6604.jpg/1280px-Land_Rover_Defender_%28L663%29_V8_IMG_6604.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_(L663)_V8_IMG_6604.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2020_Land_Rover_Defender_S_Diesel_Automatic_2.0_Interior.jpg/1280px-2020_Land_Rover_Defender_S_Diesel_Automatic_2.0_Interior.jpg",
+  "interiorCredit": "Vauxford",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_S_Diesel_Automatic_2.0_Interior.jpg"
+ },
+ {
+  "manufacturer": "Land Rover",
+  "model": "Discovery",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Land Rover Discovery 7-seater luxury SUV sold in India with a single 3.0-litre six-cylinder mild-hybrid diesel, 8-speed automatic and all-wheel drive, in S, Dynamic HSE and Metropolitan Edition trims on the CarDekho page opened.",
+  "keySpecs": {
+   "engine": "2996 cc - 2997 cc 3.0L six-cylinder diesel",
+   "power": "296.36 bhp",
+   "torque": "650 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 12.37,
+   "cargoL": 123,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "11.4-inch infotainment system with Android Auto and Apple CarPlay",
+   "Meridian sound system",
+   "Three-zone climate control",
+   "20-way powered front seats with heating and ventilation",
+   "360-degree camera"
+  ],
+  "variants": [
+   {
+    "name": "3.0 Diesel S",
+    "price": 12500000,
+    "priceType": "ex-showroom",
+    "engine": "2996 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 12.37
+   },
+   {
+    "name": "3.0 Diesel Dynamic HSE",
+    "price": 13000000,
+    "priceType": "ex-showroom",
+    "engine": "2996 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 13.2
+   },
+   {
+    "name": "3.0 Diesel Metropolitan Edition",
+    "price": 13700000,
+    "priceType": "ex-showroom",
+    "engine": "2997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 12.37
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/land-rover/discovery",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Land_Rover_Discovery%2C_Auto_2025%2C_Zurich_%2820251029-P1074250%29.jpg/1280px-Land_Rover_Discovery%2C_Auto_2025%2C_Zurich_%2820251029-P1074250%29.jpg",
+  "imageCredit": "Matti Blume",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery,_Auto_2025,_Zurich_(20251029-P1074250).jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/L462_Land_Rover_Discovery_Interior.jpg/1280px-L462_Land_Rover_Discovery_Interior.jpg",
+  "interiorCredit": "Iamjosemon",
+  "interiorLicense": "CC BY 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:L462_Land_Rover_Discovery_Interior.jpg"
+ },
+ {
+  "manufacturer": "Land Rover",
+  "model": "Discovery Sport",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Petrol",
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Land Rover Discovery Sport compact luxury SUV, the entry point to the Land Rover range in India, with 5+2 seating and a single Dynamic SE trim offered with 2.0-litre mild-hybrid petrol or diesel engines, a 9-speed automatic and all-wheel drive. Both variants are priced identically on CarDekho.",
+  "keySpecs": {
+   "engine": "1997 cc - 1999 cc 2.0L petrol and diesel",
+   "power": "201 - 247 bhp",
+   "torque": "365 - 430 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": null,
+   "cargoL": 559,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "11.4-inch curved Pivi Pro touchscreen with wireless Android Auto and Apple CarPlay",
+   "Panoramic glass roof",
+   "Meridian sound system",
+   "Wireless phone charger",
+   "360-degree surround view camera"
+  ],
+  "variants": [
+   {
+    "name": "Dynamic SE",
+    "price": 6337000,
+    "priceType": "ex-showroom",
+    "engine": "1997 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (9-speed)",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "Dynamic SE Diesel",
+    "price": 6337000,
+    "priceType": "ex-showroom",
+    "engine": "1999 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic (9-speed)",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/carmodels/Land_Rover/Land_Rover_Discovery_Sport",
+  "freightPdi": null,
+  "colours": [
+   "Varesine Blue",
+   "Eiger Grey",
+   "Firenze Red",
+   "Santorini Black",
+   "Fuji White"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/LAND_ROVER_DISCOVERY_SPORT_China_%281%29.jpg/1280px-LAND_ROVER_DISCOVERY_SPORT_China_%281%29.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:LAND_ROVER_DISCOVERY_SPORT_China_(1).jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Land_Rover_Discovery_Sport_-_Interior_%2814916407768%29.jpg/1280px-Land_Rover_Discovery_Sport_-_Interior_%2814916407768%29.jpg",
+  "interiorCredit": "Land Rover MENA",
+  "interiorLicense": "CC BY 2.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_Sport_-_Interior_(14916407768).jpg"
+ },
+ {
+  "manufacturer": "Land Rover",
+  "model": "Range Rover",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol",
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Fifth-generation Range Rover flagship luxury SUV sold in India, predominantly in long-wheelbase form with 3.0-litre six-cylinder diesel/petrol and 4.4-litre V8 petrol engines, up to SV and limited Sawai special editions. CarDekho's variant table lists 14 variants; its text also mentions a 3.0 Diesel LWB SV at Rs 3.83 crore which is not a separate row in the table opened.",
+  "keySpecs": {
+   "engine": "2996 cc - 4395 cc petrol and diesel",
+   "power": "346 - 523 bhp",
+   "torque": "550 - 750 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": null,
+   "cargoL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "13.1-inch curved Pivi Pro touchscreen",
+   "Electronic air suspension with Dynamic Response Pro",
+   "All-wheel steering",
+   "Executive Class rear seats with massage (Autobiography and above)",
+   "Meridian Signature sound system on SV"
+  ],
+  "variants": [
+   {
+    "name": "3.0 I Diesel LWB HSE",
+    "price": 24000000,
+    "priceType": "ex-showroom",
+    "engine": "2997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "3.0 I LWB Autobiography",
+    "price": 26500000,
+    "priceType": "ex-showroom",
+    "engine": "2996 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol SWB Autobiography",
+    "price": 28000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol LWB Autobiography",
+    "price": 29500000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol LWB Autobiography 7 Seats",
+    "price": 30000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol SWB SV Black",
+    "price": 33500000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol LWB SV",
+    "price": 35000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol LWB SV",
+    "price": 35000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol LWB SV Black",
+    "price": 35000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol SWB SV Ultra",
+    "price": 36500000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol LWB SV Ultra",
+    "price": 38000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L SV Sawai Jaipur Edition",
+    "price": 49000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L SV Sawai Jaisalmer Edition",
+    "price": 49000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L SV Sawai Jodhpur Edition",
+    "price": 49000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/land-rover/range-rover",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Land_Rover_Range_Rover_%28L460%29_%28front_three-quarter_view%29_at_Grand_Green_Osaka.jpg/1280px-Land_Rover_Range_Rover_%28L460%29_%28front_three-quarter_view%29_at_Grand_Green_Osaka.jpg",
+  "imageCredit": "Aos.1905",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_(L460)_(front_three-quarter_view)_at_Grand_Green_Osaka.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Land_Rover_Range_Rover_Autobiography_L460_Deep_Garnet_%281%29.jpg/1280px-Land_Rover_Range_Rover_Autobiography_L460_Deep_Garnet_%281%29.jpg",
+  "interiorCredit": "Damian B Oh",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Autobiography_L460_Deep_Garnet_(1).jpg"
+ },
+ {
+  "manufacturer": "Land Rover",
+  "model": "Range Rover Evoque",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol",
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Range Rover Evoque compact luxury SUV sold in India in a single Autobiography trim with 2.0-litre mild-hybrid petrol or diesel engines, a 9-speed automatic and all-wheel drive; both variants are priced identically on CarDekho.",
+  "keySpecs": {
+   "engine": "1997 cc 2.0L petrol and diesel mild-hybrid",
+   "power": "201 - 247 bhp",
+   "torque": "365 - 430 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 12.82,
+   "cargoL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "11.4-inch touchscreen with Android Auto and Apple CarPlay",
+   "Panoramic sunroof",
+   "Heated and ventilated front seats",
+   "Wireless phone charger",
+   "360-degree camera"
+  ],
+  "variants": [
+   {
+    "name": "2.0L Diesel Autobiography",
+    "price": 6490000,
+    "priceType": "ex-showroom",
+    "engine": "1997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic (9-speed)",
+    "fuelEconomyKmL": 10.6
+   },
+   {
+    "name": "2.0L Petrol Autobiography",
+    "price": 6490000,
+    "priceType": "ex-showroom",
+    "engine": "1997 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (9-speed)",
+    "fuelEconomyKmL": 12.82
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho (pan-India ex-showroom as listed)",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/land-rover/range-rover-evoque",
+  "freightPdi": null,
+  "colours": [
+   "Fuji White",
+   "Santorini Black",
+   "Tribeca Blue",
+   "Carpathian Grey"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2023_Range_Rover_Evoque_%28L551%29_IMG_3586.jpg/1280px-2023_Range_Rover_Evoque_%28L551%29_IMG_3586.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Range_Rover_Evoque_(L551)_IMG_3586.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Land Rover",
+  "model": "Range Rover Velar",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol",
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Range Rover Velar mid-size luxury SUV sold in India in a single Autobiography trim with 2.0-litre petrol or diesel engines and all-wheel drive; both variants are priced identically on CarDekho.",
+  "keySpecs": {
+   "engine": "1997 cc 2.0L petrol and diesel",
+   "power": "150 - 183.9 bhp",
+   "torque": "365 - 430 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 15.8,
+   "cargoL": 673,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "17-speaker Meridian sound system",
+   "Flush-mounted door handles",
+   "11.4-inch curved touchscreen (Pivi Pro)",
+   "Panoramic sunroof",
+   "Four-zone climate control (as listed for Autobiography)"
+  ],
+  "variants": [
+   {
+    "name": "2.0L Diesel Autobiography",
+    "price": 8850000,
+    "priceType": "ex-showroom",
+    "engine": "1997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 15.8
+   },
+   {
+    "name": "2.0L Petrol Autobiography",
+    "price": 8850000,
+    "priceType": "ex-showroom",
+    "engine": "1997 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": 15.8
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/land-rover/range-rover-velar",
+  "freightPdi": null,
+  "colours": [
+   "Batumi Gold DT",
+   "Ostuni Pearl White DT",
+   "Fuji White DT",
+   "Santorini Black",
+   "Arroios Grey DT",
+   "Varesine Blue DT"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/LAND_ROVER_RANGE_ROVER_VELAR_China.jpg/1280px-LAND_ROVER_RANGE_ROVER_VELAR_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:LAND_ROVER_RANGE_ROVER_VELAR_China.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg/1280px-2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg",
+  "interiorCredit": "Vauxford",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2018_Land_Rover_Range_Rover_Velar_D180_HSE_Interior.jpg"
+ },
+ {
+  "manufacturer": "Land Rover",
+  "model": "Range Rover Sport",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol",
+   "Diesel"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Range Rover Sport performance luxury SUV sold in India, locally assembled in CKD form for core variants, with 3.0-litre six-cylinder petrol/diesel and 4.4-litre V8 petrol SV flagship versions. CarDekho lists 9 variants; no fuel-economy figure is published in its variant table.",
+  "keySpecs": {
+   "engine": "2997 cc - 4395 cc petrol and diesel",
+   "power": "345.98 - 626.25 bhp",
+   "torque": "550 - 700 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": null,
+   "cargoL": 647,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "13.1-inch Pivi Pro touchscreen with wireless Apple CarPlay and Android Auto",
+   "Meridian sound system",
+   "Panoramic sunroof",
+   "360-degree camera",
+   "Adaptive cruise control and lane assist (ADAS)"
+  ],
+  "variants": [
+   {
+    "name": "3.0L Diesel HSE",
+    "price": 14300000,
+    "priceType": "ex-showroom",
+    "engine": "2998 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "3.0L Petrol HSE",
+    "price": 14300000,
+    "priceType": "ex-showroom",
+    "engine": "2998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "3.0L Diesel Autobiography",
+    "price": 16000000,
+    "priceType": "ex-showroom",
+    "engine": "2997 cc",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "3.0L Petrol Autobiography",
+    "price": 16000000,
+    "priceType": "ex-showroom",
+    "engine": "2998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol Autobiography",
+    "price": 18000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol Twenty Edition",
+    "price": 19000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol SV",
+    "price": 20500000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol SV Black",
+    "price": 22000000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4.4L Petrol SV Carbon",
+    "price": 23500000,
+    "priceType": "ex-showroom",
+    "engine": "4395 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/land-rover/range-rover-sport",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Land_Rover_Range_Rover_Sport_L461_Carpathian_Grey_%281%29.jpg/1280px-Land_Rover_Range_Rover_Sport_L461_Carpathian_Grey_%281%29.jpg",
+  "imageCredit": "Damian B Oh",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Sport_L461_Carpathian_Grey_(1).jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Porsche",
+  "model": "Macan",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Porsche Macan compact luxury SUV sold in India in a single petrol variant with a 2.0-litre turbocharged four-cylinder, 7-speed PDK and all-wheel drive. The all-electric Macan EV is listed by CarDekho as a separate model and is not included here.",
+  "keySpecs": {
+   "engine": "1984 cc 2.0L turbo petrol",
+   "power": "261.49 bhp",
+   "torque": "400 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 6.1,
+   "cargoL": 458,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "10.9-inch touchscreen system",
+   "3-zone automatic climate control",
+   "8-way adjustable seats",
+   "Park assist and lane departure warning (ADAS)",
+   "Up to 21-inch alloy wheels"
+  ],
+  "variants": [
+   {
+    "name": "Standard",
+    "price": 8965000,
+    "priceType": "ex-showroom",
+    "engine": "1984 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed PDK)",
+    "fuelEconomyKmL": 6.1
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/porsche/macan",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2022_Porsche_Macan_1X7A6048.jpg/1280px-2022_Porsche_Macan_1X7A6048.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2022_Porsche_Macan_1X7A6048.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Porsche_Macan_S_%283BA-J1K30%29_interior.jpg/1280px-Porsche_Macan_S_%283BA-J1K30%29_interior.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_S_(3BA-J1K30)_interior.jpg"
+ },
+ {
+  "manufacturer": "Porsche",
+  "model": "Cayenne",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Porsche Cayenne large luxury SUV sold in India in STD and GTS variants. CarDekho's variant table lists both at 2894 cc, while its page text describes the GTS with a 4.0-litre twin-turbo V8 of roughly 500 PS; the variant engine below follows the page text for the GTS and this discrepancy is flagged.",
+  "keySpecs": {
+   "engine": "2894 cc 3.0L V6 petrol; GTS 4.0L V8 petrol per page text",
+   "power": "348.66 bhp",
+   "torque": "500 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 10.8,
+   "cargoL": 770,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "12.3-inch touchscreen with Porsche Communication Management",
+   "Curved digital instrument cluster",
+   "Adaptive air suspension",
+   "Optional head-up display",
+   "Wireless phone charging with cooled smartphone compartment"
+  ],
+  "variants": [
+   {
+    "name": "STD",
+    "price": 13900000,
+    "priceType": "ex-showroom",
+    "engine": "2894 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (8-speed Tiptronic)",
+    "fuelEconomyKmL": 10.8
+   },
+   {
+    "name": "GTS",
+    "price": 19400000,
+    "priceType": "ex-showroom",
+    "engine": "4.0L V8 twin-turbo petrol (variant table lists 2894 cc)",
+    "fuel": "Petrol",
+    "transmission": "Automatic (8-speed Tiptronic)",
+    "fuelEconomyKmL": 6.1
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/porsche/cayenne",
+  "freightPdi": null,
+  "colours": [
+   "Carmine Red",
+   "White",
+   "Quartz Grey Metallic",
+   "Cashmere Beige Metallic",
+   "Dolomite Silver Metallic",
+   "Carrara White Metallic",
+   "Arctic Grey",
+   "Montego Blue Metallic",
+   "Chromite Black Metallic",
+   "Crayon",
+   "Algarve Blue Metallic"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2023_Porsche_Cayenne_S_IMG_0521.jpg/1280px-2023_Porsche_Cayenne_S_IMG_0521.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Porsche_Cayenne_S_IMG_0521.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Porsche",
+  "model": "Taycan",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 4,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "Porsche Taycan all-electric sports sedan sold in India in STD (rear-wheel drive), 4S and Turbo (all-wheel drive) variants, all with a 93.4 kWh Performance Battery, 800-volt architecture and a claimed range of 683-705 km. Exact ex-showroom prices are from CarDekho's New Delhi price page opened.",
+  "keySpecs": {
+   "engine": "93.4 kWh battery, electric motor(s)",
+   "power": "590 - 872 bhp",
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyKmL": null,
+   "cargoL": 366,
+   "groundClearanceMm": 127
+  },
+  "features": [
+   "16.8-inch curved digital driver display",
+   "10.9-inch infotainment system",
+   "800-volt architecture with DC fast charging up to 320 kW (as listed)",
+   "14-way electrically adjustable front seats",
+   "Adaptive cruise control (ADAS)"
+  ],
+  "variants": [
+   {
+    "name": "STD",
+    "price": 17028000,
+    "priceType": "ex-showroom",
+    "engine": "93.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "4S",
+    "price": 19639000,
+    "priceType": "ex-showroom",
+    "engine": "93.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "Turbo",
+    "price": 26996000,
+    "priceType": "ex-showroom",
+    "engine": "93.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/porsche/taycan",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/2024_Porsche_Taycan_IMG_0046.jpg/1280px-2024_Porsche_Taycan_IMG_0046.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_IMG_0046.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Porsche",
+  "model": "911",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Coupe",
+  "seating": 4,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "Porsche 911 (992 generation) rear-engined sports coupe sold in India in Carrera, Carrera 4 GTS, Turbo 50 Years and Turbo S variants, all petrol with an 8-speed automatic. Exact ex-showroom prices are from CarDekho's New Delhi price and variant pages opened.",
+  "keySpecs": {
+   "engine": "2981 cc - 3996 cc flat-six petrol",
+   "power": "380 - 641 bhp",
+   "torque": "450 - 800 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 9.17,
+   "cargoL": 132,
+   "groundClearanceMm": 109
+  },
+  "features": [
+   "10.9-inch touchscreen with 12 speakers (as listed for Carrera 4 GTS)",
+   "360-degree camera",
+   "Paddle shifters",
+   "5 drive modes",
+   "Heads-up display (as listed)"
+  ],
+  "variants": [
+   {
+    "name": "Carrera",
+    "price": 19984000,
+    "priceType": "ex-showroom",
+    "engine": "2981 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (8-speed)",
+    "fuelEconomyKmL": 9.17
+   },
+   {
+    "name": "Carrera 4 GTS",
+    "price": 27759000,
+    "priceType": "ex-showroom",
+    "engine": "3996 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (8-speed)",
+    "fuelEconomyKmL": 10.64
+   },
+   {
+    "name": "Turbo 50 Years",
+    "price": 37749000,
+    "priceType": "ex-showroom",
+    "engine": "3745 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (8-speed PDK)",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "Turbo S",
+    "price": 38035000,
+    "priceType": "ex-showroom",
+    "engine": "3591 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (8-speed)",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/porsche-911/car-price-in-new-delhi.htm",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/2025_Porsche_992_Carrera_convertible_DSC_7024.jpg/1280px-2025_Porsche_992_Carrera_convertible_DSC_7024.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7024.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Mini",
+  "model": "Cooper",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Hatchback",
+  "seating": 4,
+  "fuelTypes": [
+   "Petrol"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "Mini Cooper premium hatchback sold in India as the Cooper S, with a 2.0-litre turbo petrol (204 PS, 300 Nm) and 7-speed dual-clutch automatic in six equipment variants on CarDekho; the ladder is equipment and styling, with the same engine in every variant.",
+  "keySpecs": {
+   "engine": "1998 cc 2.0L turbo petrol",
+   "power": "201 bhp",
+   "torque": "300 Nm",
+   "safetyRating": null,
+   "fuelEconomyKmL": 15,
+   "cargoL": 210,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "240 mm round OLED touchscreen with wireless Apple CarPlay",
+   "Panoramic glass roof",
+   "Harman Kardon audio (Classic Pack and above)",
+   "Head-up display (Favoured Pack and above)",
+   "Mini Experience Modes"
+  ],
+  "variants": [
+   {
+    "name": "STD",
+    "price": 4445000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": 15
+   },
+   {
+    "name": "Classic Pack",
+    "price": 5040000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": 15
+   },
+   {
+    "name": "Favoured Pack",
+    "price": 5325000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": 15
+   },
+   {
+    "name": "JCW Pack",
+    "price": 5515000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": 15
+   },
+   {
+    "name": "Victory Edition",
+    "price": 5750000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": 15
+   },
+   {
+    "name": "GP Inspired Edition",
+    "price": 5890000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": 15
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho (model listed as Mini Cooper S)",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/mini/cooper-s",
+  "freightPdi": null,
+  "colours": [
+   "Melting Silver III",
+   "Blazing Blue",
+   "Icy Sunshine Blue",
+   "British Racing Green",
+   "Sunny Side Yellow",
+   "Nanuq White",
+   "Ocean Wave Green",
+   "Midnight Black",
+   "Chilli Red",
+   "Indigo Sunset Blue"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/MINI_F56_Hatch_Cooper_Blazing_Red_%282%29.jpg/1280px-MINI_F56_Hatch_Cooper_Blazing_Red_%282%29.jpg",
+  "imageCredit": "Damian B Oh",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:MINI_F56_Hatch_Cooper_Blazing_Red_(2).jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2025_Mini_Cooper_S_Electric_Favoured_interior.jpg/1280px-2025_Mini_Cooper_S_Electric_Favoured_interior.jpg",
+  "interiorCredit": "Ethan Llamas",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_Mini_Cooper_S_Electric_Favoured_interior.jpg"
+ },
+ {
+  "manufacturer": "Mini",
+  "model": "Countryman",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Petrol",
+   "Electric"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD / AWD",
+  "overview": "Mini Countryman, the largest Mini, sold in India as the petrol Countryman JCW (ALL4 all-wheel drive, Rs 66.15 lakh) on CarDekho's Countryman page and as the Countryman Electric (front-wheel drive, 66.4 kWh, 462 km WLTP range) on its separate CarDekho page; both pages were opened. A Countryman C petrol variant is also listed in CarDekho's Mini price list at Rs 47.50 lakh but its model page was not opened, so it is not included as a variant.",
+  "keySpecs": {
+   "engine": "1998 cc 2.0L turbo petrol (JCW); 66.4 kWh battery (Electric)",
+   "power": "296 bhp (JCW); 313 bhp (Electric, as listed)",
+   "torque": "400 Nm (JCW)",
+   "safetyRating": null,
+   "fuelEconomyKmL": null,
+   "cargoL": null,
+   "groundClearanceMm": 149
+  },
+  "features": [
+   "240 mm round OLED display with wireless Apple CarPlay",
+   "Panoramic glass roof",
+   "Harman Kardon audio",
+   "Head-up display",
+   "360-degree camera (JCW)"
+  ],
+  "variants": [
+   {
+    "name": "JCW",
+    "price": 6615000,
+    "priceType": "ex-showroom",
+    "engine": "1998 cc",
+    "fuel": "Petrol",
+    "transmission": "Automatic (7-speed dual-clutch)",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "Electric S",
+    "price": 5565000,
+    "priceType": "ex-showroom",
+    "engine": "66.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   },
+   {
+    "name": "Electric Favoured Pack",
+    "price": 6070000,
+    "priceType": "ex-showroom",
+    "engine": "66.4 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "fuelEconomyKmL": null
+   }
+  ],
+  "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho (Countryman and Countryman Electric pages)",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "CarDekho",
+  "sourceUrl": "https://www.cardekho.com/mini/countryman",
+  "freightPdi": null,
+  "colours": [
+   "Midnight Black",
+   "British Racing Green",
+   "Legend Grey"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mini_Countryman_%28U25%29_1X7A1818.jpg/1280px-Mini_Countryman_%28U25%29_1X7A1818.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Mini_Countryman_(U25)_1X7A1818.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/BMW_MINI_COUNTRYMAN_E_%28U25%29_interior.jpg/1280px-BMW_MINI_COUNTRYMAN_E_%28U25%29_interior.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_E_(U25)_interior.jpg"
+ }
+]

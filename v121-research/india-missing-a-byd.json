@@ -1,0 +1,334 @@
+[
+  {
+    "manufacturer": "BYD",
+    "model": "Atto 3",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The Atto 3 is BYD's compact electric SUV for India, built on the born-EV e-Platform 3.0 with Blade Battery packs of 49.92 kWh (468 km ARAI claimed range) and 60.48 kWh (521 km ARAI claimed range). All variants use a 201 bhp front motor, and it carries a 5-star Global NCAP safety rating.",
+    "keySpecs": {
+      "engine": "Electric motor, 49.92 kWh / 60.48 kWh battery",
+      "power": "201 bhp",
+      "torque": "310 Nm",
+      "safetyRating": "5 Star (Global NCAP)",
+      "mileageKmL": null,
+      "bootSpaceL": 440,
+      "groundClearanceMm": 175
+    },
+    "features": [
+      "Rotating 12.8-inch touchscreen",
+      "Panoramic sunroof",
+      "7 airbags",
+      "Level 2 ADAS suite (Premium and above)",
+      "360-degree view monitor",
+      "V2L mobile power"
+    ],
+    "variants": [
+      {
+        "name": "Dynamic",
+        "price": 2499000,
+        "priceType": "ex_showroom",
+        "engine": "49.92 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Premium",
+        "price": 3035000,
+        "priceType": "ex_showroom",
+        "engine": "60.48 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Superior",
+        "price": 3449000,
+        "priceType": "ex_showroom",
+        "engine": "60.48 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom India prices, as listed on source",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/byd/atto-3",
+    "priceVerifiedDate": "2026-11-09",
+    "colors": [
+      "Harbour Grey",
+      "Surf Blue",
+      "Ski White",
+      "Cosmos Black"
+    ],
+    "colorsSourceName": "CarDekho",
+    "colorsSourceUrl": "https://www.cardekho.com/byd/atto-3"
+  },
+  {
+    "manufacturer": "BYD",
+    "model": "Seal",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD / AWD",
+    "overview": "The Seal is BYD's electric sports sedan for India, offered with a 61.44 kWh Blade Battery (510 km claimed range) and an 82.56 kWh pack (650 km in the Premium Range and 580 km in the Performance). The dual-motor Performance variant makes 523 bhp and does 0-100 km/h in 3.8 seconds, and the Seal carries a 5-star safety rating.",
+    "keySpecs": {
+      "engine": "Electric motor, 61.44 kWh / 82.56 kWh battery",
+      "power": "201.15 - 523 bhp",
+      "torque": "310 Nm - 670 Nm",
+      "safetyRating": "5 Star (Global NCAP)",
+      "mileageKmL": null,
+      "bootSpaceL": 400,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Rotating 15.6-inch touchscreen",
+      "9 airbags",
+      "Level 2 ADAS suite",
+      "12-speaker DYNAUDIO audio",
+      "Head-up display",
+      "Heated and ventilated front seats"
+    ],
+    "variants": [
+      {
+        "name": "Dynamic Range",
+        "price": 4150000,
+        "priceType": "ex_showroom",
+        "engine": "61.44 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Premium Range",
+        "price": 4620000,
+        "priceType": "ex_showroom",
+        "engine": "82.56 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Performance",
+        "price": 5365000,
+        "priceType": "ex_showroom",
+        "engine": "82.56 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom India prices, as listed on source",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/byd/seal",
+    "priceVerifiedDate": "2026-11-09",
+    "colors": [
+      "Aurora White",
+      "Atlantic Grey",
+      "Arctic Blue",
+      "Cosmos Black"
+    ],
+    "colorsSourceName": "CarDekho",
+    "colorsSourceUrl": "https://www.cardekho.com/byd/seal"
+  },
+  {
+    "manufacturer": "BYD",
+    "model": "eMAX 7",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "MUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The eMAX 7 is BYD's electric MPV for India, the facelifted successor to the e6, sold in 7-seat bench layout as the headline configuration with a 6-seat captain-seat option on every trim level. It offers 55.4 kWh (420 km claimed range) and 71.8 kWh (530 km claimed range) Blade Battery packs, with boot space of 180 litres with all rows up and 580 litres with the third row folded.",
+    "keySpecs": {
+      "engine": "Electric motor, 55.4 kWh / 71.8 kWh battery",
+      "power": "161 - 201 bhp",
+      "torque": "310 Nm",
+      "safetyRating": null,
+      "mileageKmL": null,
+      "bootSpaceL": 180,
+      "groundClearanceMm": 170
+    },
+    "features": [
+      "Rotating 12.8-inch touchscreen",
+      "6 airbags as standard",
+      "360-degree view monitor",
+      "V2L mobile power",
+      "Level 2 ADAS suite (Superior)",
+      "Panoramic glass roof (Superior)"
+    ],
+    "variants": [
+      {
+        "name": "Premium 6-Seater",
+        "price": 2690000,
+        "priceType": "ex_showroom",
+        "engine": "55.4 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Premium 7-Seater",
+        "price": 2750000,
+        "priceType": "ex_showroom",
+        "engine": "55.4 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Comfort 6-Seater",
+        "price": 2790000,
+        "priceType": "ex_showroom",
+        "engine": "71.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Comfort 7-Seater",
+        "price": 2830000,
+        "priceType": "ex_showroom",
+        "engine": "71.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Superior 6-Seater",
+        "price": 2930000,
+        "priceType": "ex_showroom",
+        "engine": "71.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Superior 7-Seater",
+        "price": 2990000,
+        "priceType": "ex_showroom",
+        "engine": "71.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom India prices, as listed on source",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/byd/emax-7",
+    "priceVerifiedDate": "2026-11-09",
+    "colors": [
+      "Harbour Grey",
+      "Crystal White",
+      "Quartz Blue",
+      "Cosmos Black"
+    ],
+    "colorsSourceName": "CarDekho",
+    "colorsSourceUrl": "https://www.cardekho.com/byd/emax-7"
+  },
+  {
+    "manufacturer": "BYD",
+    "model": "Sealion 7",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD / AWD",
+    "overview": "The Sealion 7 is BYD's electric coupe-SUV for India, built on the e-Platform 3.0 with Blade Battery packs of 71.8 kWh (520 km claimed range) and 82.56 kWh (567 km in the Premium and 542 km in the Performance). The dual-motor Performance variant makes 523 bhp and does 0-100 km/h in 4.5 seconds, and it carries a 5-star Euro NCAP safety rating.",
+    "keySpecs": {
+      "engine": "Electric motor, 71.8 kWh / 82.56 kWh battery",
+      "power": "228 - 523 bhp",
+      "torque": "380 Nm - 690 Nm",
+      "safetyRating": "5 Star (Euro NCAP)",
+      "mileageKmL": null,
+      "bootSpaceL": 500,
+      "groundClearanceMm": 163
+    },
+    "features": [
+      "Rotating 15.6-inch touchscreen",
+      "11 airbags",
+      "Level 2 ADAS suite",
+      "12-speaker DYNAUDIO audio",
+      "Panoramic glass roof",
+      "Head-up display"
+    ],
+    "variants": [
+      {
+        "name": "Dynamic",
+        "price": 4190000,
+        "priceType": "ex_showroom",
+        "engine": "71.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Premium",
+        "price": 4990000,
+        "priceType": "ex_showroom",
+        "engine": "82.56 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Premium Festive Edition",
+        "price": 5060000,
+        "priceType": "ex_showroom",
+        "engine": "82.56 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      },
+      {
+        "name": "Performance",
+        "price": 5590000,
+        "priceType": "ex_showroom",
+        "engine": "82.56 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "mileageKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom India prices, as listed on source",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/byd/sealion-7",
+    "priceVerifiedDate": "2026-11-09",
+    "colors": [
+      "Aurora White",
+      "Gray",
+      "Cosmic Black",
+      "Atlantis Gray"
+    ],
+    "colorsSourceName": "CarDekho",
+    "colorsSourceUrl": "https://www.cardekho.com/byd/sealion-7"
+  }
+]

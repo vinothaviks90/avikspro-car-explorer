@@ -1,0 +1,1167 @@
+[
+  {
+    "manufacturer": "Toyota",
+    "model": "Corolla Cross",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "Continuously Variable Transmission (CVT)",
+      "Electronically controlled Continuously Variable Transmission (eCVT)"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "Subcompact SUV combining Corolla practicality with SUV versatility; updated for 2026 with new front fascia designs, an available 10.5-inch touchscreen and a new Cavalry Blue colour. Gas and hybrid versions are both on sale in Canada.",
+    "keySpecs": {
+      "engine": "2.0L Dynamic Force 4-cylinder (gas) / 2.0L hybrid",
+      "power": "169 hp (gas); 196 hp net system (hybrid)",
+      "torque": "151 lb-ft (gas)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 7.3,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 3.0 standard",
+      "Toyota Multimedia with wireless Apple CarPlay and Android Auto",
+      "Heated front seats",
+      "60/40 split folding rear seats",
+      "Available 10.5-inch multimedia touchscreen (new for 2026)"
+    ],
+    "variants": [
+      {
+        "name": "L FWD",
+        "price": 28580,
+        "priceType": "msrp",
+        "engine": "2.0L Dynamic Force 4-cylinder",
+        "fuel": "Gasoline",
+        "transmission": "Continuously Variable Transmission (CVT)",
+        "fuelEconomyL100km": 7.3
+      },
+      {
+        "name": "L AWD",
+        "price": 29980,
+        "priceType": "msrp",
+        "engine": "2.0L Dynamic Force 4-cylinder",
+        "fuel": "Gasoline",
+        "transmission": "Continuously Variable Transmission (CVT)",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "LE FWD",
+        "price": 30635,
+        "priceType": "msrp",
+        "engine": "2.0L Dynamic Force 4-cylinder",
+        "fuel": "Gasoline",
+        "transmission": "Continuously Variable Transmission (CVT)",
+        "fuelEconomyL100km": 7.3
+      },
+      {
+        "name": "LE AWD",
+        "price": 31655,
+        "priceType": "msrp",
+        "engine": "2.0L Dynamic Force 4-cylinder",
+        "fuel": "Gasoline",
+        "transmission": "Continuously Variable Transmission (CVT)",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "LE Premium AWD",
+        "price": 33880,
+        "priceType": "msrp",
+        "engine": "2.0L Dynamic Force 4-cylinder",
+        "fuel": "Gasoline",
+        "transmission": "Continuously Variable Transmission (CVT)",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "XLE AWD",
+        "price": 37885,
+        "priceType": "msrp",
+        "engine": "2.0L Dynamic Force 4-cylinder",
+        "fuel": "Gasoline",
+        "transmission": "Continuously Variable Transmission (CVT)",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "Hybrid SE AWD",
+        "price": 35810,
+        "priceType": "msrp",
+        "engine": "2.0L 4-cylinder hybrid (5th-gen Toyota Hybrid System)",
+        "fuel": "Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": 5.6
+      },
+      {
+        "name": "Hybrid XSE AWD",
+        "price": 38635,
+        "priceType": "msrp",
+        "engine": "2.0L 4-cylinder hybrid (5th-gen Toyota Hybrid System)",
+        "fuel": "Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": 5.6
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca)",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2025/what-s-new--the-2026-toyota-corolla-cross.html",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2022_Toyota_Corolla_Cross_L_FWD%2C_Front_Left%2C_11-21-2021.jpg/1024px-2022_Toyota_Corolla_Cross_L_FWD%2C_Front_Left%2C_11-21-2021.jpg",
+    "imageCredit": "Elise240SX",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Corolla_Cross_L_FWD,_Front_Left,_11-21-2021.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Toyota_Corolla_Cross_2026_interior.jpg/1024px-Toyota_Corolla_Cross_2026_interior.jpg",
+    "interiorCredit": "Nissangeniss",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Cross_2026_interior.jpg"
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "Prius",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Hybrid",
+      "Plug-in Hybrid"
+    ],
+    "transmissions": [
+      "Electronically controlled Continuously Variable Transmission (eCVT)"
+    ],
+    "driveTrain": "AWD (Hybrid) / FWD (Plug-in Hybrid)",
+    "overview": "Fifth-generation Prius hatchback sold in Canada as an AWD hybrid (XLE, Limited) and as the Prius Plug-in Hybrid (SE, XSE, Nightshade, XSE Premium) with up to 72 km of manufacturer-estimated electric range. Both are on sale in Canada for 2026.",
+    "keySpecs": {
+      "engine": "2.0L 4-cylinder hybrid / 2.0L plug-in hybrid",
+      "power": "196 hp (hybrid); 220 hp (plug-in hybrid)",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyL100km": 4.8,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 3.0 standard",
+      "Toyota Multimedia with wireless Apple CarPlay and Android Auto",
+      "Electronic on-demand AWD on hybrid models",
+      "Up to 72 km all-electric range (Plug-in Hybrid)",
+      "Blind Spot Monitor with Safe Exit Assist"
+    ],
+    "variants": [
+      {
+        "name": "XLE AWD",
+        "price": 38365,
+        "priceType": "msrp",
+        "engine": "2.0L Atkinson-cycle 4-cylinder hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": 4.8
+      },
+      {
+        "name": "Limited AWD",
+        "price": 44480,
+        "priceType": "msrp",
+        "engine": "2.0L Atkinson-cycle 4-cylinder hybrid",
+        "fuel": "Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": 4.8
+      },
+      {
+        "name": "Plug-in Hybrid SE",
+        "price": 40050,
+        "priceType": "msrp",
+        "engine": "2.0L 4-cylinder plug-in hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": 4.5
+      },
+      {
+        "name": "Plug-in Hybrid XSE",
+        "price": 44785,
+        "priceType": "msrp",
+        "engine": "2.0L 4-cylinder plug-in hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Plug-in Hybrid Nightshade",
+        "price": 45680,
+        "priceType": "msrp",
+        "engine": "2.0L 4-cylinder plug-in hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Plug-in Hybrid XSE Premium",
+        "price": 48535,
+        "priceType": "msrp",
+        "engine": "2.0L 4-cylinder plug-in hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "Electronically controlled Continuously Variable Transmission (eCVT)",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca) - 2026 Prius and 2026 Prius Plug-in Hybrid releases",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2025/now-on-sale--2026-toyota-prius.html",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2023_Toyota_Prius_Z_HEV.jpg/1024px-2023_Toyota_Prius_Z_HEV.jpg",
+    "imageCredit": "TTTNIS",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Prius_Z_HEV.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Toyota_PRIUS_Z_%286AA-MXWH60-AHXHB%29_interior.jpg/1024px-Toyota_PRIUS_Z_%286AA-MXWH60-AHXHB%29_interior.jpg",
+    "interiorCredit": "Tokumeigakarinoaoshima",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_Z_(6AA-MXWH60-AHXHB)_interior.jpg"
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "Tacoma",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Pickup Truck",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "8-speed automatic",
+      "6-speed manual"
+    ],
+    "driveTrain": "4WD",
+    "overview": "Mid-size Double Cab pickup offered in 14 configurations for 2026, with new SR5+ and TRD Off Road+ grades, a 2.4L turbo gas engine (278 hp automatic / 270 hp manual) or the 326 hp i-FORCE MAX hybrid. Note: the TRD Sport+ automatic configuration's MSRP could not be verified from an opened page and is omitted.",
+    "keySpecs": {
+      "engine": "2.4L turbocharged 4-cylinder",
+      "power": "278 hp (gas automatic); 326 hp (hybrid)",
+      "torque": "317 lb-ft (gas); 465 lb-ft (hybrid)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 3.0 standard",
+      "Toyota Multimedia with wireless Apple CarPlay and Android Auto",
+      "Blind Spot Monitor with Rear Cross Traffic Alert",
+      "Available 14-inch multimedia touchscreen",
+      "Crawl Control and Multi-Terrain Select on TRD Off Road grades"
+    ],
+    "variants": [
+      {
+        "name": "SR5 (6-foot bed)",
+        "price": 48895,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "SR5+ (6-foot bed)",
+        "price": 51915,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Off Road 6MT (5-foot bed)",
+        "price": 50470,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "6-speed manual",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Off Road (6-foot bed)",
+        "price": 52575,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Off Road+ (6-foot bed)",
+        "price": 56788,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Sport (6-foot bed)",
+        "price": 51975,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Sport+ 6MT (5-foot bed)",
+        "price": 54269,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "6-speed manual",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Sport Premium (6-foot bed)",
+        "price": 60531,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Off Road Premium (5-foot bed)",
+        "price": 61777,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Hybrid i-FORCE MAX Limited (5-foot bed)",
+        "price": 65315,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Hybrid i-FORCE MAX TRD Off Road Premium (5-foot bed)",
+        "price": 67230,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Hybrid i-FORCE MAX TRD Pro (5-foot bed)",
+        "price": 79412,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Hybrid i-FORCE MAX Trailhunter (6-foot bed)",
+        "price": 85327,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca)",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2025/what-s-new--2026-toyota-tacoma.html",
+    "freightPdi": 1930,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Toyota_Tacoma_TRD_Off_Road_%28N400%29_IMG_9727.jpg/1024px-Toyota_Tacoma_TRD_Off_Road_%28N400%29_IMG_9727.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_TRD_Off_Road_(N400)_IMG_9727.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2024_Toyota_Tacoma_TRD_Sport_interior.jpg/1024px-2024_Toyota_Tacoma_TRD_Sport_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Tacoma_TRD_Sport_interior.jpg"
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "Tundra",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Pickup Truck",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "10-speed automatic"
+    ],
+    "driveTrain": "RWD (4x2) / 4WD (4x4)",
+    "overview": "Full-size pickup in Double Cab or CrewMax with 37 model and trim configurations for 2026; gas i-FORCE twin-turbo V6 (348 hp in 4x2/SR grades, 389 hp in other 4x4 grades) or the 437 hp i-FORCE MAX hybrid. Gas models gain a larger 122L fuel tank for 2026.",
+    "keySpecs": {
+      "engine": "3.4L twin-turbo V6 i-FORCE / i-FORCE MAX hybrid",
+      "power": "389 hp (4x4, non-SR); 437 hp (hybrid)",
+      "torque": "479 lb-ft (gas); 583 lb-ft (hybrid)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 2.5 standard",
+      "Toyota Multimedia with wireless Apple CarPlay and Android Auto",
+      "Larger 122L fuel tank on gas models (new for 2026)",
+      "Available i-FORCE MAX hybrid powertrain",
+      "Available power tailgate with knee lift assist"
+    ],
+    "variants": [
+      {
+        "name": "Double Cab Regular Bed SR (4x2)",
+        "price": 54340,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Double Cab Long Bed SR (4x2)",
+        "price": 54840,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Double Cab Regular Bed SR (4x4)",
+        "price": 57640,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Double Cab Regular Bed SR5 (4x4)",
+        "price": 60716,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Double Cab Regular Bed TRD Off Road (4x4)",
+        "price": 63071,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Double Cab Regular Bed TRD Off Road with Towing Mirrors (4x4)",
+        "price": 64031,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Double Cab Long Bed SR5 (4x4)",
+        "price": 61810,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed SR (4x4)",
+        "price": 59585,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed SR5 (4x4)",
+        "price": 62661,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed TRD Off Road (4x4)",
+        "price": 65016,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed TRD Rally Package (4x4)",
+        "price": 67711,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Limited Nightshade (4x4)",
+        "price": 72320,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Limited TRD Off Road (4x4)",
+        "price": 76490,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Platinum (4x4)",
+        "price": 82690,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Platinum with Towing Mirrors (4x4)",
+        "price": 83005,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed 1794 (4x4)",
+        "price": 83891,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed 1794 with Towing Mirrors (4x4)",
+        "price": 84206,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed SR5 (4x4)",
+        "price": 62495,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed TRD Off Road (4x4)",
+        "price": 64855,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed TRD Off Road with Towing Mirrors (4x4)",
+        "price": 65815,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed Limited Nightshade (4x4)",
+        "price": 72680,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed Limited TRD Off Road (4x4)",
+        "price": 76850,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed Platinum (4x4)",
+        "price": 83050,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed Platinum with Towing Mirrors (4x4)",
+        "price": 83365,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed 1794 (4x4)",
+        "price": 84251,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed 1794 with Towing Mirrors (4x4)",
+        "price": 84566,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Limited Nightshade (Hybrid)",
+        "price": 75975,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Limited TRD Off Road (Hybrid)",
+        "price": 80145,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed TRD Pro (Hybrid)",
+        "price": 89326,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Platinum (Hybrid)",
+        "price": 86345,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Platinum with Advanced Package (Hybrid)",
+        "price": 87790,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed 1794 (Hybrid)",
+        "price": 87546,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed 1794 with Advanced Package (Hybrid)",
+        "price": 88991,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Capstone (Hybrid)",
+        "price": 94280,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Regular Bed Capstone with Towing Mirrors (Hybrid)",
+        "price": 94595,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed Limited Nightshade (Hybrid)",
+        "price": 76020,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "CrewMax Long Bed Limited TRD Off Road (Hybrid)",
+        "price": 80190,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (toyota.ca news release)",
+    "sourceUrl": "https://www.toyota.ca/en/discover/news/2025/what-s-new--2026-toyota-tundra/",
+    "freightPdi": 1930,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/22_Toyota_Tundra_Limited.jpg/1024px-22_Toyota_Tundra_Limited.jpg",
+    "imageCredit": "HJUdall",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:22_Toyota_Tundra_Limited.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "4Runner",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "8-speed automatic"
+    ],
+    "driveTrain": "4WD",
+    "overview": "Body-on-frame SUV on Toyota's TNGA-F platform, in nine grades for 2026 with five- or seven-passenger cabins, a 278 hp 2.4L turbo gas engine or the 326 hp i-FORCE MAX hybrid, and up to 2,554 L of cargo capacity behind the front row.",
+    "keySpecs": {
+      "engine": "2.4L turbocharged 4-cylinder",
+      "power": "278 hp (gas); 326 hp (hybrid)",
+      "torque": "317 lb-ft (gas); 465 lb-ft (hybrid)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": 2554,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 3.0 standard",
+      "TNGA-F body-on-frame truck platform",
+      "Roll-down rear window",
+      "Available i-FORCE MAX hybrid powertrain",
+      "Blind Spot Monitor with Rear Cross Traffic Alert"
+    ],
+    "variants": [
+      {
+        "name": "SR5",
+        "price": 55270,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Sport",
+        "price": 60072,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Off Road Premium",
+        "price": 65212,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Limited",
+        "price": 69394,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "i-FORCE MAX TRD Off Road Premium",
+        "price": 68857,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "i-FORCE MAX Platinum with Fixed Running Board",
+        "price": 73664,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "i-FORCE MAX Platinum",
+        "price": 74779,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "i-FORCE MAX TRD Pro",
+        "price": 81588,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "i-FORCE MAX Trailhunter",
+        "price": 85304,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca)",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2026/now-on-sale--2026-toyota-4runner.html",
+    "freightPdi": 1930,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/25_Toyota_4Runner_TRD_Sport_LA.jpg/1024px-25_Toyota_4Runner_TRD_Sport_LA.jpg",
+    "imageCredit": "HJUdall",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:25_Toyota_4Runner_TRD_Sport_LA.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "Land Cruiser",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Hybrid"
+    ],
+    "transmissions": [
+      "8-speed automatic"
+    ],
+    "driveTrain": "Full-time 4WD",
+    "overview": "Exclusively hybrid adventure SUV on the TNGA-F platform, in three grades (1958, Land Cruiser, Land Cruiser Premium Package) with the 326 hp i-FORCE MAX powertrain, full-time 4WD with centre and rear locking differentials, and a 6,000 lb towing rating.",
+    "keySpecs": {
+      "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+      "power": "326 hp",
+      "torque": "465 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 3.0 standard",
+      "Full-time 4WD with centre and rear locking differentials",
+      "Crawl Control and Downhill Assist Control",
+      "2,400-watt AC outlet in cargo area",
+      "Multi-Terrain Select and Multi-Terrain Monitor (select grades)"
+    ],
+    "variants": [
+      {
+        "name": "1958",
+        "price": 71055,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Land Cruiser",
+        "price": 79825,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Land Cruiser Premium Package",
+        "price": 86042,
+        "priceType": "msrp",
+        "engine": "2.4L turbocharged 4-cylinder i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca)",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2025/now-on-sale--2026-toyota-land-cruiser-.html",
+    "freightPdi": 1930,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2024_Toyota_Land_Cruiser_%28United_States%29_front_view.jpg/1024px-2024_Toyota_Land_Cruiser_%28United_States%29_front_view.jpg",
+    "imageCredit": "Charles",
+    "imageLicense": "CC BY 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Land_Cruiser_(United_States)_front_view.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Toyota_LAND_CRUISER_VX_%283BA-TRJ250W-GZTTK%29_interior.jpg/1024px-Toyota_LAND_CRUISER_VX_%283BA-TRJ250W-GZTTK%29_interior.jpg",
+    "interiorCredit": "Tokumeigakarinoaoshima",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Toyota_LAND_CRUISER_VX_(3BA-TRJ250W-GZTTK)_interior.jpg"
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "Sequoia",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 8,
+    "fuelTypes": [
+      "Hybrid"
+    ],
+    "transmissions": [
+      "10-speed automatic"
+    ],
+    "driveTrain": "4WD",
+    "overview": "Full-size three-row SUV, exclusively electrified with the 437 hp i-FORCE MAX twin-turbo hybrid, seating seven (captain's chairs) or eight (bench), with a 9,000 lb towing rating. Leather upholstery is standard for 2026.",
+    "keySpecs": {
+      "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+      "power": "437 hp",
+      "torque": "583 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 2.5 standard",
+      "i-FORCE MAX hybrid powertrain standard",
+      "9,000 lb towing rating",
+      "Three-row seating for up to eight",
+      "Power rear door with hands-free kick sensor"
+    ],
+    "variants": [
+      {
+        "name": "SR5 TRD Off Road",
+        "price": 84940,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Limited Nightshade",
+        "price": 88270,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Platinum",
+        "price": 99250,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Platinum with Towing Mirrors",
+        "price": 99565,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "TRD Pro",
+        "price": 100508,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Capstone",
+        "price": 102562,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Capstone with Towing Mirrors",
+        "price": 102877,
+        "priceType": "msrp",
+        "engine": "3.4L twin-turbo V6 i-FORCE MAX hybrid",
+        "fuel": "Hybrid",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca)",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2025/what-s-new--the-2026-toyota-sequoia.html",
+    "freightPdi": 1930,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/23_Toyota_Sequoia_Capstone.jpg/1024px-23_Toyota_Sequoia_Capstone.jpg",
+    "imageCredit": "HJUdall",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:23_Toyota_Sequoia_Capstone.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2024_Toyota_Sequoia_interior.jpg/1024px-2024_Toyota_Sequoia_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Sequoia_interior.jpg"
+  },
+  {
+    "manufacturer": "Toyota",
+    "model": "bZ4X",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Single-speed automatic"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "Toyota's all-electric SUV, renamed from bZ4X to 'bZ' for 2026, with more power (338 hp AWD), up to 468 km range (XLE AWD), a standard NACS charging port and a new 14-inch Toyota Multimedia screen. On sale in Canada as the 2026 Toyota bZ.",
+    "keySpecs": {
+      "engine": "Electric motor(s) with 57.7 kWh (FWD) / 77 kWh (AWD) lithium-ion battery",
+      "power": "168 hp (FWD); 338 hp (AWD)",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Toyota Safety Sense 3.0 standard",
+      "NACS DC fast-charging port standard",
+      "14-inch Toyota Multimedia touchscreen",
+      "Up to 468 km manufacturer-estimated range (XLE AWD)",
+      "Dual wireless phone charging docks"
+    ],
+    "variants": [
+      {
+        "name": "XLE FWD (sold as 2026 Toyota bZ)",
+        "price": 45990,
+        "priceType": "msrp",
+        "engine": "Single electric motor, 57.7 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "XLE AWD (sold as 2026 Toyota bZ)",
+        "price": 53390,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 77 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Limited AWD (sold as 2026 Toyota bZ)",
+        "price": 61690,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 77 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Toyota Canada (media.toyota.ca)",
+    "sourceUrl": "https://media.toyota.ca/en/releases/2025/toyota-announces-canadian-pricing-of-2026-toyota-bz-all-electric.html",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Toyota_bZ4X%2C_Auto_2024%2C_Zurich_%28PANA0765%29.jpg/1024px-Toyota_bZ4X%2C_Auto_2024%2C_Zurich_%28PANA0765%29.jpg",
+    "imageCredit": "Matti Blume",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Toyota_bZ4X,_Auto_2024,_Zurich_(PANA0765).jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg/1024px-Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg",
+    "interiorCredit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Interior_Toyota_bZ4X_Expo_2022_CRI_4889.jpg"
+  }
+]

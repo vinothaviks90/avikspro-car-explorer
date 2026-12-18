@@ -1,0 +1,907 @@
+[
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2025_Volkswagen_Jetta_VII_DSC_7405.jpg/1280px-2025_Volkswagen_Jetta_VII_DSC_7405.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Volkswagen_Jetta_VII_DSC_7405.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "manufacturer": "Volkswagen",
+  "model": "Jetta",
+  "year": 2026,
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "8-speed automatic",
+   "6-speed manual",
+   "7-speed DSG dual-clutch automatic"
+  ],
+  "driveTrain": "FWD",
+  "overview": "Compact sedan and Volkswagen's last affordable sedan in Canada, built in Puebla, Mexico. The regular Jetta uses a 158 hp 1.5L turbo with an 8-speed automatic; the sportier GLI uses a 228 hp 2.0L turbo with a choice of 6-speed manual or 7-speed DSG for 2026. Volkswagen Canada raised regular Jetta prices by $1,000 on May 1, 2026 (GLI unchanged). No AWD or hybrid version is offered.",
+  "keySpecs": {
+   "engine": "1.5L TSI turbocharged 4-cylinder (2.0L TSI on GLI)",
+   "power": "158 hp (228 hp GLI)",
+   "torque": "184 lb-ft (258 lb-ft GLI)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 7.2,
+   "cargoL": 399,
+   "groundClearanceMm": 140
+  },
+  "features": [
+   "Travel Assist (adaptive cruise control with lane keeping)",
+   "Volkswagen Digital Cockpit",
+   "Heated front seats",
+   "Wireless Apple CarPlay and Android Auto",
+   "Blind spot monitoring with rear traffic alert"
+  ],
+  "variants": [
+   {
+    "name": "Trendline",
+    "price": 27495,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 7.2
+   },
+   {
+    "name": "Comfortline",
+    "price": 29495,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 7.2
+   },
+   {
+    "name": "Highline",
+    "price": 33595,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 7.2
+   },
+   {
+    "name": "GLI",
+    "price": 35395,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "6-speed manual / 7-speed DSG dual-clutch automatic",
+    "fuelEconomyL100km": 8.2
+   }
+  ],
+  "sourceName": "AutoTrader.ca (MSRPs cross-checked against Volkswagen Canada dealer MSRP data and Ballpark Cars factory list prices)",
+  "sourceUrl": "https://www.autotrader.ca/research/volkswagen/jetta/",
+  "freightPdi": 2050
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Volkswagen_Golf_GTI_Mk8_Dolphin_Gray_Metallic_%281%29.jpg/1280px-Volkswagen_Golf_GTI_Mk8_Dolphin_Gray_Metallic_%281%29.jpg",
+  "imageCredit": "Damian B Oh",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_GTI_Mk8_Dolphin_Gray_Metallic_(1).jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2023_Volkswagen_Golf_GTI_interior.jpg/1280px-2023_Volkswagen_Golf_GTI_interior.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Golf_GTI_interior.jpg",
+  "manufacturer": "Volkswagen",
+  "model": "Golf",
+  "year": 2026,
+  "bodyType": "Hatchback",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "7-speed DSG dual-clutch automatic"
+  ],
+  "driveTrain": "FWD (GTI) / AWD (Golf R)",
+  "overview": "In Canada the Golf is sold only as the performance GTI and Golf R hatchbacks (the regular Golf was discontinued after 2021 and Volkswagen Canada has confirmed it will not return). Both use a 2.0L turbo four and a 7-speed DSG dual-clutch automatic only — the manual gearbox was dropped after 2024. The GTI is front-wheel drive with 241 hp; the Golf R adds 4MOTION all-wheel drive and 328 hp. Both are built in Wolfsburg, Germany.",
+  "keySpecs": {
+   "engine": "2.0L TSI turbocharged 4-cylinder",
+   "power": "241 hp (GTI); 328 hp (Golf R)",
+   "torque": "273 lb-ft (GTI); 295 lb-ft (Golf R)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 8.8,
+   "cargoL": 564,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "12.9-inch touchscreen infotainment",
+   "Heated front seats and heated steering wheel",
+   "Blind spot detection and adaptive cruise control",
+   "Wireless phone charging",
+   "Golf R: 4MOTION all-wheel drive with 328 hp"
+  ],
+  "variants": [
+   {
+    "name": "Golf GTI",
+    "price": 37295,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed DSG dual-clutch automatic",
+    "fuelEconomyL100km": 8.8
+   },
+   {
+    "name": "Golf GTI Autobahn",
+    "price": 41295,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed DSG dual-clutch automatic",
+    "fuelEconomyL100km": 8.8
+   },
+   {
+    "name": "Golf R",
+    "price": 51995,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed DSG dual-clutch automatic",
+    "fuelEconomyL100km": 9.3
+   },
+   {
+    "name": "Golf R Black Edition",
+    "price": 54595,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed DSG dual-clutch automatic",
+    "fuelEconomyL100km": 9.3
+   }
+  ],
+  "sourceName": "AutoTrader.ca / The Car Guide (guideautoweb.com)",
+  "sourceUrl": "https://www.autotrader.ca/research/volkswagen/golf-gti/",
+  "freightPdi": 2050
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/2025_Volkswagen_Taos_DSC_9371.jpg/1280px-2025_Volkswagen_Taos_DSC_9371.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Volkswagen_Taos_DSC_9371.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "manufacturer": "Volkswagen",
+  "model": "Taos",
+  "year": 2026,
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "driveTrain": "FWD / AWD",
+  "overview": "Subcompact SUV and Volkswagen's best-selling model in Canada, built in Puebla, Mexico. Every 2026 Taos uses the 174 hp 1.5L turbo four with an 8-speed automatic; the base Trendline is front-wheel drive and all other trims come with 4MOTION all-wheel drive. Volkswagen Canada raised every Taos price by $500 on May 1, 2026. There is no hybrid version.",
+  "keySpecs": {
+   "engine": "1.5L TSI turbocharged 4-cylinder",
+   "power": "174 hp",
+   "torque": "184 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 790,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Travel Assist driver assistance",
+   "Heated front seats and heated steering wheel",
+   "8-inch touchscreen with App-Connect",
+   "4MOTION all-wheel drive on most trims",
+   "790 L of cargo space behind the rear seats"
+  ],
+  "variants": [
+   {
+    "name": "Trendline",
+    "price": 30595,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Trendline 4MOTION",
+    "price": 32595,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Comfortline 4MOTION",
+    "price": 36195,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Comfortline Black Edition 4MOTION",
+    "price": 37895,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Highline 4MOTION",
+    "price": 39895,
+    "priceType": "msrp",
+    "engine": "1.5L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "sourceName": "AutoTrader.ca; Ballpark Cars (manufacturer list prices)",
+  "sourceUrl": "https://www.autotrader.ca/research/volkswagen/taos/",
+  "freightPdi": 2175
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/VOLKSWAGEN_ATLAS_CROSS_SPORT_TERAMONT_X_China_%284%29.jpg/1280px-VOLKSWAGEN_ATLAS_CROSS_SPORT_TERAMONT_X_China_%284%29.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ATLAS_CROSS_SPORT_TERAMONT_X_China_(4).jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2023_Volkswagen_Atlas_Cross_Sport_interior.jpg/1280px-2023_Volkswagen_Atlas_Cross_Sport_interior.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Atlas_Cross_Sport_interior.jpg",
+  "manufacturer": "Volkswagen",
+  "model": "Atlas Cross Sport",
+  "year": 2026,
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Two-row, coupe-styled version of the Atlas midsize SUV, with standard 4MOTION all-wheel drive. All 2026 models use a 269 hp 2.0L turbo four with an 8-speed automatic and can tow up to 5,000 lb. Trim prices are Volkswagen Canada MSRPs as shown in Canadian dealer data (Comfortline MSRP $51,095 confirmed in dealer listings; Highline and Execline derived from the same dealers' published all-in MSRP tables).",
+  "keySpecs": {
+   "engine": "2.0L TSI turbocharged 4-cylinder",
+   "power": "269 hp",
+   "torque": "273 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 10.7,
+   "cargoL": 1141,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "4MOTION all-wheel drive standard",
+   "12-inch touchscreen infotainment",
+   "Heated front seats",
+   "IQ.DRIVE driver assistance suite",
+   "Up to 5,000 lb towing capacity"
+  ],
+  "variants": [
+   {
+    "name": "Comfortline 4MOTION",
+    "price": 51095,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Highline 4MOTION",
+    "price": 58095,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Execline 4MOTION",
+    "price": 61095,
+    "priceType": "msrp",
+    "engine": "2.0L TSI turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   }
+  ],
+  "sourceName": "Cranbrook Volkswagen (Volkswagen Canada MSRP data)",
+  "sourceUrl": "https://www.cranbrookvw.com/new/2026-Volkswagen-Atlas_Cross_Sport.html",
+  "freightPdi": 2250
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Volkswagen_ID.4_1X7A0360.jpg/1280px-Volkswagen_ID.4_1X7A0360.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_1X7A0360.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_interior_of_Volkswagen_ID.4.jpg/1280px-The_interior_of_Volkswagen_ID.4.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:The_interior_of_Volkswagen_ID.4.jpg",
+  "manufacturer": "Volkswagen",
+  "model": "ID.4",
+  "year": 2025,
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "Electric compact SUV built in Chattanooga, Tennessee. IMPORTANT: there is no 2026 ID.4 in Canada — North American production ended in spring 2026 and Volkswagen confirmed the model's phase-out in April 2026; VW Canada no longer lists it in its online lineup. New ID.4s still being sold are remaining 2025 model-year dealer stock, expected to last into 2027. Prices below are the last published Canadian MSRPs for the 2025 model year. Range is up to 468 km (82 kWh rear-wheel drive) or 423 km (AWD) per NRCan.",
+  "keySpecs": {
+   "engine": "Single or dual electric motors, 62 or 82 kWh battery",
+   "power": "201 hp (Base); 282 hp (Pro RWD); 335 hp (AWD)",
+   "torque": "229 lb-ft (Base); 402 lb-ft (82 kWh models)",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Up to 468 km NRCan-rated range (82 kWh RWD)",
+   "DC fast charging up to 175 kW",
+   "12-inch touchscreen infotainment",
+   "Heated front seats",
+   "IQ.DRIVE driver assistance suite"
+  ],
+  "variants": [
+   {
+    "name": "Base",
+    "price": 48495,
+    "priceType": "msrp",
+    "engine": "Single electric motor, 62 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Pro",
+    "price": 52995,
+    "priceType": "msrp",
+    "engine": "Single electric motor, 82 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Pro S",
+    "price": 55495,
+    "priceType": "msrp",
+    "engine": "Single electric motor, 82 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Pro AWD",
+    "price": 57995,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 82 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Pro S AWD",
+    "price": 60495,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 82 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "sourceName": "Ballpark Cars (manufacturer list prices); AutoTrader.ca",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/vw/id-4/",
+  "freightPdi": 2200
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Volkswagen_ID._Buzz_1X7A6256.jpg/1280px-Volkswagen_ID._Buzz_1X7A6256.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_1X7A6256.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2022_Volkswagen_ID._Buzz_interior.jpg/1280px-2022_Volkswagen_ID._Buzz_interior.jpg",
+  "interiorCredit": "AutobildEs",
+  "interiorLicense": "CC BY 3.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_interior.jpg",
+  "manufacturer": "Volkswagen",
+  "model": "ID. Buzz",
+  "year": 2025,
+  "bodyType": "Minivan",
+  "seating": 7,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "Retro-styled electric minivan (long-wheelbase version for Canada). Volkswagen Canada skipped the 2026 model year and sells only the 2025 ID. Buzz 1st Edition: a seven-seat rear-wheel-drive version (282 hp, 377 km NRCan range) or a six-seat 4MOTION all-wheel-drive version with second-row captain's chairs (335 hp, 372 km). VW Canada's website currently shows no MSRP for the ID. Buzz (a $21,000 cash-purchase credit was being offered in November 2026); the prices below are the original Canadian launch MSRPs. Freight and PDI is $2,500 per VW Canada.",
+  "keySpecs": {
+   "engine": "Single or dual electric motors, 91 kWh battery (86 kWh usable)",
+   "power": "282 hp (RWD); 335 hp (4MOTION)",
+   "torque": "402 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 526,
+   "groundClearanceMm": 160
+  },
+  "features": [
+   "Power sliding side doors",
+   "91 kWh battery with up to 377 km NRCan range",
+   "Seven seats (RWD) or six seats with captain's chairs (4MOTION)",
+   "DC fast charging up to 170 kW",
+   "Retro two-tone styling inspired by the classic Microbus"
+  ],
+  "variants": [
+   {
+    "name": "1st Edition",
+    "price": 77495,
+    "priceType": "msrp",
+    "engine": "Single rear electric motor, 91 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "1st Edition 4MOTION",
+    "price": 82995,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 91 kWh battery",
+    "fuel": "Electric",
+    "transmission": "Single-speed automatic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "sourceName": "AutoTrader.ca; ThinkEV (Volkswagen Canada lineup data)",
+  "sourceUrl": "https://www.autotrader.ca/research/comparison/2026-e_transit%20cargo%20van-2025-id.%20buzz/",
+  "freightPdi": 2500
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/0_Jeep_Compass_%28MP%29_1.jpg/1280px-0_Jeep_Compass_%28MP%29_1.jpg",
+  "imageCredit": "Benespit",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:0_Jeep_Compass_(MP)_1.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2022_Jeep_Compass_interior.jpg/1280px-2022_Jeep_Compass_interior.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Compass_interior.jpg",
+  "manufacturer": "Jeep",
+  "model": "Compass",
+  "year": 2026,
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "driveTrain": "4WD",
+  "overview": "Compact SUV with standard 4x4 on every Canadian trim. All 2026 models use a 200 hp 2.0L turbo four with an 8-speed automatic and the Selec-Terrain traction management system; the Trailhawk is the Trail Rated off-road version (218 mm ground clearance). A limited-run 85th Anniversary edition is also offered for 2026; its standalone MSRP could not be verified from an opened page, so it is not listed as a variant.",
+  "keySpecs": {
+   "engine": "2.0L turbocharged 4-cylinder",
+   "power": "200 hp",
+   "torque": "221 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 8.9,
+   "cargoL": 770,
+   "groundClearanceMm": 206
+  },
+  "features": [
+   "Standard Jeep 4x4 system",
+   "Uconnect 5 with 10.1-inch touchscreen",
+   "Heated front seats",
+   "Selec-Terrain traction management",
+   "Forward collision warning with active braking"
+  ],
+  "variants": [
+   {
+    "name": "Sport",
+    "price": 36995,
+    "priceType": "msrp",
+    "engine": "2.0L turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 8.9
+   },
+   {
+    "name": "North",
+    "price": 42195,
+    "priceType": "msrp",
+    "engine": "2.0L turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 8.9
+   },
+   {
+    "name": "Altitude",
+    "price": 47190,
+    "priceType": "msrp",
+    "engine": "2.0L turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 8.9
+   },
+   {
+    "name": "Trailhawk",
+    "price": 47695,
+    "priceType": "msrp",
+    "engine": "2.0L turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 8.9
+   },
+   {
+    "name": "Limited",
+    "price": 50695,
+    "priceType": "msrp",
+    "engine": "2.0L turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 8.9
+   }
+  ],
+  "sourceName": "Rive-Sud Chrysler Dodge Jeep Ram (Jeep Canada pricing)",
+  "sourceUrl": "https://www.rivesudchrysler.com/en/news/view/jeep-compass-price-and-specs/145932",
+  "freightPdi": null
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Jeep_Grand_Cherokee_%28WL%29_IMG_7791.jpg/1280px-Jeep_Grand_Cherokee_%28WL%29_IMG_7791.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_(WL)_IMG_7791.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "manufacturer": "Jeep",
+  "model": "Grand Cherokee",
+  "year": 2026,
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "driveTrain": "4WD",
+  "overview": "Refreshed midsize two-row SUV built in Detroit (the three-row version is the separate Grand Cherokee L). For 2026 the Laredo and Laredo X keep the 293 hp 3.6L Pentastar V6, while all other trims get the new 324 hp 2.0L Hurricane turbo four; both use an 8-speed automatic and 4x4, with maximum towing of 6,200 lb. The Grand Cherokee 4xe plug-in hybrid was discontinued for 2026 — Stellantis ended its North American plug-in hybrids in January 2026 — so the 2026 lineup is gasoline only. A destination charge of $2,295 applies on top of MSRP.",
+  "keySpecs": {
+   "engine": "3.6L Pentastar V6 / 2.0L Hurricane turbocharged 4-cylinder",
+   "power": "293 hp (V6); 324 hp (Hurricane)",
+   "torque": "260 lb-ft (V6); 332 lb-ft (Hurricane)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 10.7,
+   "cargoL": 1068,
+   "groundClearanceMm": 213
+  },
+  "features": [
+   "New 2.0L Hurricane turbo engine (324 hp) on most trims",
+   "12.3-inch Uconnect 5 display on most trims",
+   "Selec-Terrain drive modes standard",
+   "Heated front seats and heated steering wheel",
+   "Up to 6,200 lb towing capacity"
+  ],
+  "variants": [
+   {
+    "name": "Laredo",
+    "price": 59995,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Laredo X",
+    "price": 63995,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Laredo Altitude",
+    "price": 65995,
+    "priceType": "msrp",
+    "engine": "2.0L Hurricane turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Limited",
+    "price": 67995,
+    "priceType": "msrp",
+    "engine": "2.0L Hurricane turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Limited Altitude",
+    "price": 70995,
+    "priceType": "msrp",
+    "engine": "2.0L Hurricane turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Limited Reserve",
+    "price": 73995,
+    "priceType": "msrp",
+    "engine": "2.0L Hurricane turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Summit",
+    "price": 82995,
+    "priceType": "msrp",
+    "engine": "2.0L Hurricane turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Summit Obsidian",
+    "price": 84490,
+    "priceType": "msrp",
+    "engine": "2.0L Hurricane turbocharged 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 10.7
+   }
+  ],
+  "sourceName": "The Car Guide (guideautoweb.com)",
+  "sourceUrl": "https://www.guideautoweb.com/en/articles/81245/2026-jeep-grand-cherokee-a-missed-opportunity/",
+  "freightPdi": 2295
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2026_Jeep_Cherokee_Laredo_in_Bright_White%2C_front_left.jpg/1280px-2026_Jeep_Cherokee_Laredo_in_Bright_White%2C_front_left.jpg",
+  "imageCredit": "Mr.choppers",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2026_Jeep_Cherokee_Laredo_in_Bright_White,_front_left.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2026_Jeep_Cherokee_interior.jpg/1280px-2026_Jeep_Cherokee_interior.jpg",
+  "interiorCredit": "Deathpallie325",
+  "interiorLicense": "CC BY 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Jeep_Cherokee_interior.jpg",
+  "manufacturer": "Jeep",
+  "model": "Cherokee",
+  "year": 2026,
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "Electronically controlled continuously variable transmission (eCVT)"
+  ],
+  "driveTrain": "4WD",
+  "overview": "The Cherokee nameplate returns for 2026 as an all-new midsize SUV built in Toluca, Mexico — it is on sale new in Canada now (Limited and Overland arrived in late 2025, base and Laredo in early 2026; 5,115 were sold in Canada in the first nine months of 2026). Every trim uses Stellantis' new 1.6L turbo-four hybrid system (210 hp combined, never needs plugging in) with standard Jeep Active Drive I 4x4, an official NRCan combined rating of 6.3 L/100 km and up to 800 km of range per tank. MSRPs are from Stellantis Canada's launch release; the $2,395 in additional fees (freight/PDI and charges) brings the starting price to $42,390. A 2027 Trailhawk has been announced by Stellantis Canada.",
+  "keySpecs": {
+   "engine": "1.6L turbocharged 4-cylinder hybrid with two electric motors",
+   "power": "210 hp (combined system)",
+   "torque": "230 lb-ft (combined system)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 6.3,
+   "cargoL": 952,
+   "groundClearanceMm": 200
+  },
+  "features": [
+   "Standard Jeep Active Drive I 4x4",
+   "12.3-inch Uconnect 5 screen with wireless Apple CarPlay and Android Auto",
+   "Active Driving Assist standard",
+   "Heated front seats",
+   "Up to 800 km range and 3,500 lb towing capacity"
+  ],
+  "variants": [
+   {
+    "name": "Cherokee",
+    "price": 39995,
+    "priceType": "msrp",
+    "engine": "1.6L turbocharged 4-cylinder hybrid",
+    "fuel": "Hybrid",
+    "transmission": "Electronically controlled continuously variable transmission (eCVT)",
+    "fuelEconomyL100km": 6.3
+   },
+   {
+    "name": "Laredo",
+    "price": 44995,
+    "priceType": "msrp",
+    "engine": "1.6L turbocharged 4-cylinder hybrid",
+    "fuel": "Hybrid",
+    "transmission": "Electronically controlled continuously variable transmission (eCVT)",
+    "fuelEconomyL100km": 6.3
+   },
+   {
+    "name": "Limited",
+    "price": 49995,
+    "priceType": "msrp",
+    "engine": "1.6L turbocharged 4-cylinder hybrid",
+    "fuel": "Hybrid",
+    "transmission": "Electronically controlled continuously variable transmission (eCVT)",
+    "fuelEconomyL100km": 6.3
+   },
+   {
+    "name": "Overland",
+    "price": 53995,
+    "priceType": "msrp",
+    "engine": "1.6L turbocharged 4-cylinder hybrid",
+    "fuel": "Hybrid",
+    "transmission": "Electronically controlled continuously variable transmission (eCVT)",
+    "fuelEconomyL100km": 6.3
+   }
+  ],
+  "sourceName": "Stellantis Canada (official media release, August 21, 2025)",
+  "sourceUrl": "https://embargoed.stellantisnorthamerica.com/text.do?id=26956",
+  "freightPdi": 2395
+ },
+ {
+  "status": "current",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2020_Jeep_Gladiator_%28JT%29%2C_front_6.6.20.jpg/1280px-2020_Jeep_Gladiator_%28JT%29%2C_front_6.6.20.jpg",
+  "imageCredit": "Kevauto",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_(JT),_front_6.6.20.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2022_Jeep_Gladiator_interior.jpg/1280px-2022_Jeep_Gladiator_interior.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Gladiator_interior.jpg",
+  "manufacturer": "Jeep",
+  "model": "Gladiator",
+  "year": 2026,
+  "bodyType": "Pickup Truck",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "driveTrain": "4WD",
+  "overview": "Wrangler-based midsize crew-cab pickup with a 5-foot steel bed, standard 4x4 and solid axles, built in Toledo, Ohio. Every 2026 Gladiator uses the 285 hp 3.6L Pentastar V6 with an 8-speed automatic (the manual was dropped for 2025, and the planned 4xe plug-in hybrid was cancelled, so it is gasoline only). Stellantis Canada cut 2026 MSRPs by up to $11,400 versus 2025. Sport S tows up to 7,700 lb; Rubicon is the rock-crawling model and Mojave the high-speed desert model. Additional special editions (Nighthawk, Willys '41, Rewind, 85th Anniversary) are sold at dealer-set prices and are not listed as variants.",
+  "keySpecs": {
+   "engine": "3.6L Pentastar V6",
+   "power": "285 hp",
+   "torque": "260 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 12.4,
+   "cargoL": 1005,
+   "groundClearanceMm": 254
+  },
+  "features": [
+   "Removable roof and doors",
+   "5-foot steel cargo bed (1,005 L)",
+   "Up to 7,700 lb towing (Sport S)",
+   "Trail Rated Rubicon and Desert Rated Mojave models",
+   "12.3-inch Uconnect 5 touchscreen"
+  ],
+  "variants": [
+   {
+    "name": "Sport S",
+    "price": 50495,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   },
+   {
+    "name": "Willys",
+    "price": 55495,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   },
+   {
+    "name": "Sahara",
+    "price": 57805,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   },
+   {
+    "name": "Rubicon",
+    "price": 65495,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   },
+   {
+    "name": "Mojave",
+    "price": 65495,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   },
+   {
+    "name": "Rubicon X",
+    "price": 76790,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   },
+   {
+    "name": "Mojave X",
+    "price": 76790,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "8-speed automatic",
+    "fuelEconomyL100km": 12.4
+   }
+  ],
+  "sourceName": "AutoTrader.ca (MSRPs per The Car Guide)",
+  "sourceUrl": "https://www.autotrader.ca/research/jeep/gladiator/",
+  "freightPdi": 2295
+ }
+]

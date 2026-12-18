@@ -1,0 +1,968 @@
+[
+  {
+    "manufacturer": "Hyundai",
+    "model": "Sonata",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "8-speed automatic",
+      "6-speed automatic",
+      "8-speed dual-clutch automatic"
+    ],
+    "driveTrain": "FWD / AWD (HTRAC)",
+    "overview": "Midsize sedan sold in Canada as a 2026 model in three trims: the 2.5L Preferred Trend AWD, the Sonata Hybrid (Preferred Trend) and the sporty 290-hp N Line. Hyundai Canada lists the 2026 Sonata from $36,099 MSRP (gas) and $36,199 MSRP (hybrid). A 2027 model year is already appearing on Hyundai Canada's site, but the 2026 remains the volume model on sale.",
+    "keySpecs": {
+      "engine": "2.5L Smartstream I-4 / 2.0L GDI Hybrid / 2.5L Turbo (N Line)",
+      "power": "191 hp (gas) / 192 hp combined (Hybrid) / 290 hp (N Line)",
+      "torque": "181 lb-ft (gas) / 311 lb-ft (N Line)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.6,
+      "cargoL": 441,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "12.3-inch touchscreen with wireless Apple CarPlay and Android Auto",
+      "Available Bose 12-speaker premium audio",
+      "Panoramic sunroof",
+      "Hyundai SmartSense safety suite incl. Blind-Spot Collision-Avoidance Assist",
+      "Bluelink connected services"
+    ],
+    "variants": [
+      {
+        "name": "Preferred Trend AWD",
+        "price": 36099,
+        "priceType": "msrp",
+        "engine": "2.5L Smartstream I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 8.6
+      },
+      {
+        "name": "Hybrid Preferred Trend",
+        "price": 36199,
+        "priceType": "msrp",
+        "engine": "2.0L GDI Hybrid I-4",
+        "fuel": "Hybrid",
+        "transmission": "6-speed automatic",
+        "fuelEconomyL100km": 5.0
+      },
+      {
+        "name": "N Line",
+        "price": 40699,
+        "priceType": "msrp",
+        "engine": "2.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed dual-clutch automatic",
+        "fuelEconomyL100km": 8.8
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source (gas and N Line MSRPs per Hyundai Canada dealer pricing; Hybrid MSRP and specs per The Car Guide, which lists $1,975 in fees where Ontario dealers show $2,100 freight & PDI)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Windsor Hyundai (Hyundai Canada dealer) / The Car Guide",
+    "sourceUrl": "https://www.windsorhyundai.ca/new/2026-Hyundai-Sonata-Preferred_Trend.html",
+    "freightPdi": 2100,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2024_Hyundai_Sonata_SEL%2C_front_right%2C_07-22-2024.jpg/1280px-2024_Hyundai_Sonata_SEL%2C_front_right%2C_07-22-2024.jpg",
+    "imageCredit": "MercurySable99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Sonata_SEL,_front_right,_07-22-2024.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "IONIQ 6",
+    "year": 2025,
+    "status": "discontinued",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Single-speed automatic"
+    ],
+    "driveTrain": "RWD / AWD",
+    "overview": "NOT sold as a 2026 model in Canada. Hyundai Canada has postponed the refreshed IONIQ 6 to the 2027 model year (confirmed by a Hyundai Canada spokesperson to The Car Guide); there is no 2026 IONIQ 6 on Hyundai Canada's website and no NRCan 2026 rating. Dealers are selling off remaining new 2025 stock, so the last Canadian model year is 2025 with the three trims and MSRPs below.",
+    "keySpecs": {
+      "engine": "Electric motor(s), 77.4 kWh battery",
+      "power": "225 hp (RWD) / 320 hp (AWD)",
+      "torque": "258 lb-ft (RWD) / 446 lb-ft (AWD)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": 317,
+      "groundClearanceMm": 150
+    },
+    "features": [
+      "77.4 kWh battery with up to 550 km range (RWD)",
+      "800V ultra-fast DC charging architecture",
+      "Dual 12.3-inch displays",
+      "Vehicle-to-Load (V2L) interior 120V outlet (Ultimate Package)",
+      "Forward Collision-Avoidance Assist with junction-turning detection"
+    ],
+    "variants": [
+      {
+        "name": "Preferred Long Range RWD",
+        "price": 54999,
+        "priceType": "msrp",
+        "engine": "Single electric motor, 77.4 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Preferred Long Range AWD",
+        "price": 58399,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 77.4 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Preferred Long Range AWD w/Ultimate Package",
+        "price": 64999,
+        "priceType": "msrp",
+        "engine": "Dual electric motors, 77.4 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "2025 model-year MSRPs (final year sold new in Canada) before freight/PDI and taxes, per Hyundai Canada dealer pricing; no 2026 model is offered in Canada",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Boyer Hyundai (Hyundai Canada dealer) / The Car Guide (2026 postponement news)",
+    "sourceUrl": "https://www.boyerhyundai.com/showroom/new-2025-hyundai-ioniq-6-pickering-ontario-c1y2025m3mo1525d3140smo/",
+    "freightPdi": 2050,
+    "colours": [
+      "Serenity White",
+      "Transmission Blue",
+      "Nocturne Grey",
+      "Abyss Black",
+      "Ultimate Red",
+      "Biophilic Blue"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hyundai_Ioniq_6_1X7A7083.jpg/1280px-Hyundai_Ioniq_6_1X7A7083.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_6_1X7A7083.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Venue",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "Intelligent Variable Transmission (IVT)"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Hyundai Canada's smallest, cheapest SUV, sold as a 2026 model in Essential, Preferred and Ultimate trims. Front-wheel drive only, powered by a 1.6L four-cylinder with an IVT automatic; NRCan combined fuel economy is 7.5 L/100 km.",
+    "keySpecs": {
+      "engine": "1.6L MPI I-4",
+      "power": "121 hp",
+      "torque": "113 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 7.5,
+      "cargoL": 528,
+      "groundClearanceMm": 170
+    },
+    "features": [
+      "8-inch touchscreen with wireless Apple CarPlay and Android Auto",
+      "Heated front seats",
+      "Forward Collision-Avoidance Assist",
+      "Blind-Spot Collision Warning (Preferred and up)",
+      "Power sunroof and 17-inch alloys (Ultimate)"
+    ],
+    "variants": [
+      {
+        "name": "Essential",
+        "price": 21999,
+        "priceType": "msrp",
+        "engine": "1.6L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "Intelligent Variable Transmission (IVT)",
+        "fuelEconomyL100km": 7.5
+      },
+      {
+        "name": "Preferred",
+        "price": 24099,
+        "priceType": "msrp",
+        "engine": "1.6L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "Intelligent Variable Transmission (IVT)",
+        "fuelEconomyL100km": 7.5
+      },
+      {
+        "name": "Ultimate",
+        "price": 26599,
+        "priceType": "msrp",
+        "engine": "1.6L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "Intelligent Variable Transmission (IVT)",
+        "fuelEconomyL100km": 7.5
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source (Hyundai Canada build-and-price figures as published by AutoTrader.ca, checked Oct 29, 2026)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca (Hyundai Canada build-and-price data)",
+    "sourceUrl": "https://www.autotrader.ca/editorial/car-comparisons/hyundai-venue-vs-kona-size-price-and-which-suv-fits-you/",
+    "freightPdi": 2200,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hyundai_Venue_QX1_1.6_GLS_Ecotronic_Gray_Pearl_01.jpg/1280px-Hyundai_Venue_QX1_1.6_GLS_Ecotronic_Gray_Pearl_01.jpg",
+    "imageCredit": "Ethan Llamas",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Hyundai_Venue_QX1_1.6_GLS_Ecotronic_Gray_Pearl_01.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hyundai_Venue_QX1_1.6_GLS_interior.jpg/1280px-Hyundai_Venue_QX1_1.6_GLS_interior.jpg",
+    "interiorCredit": "Ethan Llamas",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Hyundai_Venue_QX1_1.6_GLS_interior.jpg"
+  },
+  {
+    "manufacturer": "Hyundai",
+    "model": "Santa Cruz",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Pickup Truck",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "8-speed automatic"
+    ],
+    "driveTrain": "AWD (HTRAC)",
+    "overview": "Hyundai's compact unibody pickup, sold in Canada only with the 2.5L turbo engine and standard HTRAC all-wheel drive, in Preferred, XRT and Ultimate trims. Canadian MSRPs are unchanged from 2025 ($41,999-$50,499), corroborated by 2026 dealer all-in listings that equal MSRP + $2,200 freight + $100 air-conditioning tax exactly. For 2026 the turbo engine switches from the previous dual-clutch unit to a conventional 8-speed automatic.",
+    "keySpecs": {
+      "engine": "2.5L Turbo I-4",
+      "power": "281 hp",
+      "torque": "311 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 10.7,
+      "cargoL": 764,
+      "groundClearanceMm": 218
+    },
+    "features": [
+      "Lockable tonneau cover and in-bed storage trunk",
+      "12.3-inch touchscreen with navigation",
+      "Wireless Apple CarPlay and Android Auto",
+      "HTRAC all-wheel drive standard",
+      "Bluelink connected services"
+    ],
+    "variants": [
+      {
+        "name": "Preferred",
+        "price": 41999,
+        "priceType": "msrp",
+        "engine": "2.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 10.7
+      },
+      {
+        "name": "XRT",
+        "price": 47499,
+        "priceType": "msrp",
+        "engine": "2.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 11.1
+      },
+      {
+        "name": "Ultimate",
+        "price": 50499,
+        "priceType": "msrp",
+        "engine": "2.5L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 10.7
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source; 2026 Canadian MSRPs verified via Unhaggle's published Hyundai Canada MSRPs and corroborated by 2026 dealer listings (all-in totals equal MSRP + $2,200 freight + $100 A/C tax)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Unhaggle (Hyundai Canada MSRPs) + Canadian Hyundai dealer listings",
+    "sourceUrl": "https://unhaggle.com/2025-Hyundai-Santa%20Cruz-Canada-Prices/",
+    "freightPdi": 2200,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/25_Hyundai_Santa_Cruz_Limited.jpg/1280px-25_Hyundai_Santa_Cruz_Limited.jpg",
+    "imageCredit": "HJUdall",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:25_Hyundai_Santa_Cruz_Limited.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Kia",
+    "model": "K5",
+    "year": 2024,
+    "status": "discontinued",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "8-speed automatic",
+      "8-speed dual-clutch automatic"
+    ],
+    "driveTrain": "AWD / FWD (GT)",
+    "overview": "DISCONTINUED in Canada after the 2024 model year. The Car Guide confirmed in February 2024 that the K5 would not return to Canada for 2025, and Kia Canada no longer lists it; the final Canadian lineup was LX, EX, GT-Line and GT, with standard AWD on all but the GT. 2024 base MSRPs could not be verified from an opened manufacturer or price-guide page (only dealer all-in figures were found), so variants are intentionally left empty rather than guessed.",
+    "keySpecs": {
+      "engine": "1.6L Turbo I-4 / 2.5L Turbo I-4 (GT)",
+      "power": "180 hp / 290 hp (GT)",
+      "torque": "195 lb-ft / 311 lb-ft (GT)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Standard all-wheel drive on LX, EX and GT-Line",
+      "Available 290-hp 2.5L turbo engine (GT)",
+      "Final Canadian model year: 2024"
+    ],
+    "variants": [],
+    "priceNote": "No verified Canadian MSRP: model discontinued after 2024 and no 2025/2026 pricing exists; 2024 MSRPs could not be confirmed from an opened page, so no prices are listed",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "The Car Guide (discontinuation confirmation)",
+    "sourceUrl": "https://www.guideautoweb.com/en/galleries/73459/kia-k5-to-be-axed-in-canada/?im=2",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/0_Kia_K5_%28DL3%29_0.jpg/1280px-0_Kia_K5_%28DL3%29_0.jpg",
+    "imageCredit": "Benespit",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:0_Kia_K5_(DL3)_0.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Kia",
+    "model": "Niro",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Hybrid",
+      "Plug-in Hybrid",
+      "Electric"
+    ],
+    "transmissions": [
+      "6-speed dual-clutch automatic",
+      "Single-speed automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Compact crossover sold in Canada with three powertrains: Hybrid (HEV), Plug-in Hybrid (PHEV) and fully electric Niro EV. 2026 is the Niro's final Canadian model year; per October 2026 reports Kia Canada confirmed the wind-down and had already removed the PHEV and Niro EV from its build-and-price tool, so those variants depend on remaining dealer stock. MSRPs below are the published 2026 Canadian prices (The Car Guide data via AutoTrader.ca; Kia Canada lists the 2026 Niro Hybrid from $30,845).",
+    "keySpecs": {
+      "engine": "1.6L GDI Hybrid / 1.6L GDI Plug-in Hybrid / Electric motor (64.8 kWh)",
+      "power": "139 hp (Hybrid) / 180 hp (PHEV) / 201 hp (EV)",
+      "torque": "195 lb-ft (Hybrid & PHEV) / 188 lb-ft (EV)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 4.4,
+      "cargoL": 646,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Plug-in hybrid offers 55 km of electric-only range",
+      "Niro EV offers up to 407 km of range",
+      "Hybrid combined fuel economy as low as 4.4 L/100 km",
+      "Three electrified powertrains in one model line"
+    ],
+    "variants": [
+      {
+        "name": "Hybrid LX",
+        "price": 30845,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.4
+      },
+      {
+        "name": "Hybrid EX",
+        "price": 32845,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.4
+      },
+      {
+        "name": "Hybrid EX Premium",
+        "price": 35545,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.4
+      },
+      {
+        "name": "Hybrid SX",
+        "price": 39545,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Hybrid",
+        "fuel": "Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.8
+      },
+      {
+        "name": "PHEV LX",
+        "price": 36845,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Plug-in Hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.8
+      },
+      {
+        "name": "PHEV EX",
+        "price": 38845,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Plug-in Hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.8
+      },
+      {
+        "name": "PHEV EX Premium",
+        "price": 41545,
+        "priceType": "msrp",
+        "engine": "1.6L GDI I-4 Plug-in Hybrid",
+        "fuel": "Plug-in Hybrid",
+        "transmission": "6-speed dual-clutch automatic",
+        "fuelEconomyL100km": 4.8
+      },
+      {
+        "name": "EV Wind",
+        "price": 45595,
+        "priceType": "msrp",
+        "engine": "Electric motor, 64.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "EV Wind+",
+        "price": 48595,
+        "priceType": "msrp",
+        "engine": "Electric motor, 64.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "EV Wave",
+        "price": 53595,
+        "priceType": "msrp",
+        "engine": "Electric motor, 64.8 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source; PHEV fuel economy shown is the gasoline combined figure (2.1 Le/100 km combined equivalent). As of Oct 2026 the PHEV and EV were removed from Kia Canada build-and-price and are dealer-stock only",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca / The Car Guide (2026 MSRPs) + Kia Canada",
+    "sourceUrl": "https://www.autotrader.ca/research/kia/niro/",
+    "freightPdi": 2000,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kia_Niro_%28SG2%29_HEV_IMG_8250.jpg/1280px-Kia_Niro_%28SG2%29_HEV_IMG_8250.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Kia_Niro_(SG2)_HEV_IMG_8250.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Kia",
+    "model": "Seltos",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "CVT (IVT)",
+      "8-speed automatic"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "Subcompact SUV sold as a 2026 model in seven Canadian trims. LX, EX and EX Premium use a 2.0L engine with an IVT (CVT); SX Turbo AWD and X-Line AWD use a 195-hp 1.6L turbo with an 8-speed automatic. A redesigned Seltos follows for 2027.",
+    "keySpecs": {
+      "engine": "2.0L MPI I-4 / 1.6L Turbo I-4",
+      "power": "147 hp / 195 hp (Turbo)",
+      "torque": "132 lb-ft / 195 lb-ft (Turbo)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 7.6,
+      "cargoL": 752,
+      "groundClearanceMm": 185
+    },
+    "features": [
+      "All-wheel drive available on every trim level",
+      "1.6L turbo engine with 195 hp on SX Turbo and X-Line",
+      "752 L of cargo space behind the rear seats",
+      "Blind-spot monitoring and LED lighting on SX Turbo"
+    ],
+    "variants": [
+      {
+        "name": "LX",
+        "price": 26095,
+        "priceType": "msrp",
+        "engine": "2.0L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT (IVT)",
+        "fuelEconomyL100km": 7.6
+      },
+      {
+        "name": "LX AWD",
+        "price": 28095,
+        "priceType": "msrp",
+        "engine": "2.0L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT (IVT)",
+        "fuelEconomyL100km": 8.2
+      },
+      {
+        "name": "EX",
+        "price": 28945,
+        "priceType": "msrp",
+        "engine": "2.0L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT (IVT)",
+        "fuelEconomyL100km": 7.6
+      },
+      {
+        "name": "EX AWD",
+        "price": 31195,
+        "priceType": "msrp",
+        "engine": "2.0L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT (IVT)",
+        "fuelEconomyL100km": 8.2
+      },
+      {
+        "name": "EX Premium AWD",
+        "price": 34495,
+        "priceType": "msrp",
+        "engine": "2.0L MPI I-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT (IVT)",
+        "fuelEconomyL100km": 8.2
+      },
+      {
+        "name": "SX Turbo AWD",
+        "price": 37495,
+        "priceType": "msrp",
+        "engine": "1.6L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 9.2
+      },
+      {
+        "name": "X-Line AWD",
+        "price": 40095,
+        "priceType": "msrp",
+        "engine": "1.6L Turbo I-4",
+        "fuel": "Gasoline",
+        "transmission": "8-speed automatic",
+        "fuelEconomyL100km": 9.2
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Unhaggle (Kia Canada MSRPs)",
+    "sourceUrl": "https://unhaggle.com/2026-Kia-Seltos-Canada-Prices/SX%20Turbo%20AWD/",
+    "freightPdi": 2135,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kia_Seltos_IMG_9125.jpg/1280px-Kia_Seltos_IMG_9125.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Kia_Seltos_IMG_9125.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Subaru",
+    "model": "Forester",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "transmissions": [
+      "Lineartronic CVT"
+    ],
+    "driveTrain": "AWD (Symmetrical Full-Time AWD)",
+    "overview": "Sixth-generation compact SUV with standard Symmetrical Full-Time AWD. Five gasoline trims use a 180-hp 2.5L BOXER engine; the Hybrid Premier adds a 194-hp Atkinson-cycle hybrid system returning 6.9 L/100 km combined. Cargo space is 779 L behind the rear seats on the Hybrid (gas trims up to 2,107 L with seats folded, per Subaru Canada).",
+    "keySpecs": {
+      "engine": "2.5L direct-injection SUBARU BOXER / 2.5L SUBARU Hybrid",
+      "power": "180 hp (gas) / 194 hp combined (Hybrid)",
+      "torque": "178 lb-ft (gas)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.3,
+      "cargoL": 779,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "EyeSight driver-assist technology standard",
+      "Symmetrical Full-Time AWD with X-MODE",
+      "Panoramic sunroof (Hybrid Premier)",
+      "360-degree surround-view camera (Hybrid Premier)",
+      "Heated steering wheel (Hybrid Premier)"
+    ],
+    "variants": [
+      {
+        "name": "Convenience",
+        "price": 34195,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.3
+      },
+      {
+        "name": "Touring",
+        "price": 39195,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.3
+      },
+      {
+        "name": "Sport",
+        "price": 41695,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.3
+      },
+      {
+        "name": "Limited",
+        "price": 43695,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.3
+      },
+      {
+        "name": "Premier",
+        "price": 45695,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.3
+      },
+      {
+        "name": "Hybrid Premier",
+        "price": 48695,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU Hybrid (Atkinson-cycle BOXER + electric motor)",
+        "fuel": "Hybrid",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 6.9
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Subaru Canada (subaru.ca specifications) / The Car Guide",
+    "sourceUrl": "https://www.guideautoweb.com/en/makes/subaru/forester/2026/specifications/hybrid-premier/",
+    "freightPdi": 2295,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Subaru_Forester_%28SL%29_e-BOXER_DSC_8809.jpg/1280px-Subaru_Forester_%28SL%29_e-BOXER_DSC_8809.jpg",
+    "imageCredit": "Alexander Migl",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Subaru_Forester_(SL)_e-BOXER_DSC_8809.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Subaru",
+    "model": "Outback",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "Lineartronic CVT"
+    ],
+    "driveTrain": "AWD (Symmetrical Full-Time AWD)",
+    "overview": "All-new seventh-generation Outback for 2026, restyled as a full SUV rather than a lifted wagon, with four Canadian trims. The Touring uses a 180-hp 2.5L BOXER; Limited XT, Wilderness and Premier XT use a 260-hp 2.4L turbo. Standard ground clearance is 220 mm (240 mm on Wilderness) and towing is 1,225 kg (Touring) or 1,588 kg (XT/Wilderness).",
+    "keySpecs": {
+      "engine": "2.5L SUBARU BOXER / 2.4L Turbo SUBARU BOXER (XT)",
+      "power": "180 hp / 260 hp (XT)",
+      "torque": "178 lb-ft / 277 lb-ft (XT)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.5,
+      "cargoL": 980,
+      "groundClearanceMm": 220
+    },
+    "features": [
+      "EyeSight driver-assist technology standard",
+      "12.1-inch central touchscreen and 12.3-inch digital cluster",
+      "Wireless Apple CarPlay and Android Auto",
+      "X-MODE off-road system",
+      "220 mm ground clearance (240 mm on Wilderness)"
+    ],
+    "variants": [
+      {
+        "name": "Touring",
+        "price": 40895,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.5
+      },
+      {
+        "name": "Limited XT",
+        "price": 48195,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 9.7
+      },
+      {
+        "name": "Wilderness",
+        "price": 49195,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 10.2
+      },
+      {
+        "name": "Premier XT",
+        "price": 51195,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 9.7
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source (MSRPs from Subaru Canada's official 2026 Outback press release; combined fuel economy per The Car Guide/NRCan)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Subaru Canada (official press release)",
+    "sourceUrl": "https://www.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=4998&ArticleID=10045",
+    "freightPdi": 2295,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2026_Subaru_Outback_Wilderness%2C_front_left%2C_05-24-2026.jpg/1280px-2026_Subaru_Outback_Wilderness%2C_front_left%2C_05-24-2026.jpg",
+    "imageCredit": "MercurySable99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_Wilderness,_front_left,_05-24-2026.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2026_Subaru_Outback_dashboard.jpg/1280px-2026_Subaru_Outback_dashboard.jpg",
+    "interiorCredit": "Baron Maddock",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_dashboard.jpg"
+  },
+  {
+    "manufacturer": "Subaru",
+    "model": "Impreza",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Hatchback",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "Lineartronic CVT"
+    ],
+    "driveTrain": "AWD (Symmetrical Full-Time AWD)",
+    "overview": "Five-door hatchback only (no sedan in this generation), with standard Symmetrical Full-Time AWD. Convenience and Touring use a 152-hp 2.0L BOXER; the RS upgrades to a 2.5L BOXER (182 hp per Subaru Canada specifications; some dealer data feeds list 180 hp).",
+    "keySpecs": {
+      "engine": "2.0L SUBARU BOXER / 2.5L SUBARU BOXER (RS)",
+      "power": "152 hp / 182 hp (RS)",
+      "torque": "145 lb-ft / 178 lb-ft (RS)",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.0,
+      "cargoL": 578,
+      "groundClearanceMm": 130
+    },
+    "features": [
+      "EyeSight driver-assist technology",
+      "Symmetrical Full-Time AWD standard",
+      "Five-door hatchback body style",
+      "60/40 split-folding rear seats"
+    ],
+    "variants": [
+      {
+        "name": "Convenience",
+        "price": 28295,
+        "priceType": "msrp",
+        "engine": "2.0L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.0
+      },
+      {
+        "name": "Touring",
+        "price": 31625,
+        "priceType": "msrp",
+        "engine": "2.0L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.0
+      },
+      {
+        "name": "RS",
+        "price": 33755,
+        "priceType": "msrp",
+        "engine": "2.5L SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Lineartronic CVT",
+        "fuelEconomyL100km": 8.2
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source (pricing details provided by Subaru Canada, via dealer listing)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Subaru of Hamilton (pricing provided by Subaru Canada)",
+    "sourceUrl": "https://www.subaruhamilton.com/showroom/new-2026-subaru-impreza-subaru-of-hamilton-c1y2026m19mo625w743smo/",
+    "freightPdi": 2095,
+    "colours": [
+      "Crystal Black Silica",
+      "Crystal White Pearl",
+      "Magnetite Grey Metallic",
+      "Sapphire Blue Pearl"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2024_Subaru_Impreza_Base%2C_front_right%2C_03-02-2024.jpg/1280px-2024_Subaru_Impreza_Base%2C_front_right%2C_03-02-2024.jpg",
+    "imageCredit": "MercurySable99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Subaru_Impreza_Base,_front_right,_03-02-2024.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Subaru",
+    "model": "WRX",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "6-speed manual",
+      "Subaru Performance Transmission (CVT)"
+    ],
+    "driveTrain": "AWD (Symmetrical Full-Time AWD)",
+    "overview": "Sports sedan powered by a 271-hp 2.4L turbo BOXER with standard Symmetrical Full-Time AWD. For 2026 the Canadian lineup is Sport, Sport-tech, GT (the only trim with the Subaru Performance Transmission automatic), tS, and the limited-production Kaminari Edition (150 units, based on the tS, in Sunrise Yellow). All other trims use a 6-speed manual.",
+    "keySpecs": {
+      "engine": "2.4L Turbo SUBARU BOXER",
+      "power": "271 hp",
+      "torque": "258 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 10.9,
+      "cargoL": 354,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "271-hp turbocharged BOXER engine",
+      "Symmetrical Full-Time AWD",
+      "Brembo brakes on tS and Kaminari Edition",
+      "Kaminari Edition limited to 150 units for Canada"
+    ],
+    "variants": [
+      {
+        "name": "Sport",
+        "price": 38595,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "6-speed manual",
+        "fuelEconomyL100km": 10.9
+      },
+      {
+        "name": "Sport-tech",
+        "price": 43595,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "6-speed manual",
+        "fuelEconomyL100km": 10.9
+      },
+      {
+        "name": "GT",
+        "price": 46995,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "Subaru Performance Transmission (CVT)",
+        "fuelEconomyL100km": 11.2
+      },
+      {
+        "name": "tS",
+        "price": 48395,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "6-speed manual",
+        "fuelEconomyL100km": 10.9
+      },
+      {
+        "name": "Kaminari Edition",
+        "price": 49995,
+        "priceType": "msrp",
+        "engine": "2.4L Turbo SUBARU BOXER",
+        "fuel": "Gasoline",
+        "transmission": "6-speed manual",
+        "fuelEconomyL100km": 10.9
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source (MSRP table from Subaru Canada's 2026 WRX press release; fees/fuel economy per The Car Guide)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Subaru Canada (press release via CNW) / The Car Guide",
+    "sourceUrl": "https://www.guideautoweb.com/en/makes/subaru/wrx/2026/specifications/ts/",
+    "freightPdi": 2095,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2022_Subaru_WRX%2C_front_right%2C_06-19-2023.jpg/1280px-2022_Subaru_WRX%2C_front_right%2C_06-19-2023.jpg",
+    "imageCredit": "MercurySable99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2022_Subaru_WRX,_front_right,_06-19-2023.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  }
+]

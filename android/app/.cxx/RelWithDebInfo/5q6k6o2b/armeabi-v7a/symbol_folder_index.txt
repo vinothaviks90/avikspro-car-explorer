@@ -1,0 +1,1 @@
+/home/hatch/workspace/AviksProCarExplorer/build/app/intermediates/cxx/RelWithDebInfo/5q6k6o2b/obj/armeabi-v7a

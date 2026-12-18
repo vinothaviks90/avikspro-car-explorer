@@ -1,0 +1,2 @@
+/home/hatch/workspace/AviksProCarExplorer/android/app/.cxx/RelWithDebInfo/5q6k6o2b/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/hatch/workspace/AviksProCarExplorer/android/app/.cxx/RelWithDebInfo/5q6k6o2b/arm64-v8a/CMakeFiles/rebuild_cache.dir

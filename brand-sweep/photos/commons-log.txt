@@ -1,0 +1,38 @@
+Acura MDX ext: 15 int: 5
+Acura TLX ext: 15 int: 4
+Acura ADX ext: 4 int: 0
+Audi A3 ext: 15 int: 10
+Audi A5 ext: 15 int: 10
+Audi Q3 ext: 15 int: 10
+Audi Q7 ext: 15 int: 10
+Audi Q8 ext: 15 int: 9
+BMW 5 Series ext: 15 int: 10
+BMW X1 ext: 15 int: 10
+BMW X5 ext: 15 int: 10
+BMW X7 ext: 15 int: 10
+BMW iX ext: 15 int: 10
+Cadillac CT5 ext: 15 int: 1
+Cadillac XT5 ext: 15 int: 1
+Cadillac Lyriq ext: 15 int: 10
+Cadillac Optiq ext: 15 int: 0
+Lexus IS ext: 15 int: 10
+Lexus NX ext: 15 int: 10
+Lexus TX ext: 15 int: 10
+Lexus UX ext: 15 int: 10
+Lexus RZ ext: 15 int: 10
+Lexus GX ext: 15 int: 10
+Mercedes-Benz CLA ext: 15 int: 10
+Mercedes-Benz GLA ext: 15 int: 10
+Mercedes-Benz GLB ext: 15 int: 3
+Mercedes-Benz GLE ext: 15 int: 8
+Mercedes-Benz E-Class ext: 15 int: 10
+Porsche Cayenne ext: 15 int: 10
+Porsche Taycan ext: 15 int: 6
+Porsche 911 ext: 15 int: 10
+Tesla Model S ext: 15 int: 10
+Tesla Model X ext: 15 int: 10
+Tesla Cybertruck ext: 15 int: 5
+Volvo XC40 ext: 15 int: 10
+Volvo XC90 ext: 15 int: 10
+Volvo EX30 ext: 15 int: 10
+Volvo EX90 ext: 15 int: 10

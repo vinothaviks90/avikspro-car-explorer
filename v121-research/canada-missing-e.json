@@ -1,0 +1,638 @@
+[
+ {
+  "manufacturer": "Polestar",
+  "model": "3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Electric luxury SUV built in South Carolina. The enhanced 2026 model gets a new, more powerful rear motor and starts at $105,000 in Canada; Canadian counter-tariffs on U.S.-built vehicles pushed the base price up about $9,000 versus the launch price.",
+  "keySpecs": {
+   "engine": "Dual electric motors",
+   "power": "536 hp (Dual motor)",
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 597,
+   "groundClearanceMm": null,
+   "evRangeKm": 502
+  },
+  "features": [
+   "Standard air suspension",
+   "250 kW DC fast charging"
+  ],
+  "variants": [
+   {
+    "name": "Dual motor",
+    "price": 105000,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Performance",
+    "price": 120000,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed by Polestar Canada (freight and PDI $2,800). Range up to 502 km (Polestar Canada, preliminary figures). Performance makes 671 hp.",
+  "sourceName": "Polestar Canada",
+  "sourceUrl": "https://www.polestar.com/en-ca/offers/new/polestar-3/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2800,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Polestar",
+  "model": "4",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "Electric SUV coupe with no rear window (a camera feeds the digital rear-view mirror), built in Busan, South Korea. On sale in Canada for 2026 in single-motor RWD and dual-motor AWD versions, both with a 100 kWh battery.",
+  "keySpecs": {
+   "engine": "Electric motor (single RWD / dual AWD), 100 kWh battery",
+   "power": "536 hp (Dual motor)",
+   "torque": "506 lb-ft (Dual motor)",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 526,
+   "groundClearanceMm": null,
+   "evRangeKm": 499
+  },
+  "features": [
+   "15.4-inch centre touchscreen",
+   "10.2-inch digital instrument display",
+   "Panoramic sunroof",
+   "Heated front seats",
+   "Wireless phone charger",
+   "Power tailgate",
+   "Wireless Apple CarPlay"
+  ],
+  "variants": [
+   {
+    "name": "Single Motor",
+    "price": 64900,
+    "priceType": "msrp",
+    "engine": "Single electric motor",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Dual Motor",
+    "price": 69900,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source (fees $2,800). NRCan ranges: Single Motor 499 km, Dual Motor 451 km (410 km with the Performance Pack).",
+  "sourceName": "The Car Guide (guideautoweb.com)",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/polestar/4/2026/specifications/dual-motor/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2800,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "VinFast",
+  "model": "VF 8",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Five-seat midsize electric SUV from Vietnam's VinFast, sold in Canada through five stores in BC, Ontario and Quebec. Both trims use dual-motor AWD and an 87.7 kWh battery, backed by a 10-year/200,000 km warranty.",
+  "keySpecs": {
+   "engine": "Dual electric motors, 87.7 kWh battery",
+   "power": "402 hp (Plus)",
+   "torque": "369 lb-ft (Eco)",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null,
+   "evRangeKm": 412
+  },
+  "features": [
+   "Head-up display",
+   "360-degree surround-view camera",
+   "Heated steering wheel",
+   "Panoramic sunroof (Plus)",
+   "15.6-inch infotainment screen"
+  ],
+  "variants": [
+   {
+    "name": "Eco",
+    "price": 53600,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 87.7 kWh",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Plus",
+    "price": 59200,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 87.7 kWh",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "MSRP before freight/PDI and taxes (Plug'n Drive EV catalogue). VinFast Canada quotes all-in pricing including freight/PDI: from $57,801 as of November 2026. Ranges: Eco 412 km, Plus 378 km.",
+  "sourceName": "Plug'n Drive EV catalogue / VinFast Canada",
+  "sourceUrl": "https://ev.plugndrive.ca/en/find-evs/BEV/vinfast/vf8/eco-awd",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": null,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "VinFast",
+  "model": "VF 9",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "AWD",
+  "overview": "VinFast's flagship three-row electric SUV, seating seven, designed by Pininfarina. Canadian deliveries began in November 2024; it is sold through VinFast's five Canadian stores with a 10-year/200,000 km vehicle warranty.",
+  "keySpecs": {
+   "engine": "Dual electric motors",
+   "power": "402 hp",
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null,
+   "evRangeKm": 461
+  },
+  "features": [
+   "Massage front seats",
+   "Level 2 advanced highway driving assist",
+   "15.6-inch infotainment screen"
+  ],
+  "variants": [
+   {
+    "name": "Eco",
+    "price": 74890,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Plus",
+    "price": 78890,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "MSRP before freight/PDI and taxes (Plug'n Drive EV catalogue). VinFast Canada quotes all-in pricing including freight/PDI: from $77,308. Plus rated range 461 km.",
+  "sourceName": "Plug'n Drive EV catalogue / VinFast Canada",
+  "sourceUrl": "https://ev.plugndrive.ca/en/find-evs/BEV/vinfast/vf9/plus-awd",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": null,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Rivian",
+  "model": "R1T",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Pickup Truck",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Electric adventure pickup truck built in Normal, Illinois, and sold in Canada through Rivian's Canadian site and service network. The 2026 lineup is a single Premium trim with Dual, Performance Dual or 1,025 hp Quad powertrains; the cheaper Dual Standard battery version was discontinued during 2026.",
+  "keySpecs": {
+   "engine": "Dual electric motors (Quad: four motors), up to 149 kWh Max battery",
+   "power": "1,025 hp (Quad)",
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": 378,
+   "evRangeKm": 676
+  },
+  "features": [
+   "Height-adjustable air suspension (up to 378 mm ground clearance)",
+   "Up to 4,990 kg (11,000 lb) towing capacity"
+  ],
+  "variants": [
+   {
+    "name": "Premium",
+    "price": 144990,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Performance",
+    "price": 172990,
+    "priceType": "msrp",
+    "engine": "Dual electric motors (Performance)",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Quad",
+    "price": 193990,
+    "priceType": "msrp",
+    "engine": "Quad electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Manufacturer list prices as published by Rivian Canada, tracked by Ballpark Cars (updated November 8, 2026), before freight/fees and taxes. Range up to 676 km (Dual, Max battery). Freight/fees about $2,695 per The Car Guide.",
+  "sourceName": "Ballpark Cars (Rivian Canada list prices)",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/rivian/r1t/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2695,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Rivian",
+  "model": "R1S",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Three-row, seven-seat electric SUV version of Rivian's R1 platform, built in Normal, Illinois and sold in Canada. For 2026 it comes in one Premium trim with Dual, Performance Dual or 1,025 hp Quad powertrains.",
+  "keySpecs": {
+   "engine": "Dual electric motors (Quad: four motors), up to 149 kWh Max battery",
+   "power": "1,025 hp (Quad)",
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null,
+   "evRangeKm": 660
+  },
+  "features": [
+   "Three-row seating for seven",
+   "Vehicle-to-load (V2L) power export",
+   "Height-adjustable air suspension"
+  ],
+  "variants": [
+   {
+    "name": "Premium",
+    "price": 151990,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Performance",
+    "price": 181990,
+    "priceType": "msrp",
+    "engine": "Dual electric motors (Performance)",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Quad",
+    "price": 202990,
+    "priceType": "msrp",
+    "engine": "Quad electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Manufacturer list prices as published by Rivian Canada, tracked by Ballpark Cars (updated November 8, 2026), before freight/fees and taxes. Range up to 660 km (Dual). Freight/fees about $2,695 per The Car Guide.",
+  "sourceName": "Ballpark Cars (Rivian Canada list prices)",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/rivian/r1s/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2695,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Lucid",
+  "model": "Air",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "RWD / AWD",
+  "overview": "Luxury electric sedan from California-based Lucid, sold in Canada through Lucid studios and its online configurator. The Grand Touring's 824 km rated range is the longest of any EV sold in Canada; the lineup tops out with the 1,234 hp Sapphire.",
+  "keySpecs": {
+   "engine": "Single, dual or tri-motor electric, up to 112 kWh battery",
+   "power": "819 hp (Grand Touring)",
+   "torque": "885 lb-ft (Grand Touring)",
+   "safetyRating": "5 Star (NHTSA)",
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null,
+   "evRangeKm": 824
+  },
+  "features": [
+   "Glass Canopy panoramic glass roof",
+   "DreamDrive Pro driver assistance (available)"
+  ],
+  "variants": [
+   {
+    "name": "Pure",
+    "price": 97600,
+    "priceType": "msrp",
+    "engine": "Single electric motor",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Touring",
+    "price": 110500,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Grand Touring",
+    "price": 158900,
+    "priceType": "msrp",
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Sapphire",
+    "price": 325000,
+    "priceType": "msrp",
+    "engine": "Tri-motor electric",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/fees and taxes, as listed on source. Lucid's Canadian all-in starting prices (destination and documentation included) are $99,900 / $112,800 / $161,200 / $327,300. NRCan ranges: Pure 676 km, Touring 694 km, Grand Touring 824 km, Sapphire 687 km.",
+  "sourceName": "AutoTrader.ca (The Car Guide data)",
+  "sourceUrl": "https://www.autotrader.ca/research/lucid/air/2026/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2300,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Lucid",
+  "model": "Gravity",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Lucid's first SUV: a three-row, seven-seat electric luxury SUV built in Arizona, on sale in Canada since 2025. The Grand Touring pairs 828 hp with a 724 km rated range; it was AutoTrader's Best Premium EV of 2026 in Canada.",
+  "keySpecs": {
+   "engine": "Dual electric motors, 89 kWh (Touring) / 123 kWh (Grand Touring) battery",
+   "power": "828 hp (Grand Touring)",
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null,
+   "evRangeKm": 724
+  },
+  "features": [
+   "Native NACS port with Tesla Supercharger access",
+   "Three-row, seven-passenger seating",
+   "Front trunk with built-in bench seat"
+  ],
+  "variants": [
+   {
+    "name": "Touring",
+    "price": 110900,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 89 kWh",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Grand Touring",
+    "price": 131900,
+    "priceType": "msrp",
+    "engine": "Dual electric motors, 123 kWh",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before fees and taxes, as listed on source (fees $2,300). Lucid's announced Canadian prices including destination and documentation are $113,500 (Touring) and $134,500 (Grand Touring). Ranges: Touring 542 km, Grand Touring 724 km.",
+  "sourceName": "The Car Guide (guideautoweb.com)",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/lucid/gravity/2026/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2300,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Maserati",
+  "model": "Grecale",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Compact luxury SUV from Maserati. For 2026 the four-cylinder was dropped: every Grecale now uses the 3.0L twin-turbo Nettuno V6 — 385 hp in the V6 and Modena V6, and 523 hp in the Trofeo.",
+  "keySpecs": {
+   "engine": "3.0L twin-turbo Nettuno V6",
+   "power": "523 hp (Trofeo)",
+   "torque": "457 lb-ft (Trofeo)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.4,
+   "cargoL": 535,
+   "groundClearanceMm": null,
+   "evRangeKm": null
+  },
+  "features": [
+   "All-wheel drive",
+   "Corsa drive mode (Trofeo)"
+  ],
+  "variants": [
+   {
+    "name": "V6",
+    "price": 87500,
+    "priceType": "msrp",
+    "engine": "3.0L twin-turbo V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.4
+   },
+   {
+    "name": "Modena V6",
+    "price": 95300,
+    "priceType": "msrp",
+    "engine": "3.0L twin-turbo V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.4
+   },
+   {
+    "name": "Trofeo",
+    "price": 131500,
+    "priceType": "msrp",
+    "engine": "3.0L twin-turbo V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.4
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source. Freight/PDI about $2,300 (Maserati of Ottawa price tables: Modena V6 $95,300 MSRP, $97,600 with transport and preparation).",
+  "sourceName": "AutoTrader.ca (The Car Guide data)",
+  "sourceUrl": "https://www.autotrader.ca/research/maserati/grecale/2026/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2300,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Fiat",
+  "model": "500e",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Hatchback",
+  "seating": 4,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "transmissions": [
+   "Single-speed"
+  ],
+  "driveTrain": "FWD",
+  "overview": "Fiat's small four-seat electric city hatchback, and one of the cheapest new EVs in Canada. Rated range is 227 km; it qualifies for the $5,000 federal EVAP rebate in 2026, and Fiat Canada offered an additional $8,000 manufacturer discount in November 2026.",
+  "keySpecs": {
+   "engine": "Electric motor",
+   "power": null,
+   "torque": null,
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": null,
+   "groundClearanceMm": null,
+   "evRangeKm": 227
+  },
+  "features": [
+   "Uconnect 5 NAV with 10.25-inch touchscreen",
+   "7-inch digital driver display"
+  ],
+  "variants": [
+   {
+    "name": "Pop",
+    "price": 39995,
+    "priceType": "msrp",
+    "engine": "Single electric motor",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Icona",
+    "price": 42995,
+    "priceType": "msrp",
+    "engine": "Single electric motor",
+    "fuel": "Electric",
+    "transmission": "Single-speed",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI ($2,195) and taxes, per Canadian dealer price pages (Pop $39,995; Icona $42,995, i.e. $45,290 with transport/preparation and the $100 A/C levy). Discounts and the federal EVAP rebate are not reflected in MSRP.",
+  "sourceName": "Canadian dealer price pages (Groupe Bessette)",
+  "sourceUrl": "https://www.groupe-bessette.com/new/2026-Fiat-500e.html",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2195,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ }
+]

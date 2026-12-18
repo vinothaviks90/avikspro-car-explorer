@@ -1,0 +1,860 @@
+[
+  {
+    "manufacturer": "Honda",
+    "model": "HR-V",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "CVT"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "Honda's subcompact SUV, sold in Canada for 2026 with a 2.0L four-cylinder and a choice of front-wheel drive or Real Time AWD. Honda Canada's website has already moved on to the 2027 HR-V, so 2026 pricing here is from The Car Guide / AutoTrader.ca research pages.",
+    "keySpecs": {
+      "engine": "2.0L inline-4",
+      "power": "158 hp",
+      "torque": "138 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 8.3,
+      "cargoL": 691,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Honda Sensing driver-assist suite",
+      "9-inch touchscreen with wireless Apple CarPlay and Android Auto",
+      "Available Real Time AWD",
+      "Up to 1,559 L maximum cargo volume with rear seats folded",
+      "Heated front seats"
+    ],
+    "variants": [
+      {
+        "name": "LX FWD",
+        "price": 30300,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 8.3
+      },
+      {
+        "name": "LX AWD",
+        "price": 32600,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 8.7
+      },
+      {
+        "name": "Sport",
+        "price": 35900,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 8.7
+      },
+      {
+        "name": "EX-L AWD",
+        "price": 38700,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 8.7
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca / The Car Guide (Honda Canada research pages)",
+    "sourceUrl": "https://www.autotrader.ca/research/honda/hr-v/",
+    "freightPdi": 2000,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2023_Honda_HR-V_LX_AWD%2C_front_right%2C_11-13-2022.jpg/1024px-2023_Honda_HR-V_LX_AWD%2C_front_right%2C_11-13-2022.jpg",
+    "imageCredit": "MercurySable99",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Honda_HR-V_LX_AWD,_front_right,_11-13-2022.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR.jpg/1024px-HONDA_HR-V_%28THIRD_GENERATION%2C_CHINA%29_INTERIOR.jpg",
+    "interiorCredit": "Dinkun Chen",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:HONDA_HR-V_(THIRD_GENERATION,_CHINA)_INTERIOR.jpg"
+  },
+  {
+    "manufacturer": "Honda",
+    "model": "Passport",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "10-speed automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Honda's two-row midsize SUV, redesigned for 2026. In Canada it is sold only in TrailSport trims with standard i-VTM4 all-wheel drive and a 3.5L V6.",
+    "keySpecs": {
+      "engine": "3.5L V6",
+      "power": "285 hp",
+      "torque": "262 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 11.4,
+      "cargoL": 1246,
+      "groundClearanceMm": 210
+    },
+    "features": [
+      "Standard i-VTM4 torque-vectoring all-wheel drive",
+      "12.3-inch touchscreen and 10.2-inch digital instrument display",
+      "Honda Sensing driver-assist suite",
+      "All-terrain tires, recovery hooks and underbody protection on TrailSport",
+      "Towing capacity of 2,268 kg (5,000 lb)"
+    ],
+    "variants": [
+      {
+        "name": "TrailSport",
+        "price": 56990,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.4
+      },
+      {
+        "name": "TrailSport Blackout",
+        "price": 58190,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.4
+      },
+      {
+        "name": "TrailSport Touring",
+        "price": 60540,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.4
+      },
+      {
+        "name": "TrailSport Touring Blackout",
+        "price": 61740,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "10-speed automatic",
+        "fuelEconomyL100km": 11.4
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca / The Car Guide (Honda Canada research pages)",
+    "sourceUrl": "https://www.autotrader.ca/research/honda/passport/2026/",
+    "freightPdi": 2000,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Honda_Passport_TrailSport_Elite_%28front_three-quarter_view1%29_at_Osaka_Auto_Messe_2026.jpg/1024px-Honda_Passport_TrailSport_Elite_%28front_three-quarter_view1%29_at_Osaka_Auto_Messe_2026.jpg",
+    "imageCredit": "Aos.1905",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Honda_Passport_TrailSport_Elite_(front_three-quarter_view1)_at_Osaka_Auto_Messe_2026.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/2026_Honda_Passport_interior.jpg/1024px-2026_Honda_Passport_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Honda_Passport_interior.jpg"
+  },
+  {
+    "manufacturer": "Honda",
+    "model": "Ridgeline",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Pickup truck",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "9-speed automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Honda's unibody midsize pickup, sold in Canada only as a crew cab with standard i-VTM4 all-wheel drive and a 3.5L V6. It features a lockable in-bed trunk and dual-action tailgate.",
+    "keySpecs": {
+      "engine": "3.5L V6",
+      "power": "280 hp",
+      "torque": "262 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 11.5,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Standard i-VTM4 all-wheel drive",
+      "Lockable in-bed trunk",
+      "Dual-action tailgate",
+      "Honda Sensing driver-assist suite",
+      "Towing capacity of 5,000 lb"
+    ],
+    "variants": [
+      {
+        "name": "Sport",
+        "price": 52990,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 11.5
+      },
+      {
+        "name": "TrailSport",
+        "price": 56490,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 11.6
+      },
+      {
+        "name": "Black Edition",
+        "price": 58990,
+        "priceType": "msrp",
+        "engine": "3.5L V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 11.5
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca / The Car Guide (Honda Canada research pages)",
+    "sourceUrl": "https://www.autotrader.ca/research/Honda/Ridgeline/",
+    "freightPdi": 2000,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/22_Honda_Ridgeline_Black_Edition.jpg/1024px-22_Honda_Ridgeline_Black_Edition.jpg",
+    "imageCredit": "HJUdall",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:22_Honda_Ridgeline_Black_Edition.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2017_Honda_Ridgeline_RTL-E_Interior-Dash.jpg/1024px-2017_Honda_Ridgeline_RTL-E_Interior-Dash.jpg",
+    "interiorCredit": "Dogs 2C",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL-E_Interior-Dash.jpg"
+  },
+  {
+    "manufacturer": "Nissan",
+    "model": "Kicks",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "Xtronic CVT"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "Nissan's subcompact SUV, redesigned for 2025 and carried into 2026 with a 2.0L engine and available Intelligent All-Wheel Drive — unusual in this segment. Pricing and specs are from Nissan Canada's official 2026 Kicks press kit.",
+    "keySpecs": {
+      "engine": "2.0L inline-4 (MR20DD)",
+      "power": "141 hp",
+      "torque": "140 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 7.4,
+      "cargoL": 849.5,
+      "groundClearanceMm": 214
+    },
+    "features": [
+      "Standard 12.3-inch touchscreen with wireless Apple CarPlay and Android Auto",
+      "Nissan Safety Shield 360 standard",
+      "Available Intelligent AWD with Snow mode",
+      "Available ProPILOT Assist",
+      "214 mm ground clearance"
+    ],
+    "variants": [
+      {
+        "name": "S FWD",
+        "price": 27198,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.4
+      },
+      {
+        "name": "SV FWD",
+        "price": 28948,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.4
+      },
+      {
+        "name": "S AWD",
+        "price": 29498,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "SV AWD",
+        "price": 31248,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "SV Premium AWD",
+        "price": 32048,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "SR AWD",
+        "price": 33748,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.8
+      },
+      {
+        "name": "SR Premium AWD",
+        "price": 35398,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.8
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Nissan Canada Newsroom — 2026 Nissan Kicks press kit",
+    "sourceUrl": "https://canada.nissannews.com/en-CA/releases/2026-nissan-kicks-press-kit",
+    "freightPdi": 2050,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2026_Nissan_Kicks_X.jpg/1024px-2026_Nissan_Kicks_X.jpg",
+    "imageCredit": "TTTNIS",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Kicks_X.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2025_Nissan_Kicks_interior.jpg/1024px-2025_Nissan_Kicks_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_interior.jpg"
+  },
+  {
+    "manufacturer": "Nissan",
+    "model": "Sentra",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "Xtronic CVT"
+    ],
+    "driveTrain": "FWD",
+    "overview": "The all-new ninth-generation Sentra compact sedan for 2026, with a 2.0L engine, standard wireless Apple CarPlay/Android Auto and available dual 12.3-inch displays. Pricing is from Nissan Canada's official pricing release.",
+    "keySpecs": {
+      "engine": "2.0L inline-4",
+      "power": "149 hp",
+      "torque": "146 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 7.1,
+      "cargoL": 404.9,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Standard 12.3-inch touchscreen with wireless Apple CarPlay and Android Auto",
+      "Available dual 12.3-inch displays",
+      "ProPILOT Assist available for the first time on Sentra",
+      "Blind Spot Intervention",
+      "Zero Gravity front seats"
+    ],
+    "variants": [
+      {
+        "name": "S",
+        "price": 25268,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.1
+      },
+      {
+        "name": "SV",
+        "price": 27268,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.1
+      },
+      {
+        "name": "SV Premium",
+        "price": 28368,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.1
+      },
+      {
+        "name": "SR",
+        "price": 29668,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.2
+      },
+      {
+        "name": "SR Premium",
+        "price": 31998,
+        "priceType": "msrp",
+        "engine": "2.0L inline-4",
+        "fuel": "Gasoline",
+        "transmission": "Xtronic CVT",
+        "fuelEconomyL100km": 7.2
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Nissan Canada Newsroom — 2026 Sentra pricing release",
+    "sourceUrl": "https://canada.nissannews.com/en-CA/releases/nissan-canada-announces-pricing-for-the-all-new-2026-nissan-sentra",
+    "freightPdi": 1850,
+    "colours": [
+      "Imperial Bronze",
+      "Atlantic Gray Metallic",
+      "Super Black",
+      "Energetic Ember",
+      "Scarlett Ember",
+      "Fresh Powder",
+      "Aspen White",
+      "Bluestone Pearl"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2026_Nissan_Sentra_front_view.jpg/1024px-2026_Nissan_Sentra_front_view.jpg",
+    "imageCredit": "Deathpallie325",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Sentra_front_view.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2026_Nissan_Sentra_interior.jpg/1024px-2026_Nissan_Sentra_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Sentra_interior.jpg"
+  },
+  {
+    "manufacturer": "Nissan",
+    "model": "Murano",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "9-speed automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Nissan's two-row midsize SUV. Canadian imports were paused mid-2025 over tariffs and the Murano returned for 2026 as a single fully loaded Platinum AWD trim with a 2.0L VC-Turbo engine.",
+    "keySpecs": {
+      "engine": "2.0L VC-Turbo inline-4",
+      "power": "241 hp",
+      "torque": "260 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 9.7,
+      "cargoL": 932,
+      "groundClearanceMm": 211
+    },
+    "features": [
+      "Dual 12.3-inch displays with Google built-in",
+      "Heated, ventilated and massaging front seats",
+      "Heated rear seats",
+      "Motion-activated power liftgate",
+      "ProPILOT Assist"
+    ],
+    "variants": [
+      {
+        "name": "Platinum AWD",
+        "price": 58498,
+        "priceType": "msrp",
+        "engine": "2.0L VC-Turbo inline-4",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 9.7
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "AutoTrader.ca / The Car Guide (Nissan Canada research pages)",
+    "sourceUrl": "https://www.autotrader.ca/research/nissan/murano/",
+    "freightPdi": 2050,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/25_Nissan_Murano_Platinum.jpg/1024px-25_Nissan_Murano_Platinum.jpg",
+    "imageCredit": "HJUdall",
+    "imageLicense": "CC0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:25_Nissan_Murano_Platinum.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2025_Nissan_Murano_interior.jpg/1024px-2025_Nissan_Murano_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Murano_interior.jpg"
+  },
+  {
+    "manufacturer": "Nissan",
+    "model": "Armada",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 8,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "9-speed automatic"
+    ],
+    "driveTrain": "4WD",
+    "overview": "Nissan's full-size three-row body-on-frame SUV, powered by a 3.5L twin-turbo V6 with standard four-wheel drive and towing of up to 8,500 lb. A high-performance Armada NISMO joins the Canadian lineup for 2026. Pricing is from Nissan Canada's official 2026 Armada press kit.",
+    "keySpecs": {
+      "engine": "3.5L twin-turbo V6 (VR35DDTT)",
+      "power": "425 hp (460 hp NISMO)",
+      "torque": "516 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 13.7,
+      "cargoL": 578,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Towing capacity up to 8,500 lb (3,856 kg)",
+      "Available adaptive air suspension",
+      "ProPILOT Assist",
+      "578 L of cargo space behind the third row, up to 2,750 L maximum",
+      "NISMO grade with 460 hp"
+    ],
+    "variants": [
+      {
+        "name": "SL",
+        "price": 85748,
+        "priceType": "msrp",
+        "engine": "3.5L twin-turbo V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 13.7
+      },
+      {
+        "name": "Platinum",
+        "price": 94998,
+        "priceType": "msrp",
+        "engine": "3.5L twin-turbo V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "PRO-4X",
+        "price": 96248,
+        "priceType": "msrp",
+        "engine": "3.5L twin-turbo V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 14.4
+      },
+      {
+        "name": "NISMO",
+        "price": 104248,
+        "priceType": "msrp",
+        "engine": "3.5L twin-turbo V6 (460 hp)",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 13.7
+      },
+      {
+        "name": "Platinum Reserve",
+        "price": 106098,
+        "priceType": "msrp",
+        "engine": "3.5L twin-turbo V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Platinum Reserve Captain's Chairs",
+        "price": 107098,
+        "priceType": "msrp",
+        "engine": "3.5L twin-turbo V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Nissan Canada Newsroom — 2026 Nissan Armada press kit",
+    "sourceUrl": "https://canada.nissannews.com/en-CA/releases/2026-nissan-armada-press-kit",
+    "freightPdi": 2200,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nissan_Armada_%28Y63%29_Washington_DC_Metro_Area%2C_USA.jpg/1024px-Nissan_Armada_%28Y63%29_Washington_DC_Metro_Area%2C_USA.jpg",
+    "imageCredit": "OWS Photography",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Nissan_Armada_(Y63)_Washington_DC_Metro_Area,_USA.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2026_Nissan_Armada_interior.jpg/1024px-2026_Nissan_Armada_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Armada_interior.jpg"
+  },
+  {
+    "manufacturer": "Nissan",
+    "model": "Frontier",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Pickup truck",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "9-speed automatic"
+    ],
+    "driveTrain": "4WD",
+    "overview": "Nissan's midsize pickup. For 2026 the Canadian lineup is PRO-4X only — Crew Cab 4x4 models with a 3.8L V6, Bilstein off-road suspension and all-terrain tires. Pricing is from Nissan Canada's official pricing release.",
+    "keySpecs": {
+      "engine": "3.8L V6",
+      "power": "310 hp",
+      "torque": "281 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 12.9,
+      "cargoL": null,
+      "groundClearanceMm": 226
+    },
+    "features": [
+      "Bilstein off-road suspension and all-terrain tires",
+      "Intelligent Around View Monitor with Off-Road Mode",
+      "12.3-inch touchscreen with wireless Apple CarPlay and Android Auto",
+      "Standard drive mode selector for 2026",
+      "Skid plates and locking rear differential (PRO-4X)"
+    ],
+    "variants": [
+      {
+        "name": "PRO-4X Crew Cab 4x4 (5-ft bed)",
+        "price": 56498,
+        "priceType": "msrp",
+        "engine": "3.8L V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 12.9
+      },
+      {
+        "name": "PRO-4X Luxury Crew Cab 4x4 (5-ft bed)",
+        "price": 59498,
+        "priceType": "msrp",
+        "engine": "3.8L V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 12.9
+      },
+      {
+        "name": "PRO-4X Luxury Crew Cab 4x4 (6-ft bed)",
+        "price": 60098,
+        "priceType": "msrp",
+        "engine": "3.8L V6",
+        "fuel": "Gasoline",
+        "transmission": "9-speed automatic",
+        "fuelEconomyL100km": 12.9
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Nissan Canada Newsroom — 2026 Frontier pricing release",
+    "sourceUrl": "https://canada.nissannews.com/en-CA/releases/2026-nissan-frontier-pricing-announced-for-canada",
+    "freightPdi": 2030,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Nissan_Frontier_%28D41%29_Pro-4X_Automesse_Ludwigsburg_2022_1X7A5885.jpg/1024px-Nissan_Frontier_%28D41%29_Pro-4X_Automesse_Ludwigsburg_2022_1X7A5885.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Nissan_Frontier_(D41)_Pro-4X_Automesse_Ludwigsburg_2022_1X7A5885.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2026_Nissan_Frontier_interior.jpg/1024px-2026_Nissan_Frontier_interior.jpg",
+    "interiorCredit": "Deathpallie325",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Nissan_Frontier_interior.jpg"
+  },
+  {
+    "manufacturer": "Nissan",
+    "model": "Ariya",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Single-speed"
+    ],
+    "driveTrain": "FWD / AWD (e-4ORCE)",
+    "overview": "Nissan's all-electric midsize SUV. Although Ariya was discontinued in the US, Nissan Canada continues it for 2026 with 63 kWh and 87 kWh batteries and front-wheel drive or dual-motor e-4ORCE all-wheel drive; FWD trims are offered only in Quebec and British Columbia. Pricing is from Nissan Canada's official 2026 Ariya press kit.",
+    "keySpecs": {
+      "engine": "Electric motor(s), 63 kWh or 87 kWh battery",
+      "power": "214 hp (FWD) to 389 hp (e-4ORCE)",
+      "torque": "221 lb-ft (FWD) to 443 lb-ft (e-4ORCE)",
+      "safetyRating": null,
+      "fuelEconomyL100km": null,
+      "cargoL": 646,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "ProPILOT Assist standard",
+      "130 kW DC fast charging with CCS port",
+      "Wireless phone charging",
+      "Apple CarPlay and Android Auto",
+      "NissanConnect EV & Services"
+    ],
+    "variants": [
+      {
+        "name": "SV FWD",
+        "price": 52898,
+        "priceType": "msrp",
+        "engine": "Single electric motor, 63 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "SL e-4ORCE",
+        "price": 53998,
+        "priceType": "msrp",
+        "engine": "Dual electric motors (e-4ORCE), 63 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "SL FWD",
+        "price": 55398,
+        "priceType": "msrp",
+        "engine": "Single electric motor, 87 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "SL+ e-4ORCE",
+        "price": 57398,
+        "priceType": "msrp",
+        "engine": "Dual electric motors (e-4ORCE), 87 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed",
+        "fuelEconomyL100km": null
+      },
+      {
+        "name": "Platinum+ e-4ORCE",
+        "price": 60398,
+        "priceType": "msrp",
+        "engine": "Dual electric motors (e-4ORCE), 87 kWh battery",
+        "fuel": "Electric",
+        "transmission": "Single-speed",
+        "fuelEconomyL100km": null
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "Nissan Canada Newsroom — 2026 Nissan Ariya press kit",
+    "sourceUrl": "https://canada.nissannews.com/en-CA/releases/2026-nissan-ariya-press-kit",
+    "freightPdi": 2170,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Nissan_Ariya_1X7A1793.jpg/1024px-Nissan_Ariya_1X7A1793.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Nissan_Ariya_1X7A1793.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Nissan_ARIYA_B6_%28ZAA-FE0%29_interior.jpg/1024px-Nissan_ARIYA_B6_%28ZAA-FE0%29_interior.jpg",
+    "interiorCredit": "Tokumeigakarinoaoshima",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Nissan_ARIYA_B6_(ZAA-FE0)_interior.jpg"
+  },
+  {
+    "manufacturer": "Infiniti",
+    "model": "QX50",
+    "year": 2025,
+    "status": "discontinued",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Gasoline"
+    ],
+    "transmissions": [
+      "CVT"
+    ],
+    "driveTrain": "AWD",
+    "overview": "INFINITI's compact luxury SUV. The QX50 was discontinued in the Americas after the 2025 model year (INFINITI statement, January 2025) — there is no 2026 QX50 and it is no longer sold new in Canada beyond remaining 2025 stock. Final-year Canadian pricing below is from INFINITI Canada's official pricing release.",
+    "keySpecs": {
+      "engine": "2.0L VC-Turbo inline-4",
+      "power": "268 hp",
+      "torque": "280 lb-ft",
+      "safetyRating": null,
+      "fuelEconomyL100km": 9.7,
+      "cargoL": 889,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "INFINITI Intelligent All-Wheel Drive standard",
+      "ProPILOT Assist",
+      "INFINITI InTouch dual screens (8-inch upper, 7-inch lower) with wireless Apple CarPlay and Android Auto",
+      "Wireless phone charging pad",
+      "Power liftgate"
+    ],
+    "variants": [
+      {
+        "name": "PURE",
+        "price": 51745,
+        "priceType": "msrp",
+        "engine": "2.0L VC-Turbo inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 9.7
+      },
+      {
+        "name": "SPORT",
+        "price": 58245,
+        "priceType": "msrp",
+        "engine": "2.0L VC-Turbo inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 9.7
+      },
+      {
+        "name": "SENSORY",
+        "price": 59995,
+        "priceType": "msrp",
+        "engine": "2.0L VC-Turbo inline-4",
+        "fuel": "Gasoline",
+        "transmission": "CVT",
+        "fuelEconomyL100km": 9.7
+      }
+    ],
+    "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "INFINITI Canada Newsroom — 2025 QX50 pricing release",
+    "sourceUrl": "https://canada.infinitinews.com/en-CA/releases/infiniti-canada-announces-pricing-for-the-2025-qx50",
+    "freightPdi": 2495,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/INFINITI_QX50_%28J55%29_China.jpg/1024px-INFINITI_QX50_%28J55%29_China.jpg",
+    "imageCredit": "Dinkun Chen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:INFINITI_QX50_(J55)_China.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  }
+]

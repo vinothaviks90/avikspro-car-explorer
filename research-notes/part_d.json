@@ -1,0 +1,517 @@
+{
+  "models": [
+    {
+      "bodyType": "Pickup Truck",
+      "driveTrain": "4WD",
+      "features": [
+        "12-inch SYNC 4 touchscreen",
+        "360-degree camera",
+        "Pro Trailer Backup Assist",
+        "BlueCruise hands-free driving (available)",
+        "Wireless Apple CarPlay and Android Auto",
+        "Bang & Olufsen audio (Lariat)"
+      ],
+      "freightPdi": 2595,
+      "fuelTypes": [
+        "Gasoline"
+      ],
+      "keySpecs": {
+        "cargoL": 1495,
+        "engine": "3.5L EcoBoost V6",
+        "fuelEconomyL100km": 12.3,
+        "groundClearanceMm": 239,
+        "power": "400 hp",
+        "safetyRating": null,
+        "torque": "500 lb-ft"
+      },
+      "manufacturer": "Ford",
+      "model": "F-150",
+      "overview": "Full-size pickup offered in three cab styles, three bed lengths and eight trim levels in Canada, with six powertrains available according to CarGurus Canada; pricing below is for specific cab/bed configurations listed by Unhaggle Canada.",
+      "priceNote": "Base MSRP in CAD before $2,595 delivery/freight charge and taxes, as listed by Unhaggle Canada for each cab/bed configuration. F-150 pricing varies widely by cab, bed and drivetrain configuration.",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "Unhaggle Canada",
+      "sourceUrl": "https://unhaggle.com/2025-Ford-F-150-Canada-Prices/Lariat%204x4%20SuperCrew%20145%20in/",
+      "status": "current",
+      "transmissions": [
+        "10-speed automatic"
+      ],
+      "variants": [
+        {
+          "engine": null,
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "XL Regular Cab 141 in",
+          "price": 52355,
+          "priceType": "msrp",
+          "transmission": null
+        },
+        {
+          "engine": null,
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "XLT SuperCrew 145 in",
+          "price": 63125,
+          "priceType": "msrp",
+          "transmission": null
+        },
+        {
+          "engine": "3.5L EcoBoost V6",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 12.3,
+          "name": "Lariat 4x4 SuperCrew 145 in",
+          "price": 82895,
+          "priceType": "msrp",
+          "transmission": "10-speed automatic"
+        },
+        {
+          "engine": null,
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "Platinum 4x4 SuperCrew 145 in",
+          "price": 106140,
+          "priceType": "msrp",
+          "transmission": null
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "bodyType": "Pickup Truck",
+      "driveTrain": "AWD",
+      "features": [
+        "13.2-inch touchscreen with SYNC 4",
+        "Wireless Apple CarPlay and Android Auto",
+        "360-degree camera (Lariat)",
+        "Bang & Olufsen audio (Lariat)",
+        "Pro Trailer Hitch Assist (Lariat)",
+        "Adaptive cruise control"
+      ],
+      "freightPdi": 2295,
+      "fuelTypes": [
+        "Gasoline",
+        "Hybrid"
+      ],
+      "keySpecs": {
+        "cargoL": 943,
+        "engine": "2.0L EcoBoost inline-4",
+        "fuelEconomyL100km": 9.4,
+        "groundClearanceMm": 211,
+        "power": "238 hp",
+        "safetyRating": null,
+        "torque": "275 lb-ft"
+      },
+      "manufacturer": "Ford",
+      "model": "Maverick",
+      "overview": "Compact SuperCrew pickup offered with a 2.5L hybrid (191 hp) or a 2.0L EcoBoost engine; for 2025 the hybrid became available with AWD and a Lobo trim was added, according to CarGurus Canada and AutoTrader Canada reviews.",
+      "priceNote": "Base MSRP in CAD before $2,295 delivery/freight charge and taxes, as listed by Unhaggle Canada. Key specs are for the Lariat AWD (2.0L EcoBoost) configuration on that page; hybrid AWD combined fuel economy of 6.3 L/100 km was reported in AutoTrader Canada's 2025 Maverick Hybrid review but is not used for the EcoBoost variants above.",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "Unhaggle Canada",
+      "sourceUrl": "https://unhaggle.com/2025-Ford-Maverick-Canada-Prices/Lariat%20AWD/",
+      "status": "current",
+      "transmissions": [
+        "8-speed automatic",
+        "CVT"
+      ],
+      "variants": [
+        {
+          "engine": null,
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "XL AWD",
+          "price": 35100,
+          "priceType": "msrp",
+          "transmission": null
+        },
+        {
+          "engine": null,
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "XLT AWD",
+          "price": 37600,
+          "priceType": "msrp",
+          "transmission": null
+        },
+        {
+          "engine": "2.5L",
+          "fuel": "Hybrid",
+          "fuelEconomyL100km": null,
+          "name": "XLT Hybrid AWD",
+          "price": 39600,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "2.0L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 9.4,
+          "name": "Lariat AWD",
+          "price": 44600,
+          "priceType": "msrp",
+          "transmission": "8-speed automatic"
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "bodyType": "SUV",
+      "driveTrain": "AWD",
+      "features": [
+        "Subaru EyeSight driver assist",
+        "Symmetrical Full-Time AWD",
+        "X-MODE with Hill Descent Control",
+        "11.6-inch touchscreen (Touring and above)",
+        "Wireless Apple CarPlay and Android Auto (Touring and above)",
+        "Roof rails"
+      ],
+      "freightPdi": 2295,
+      "fuelTypes": [
+        "Gasoline"
+      ],
+      "keySpecs": {
+        "cargoL": 564,
+        "engine": "2.0L SUBARU BOXER 4-cylinder",
+        "fuelEconomyL100km": 8.0,
+        "groundClearanceMm": 220,
+        "power": "152 hp",
+        "safetyRating": null,
+        "torque": "145 lb-ft"
+      },
+      "manufacturer": "Subaru",
+      "model": "Crosstrek",
+      "overview": "Subcompact SUV with standard Symmetrical All-Wheel Drive and Lineartronic CVT; Convenience and Touring use a 152-hp 2.0L BOXER engine while Onyx, Limited and Wilderness use a 182-hp 2.5L BOXER engine, according to AutoTrader Canada and Auto123.",
+      "priceNote": "Base MSRP in CAD as listed by AutoTrader Canada research; Convenience ($29,695), Touring, Limited ($37,695) MSRPs are corroborated by Subaru Canada's model comparison page, which lists freight and PDI of $2,295 separately. Cargo volume (564 L behind rear seats) and 220 mm ground clearance are from Auto123's 2025 Crosstrek review.",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "AutoTrader.ca",
+      "sourceUrl": "https://www.autotrader.ca/research/subaru/crosstrek/2025/",
+      "status": "current",
+      "transmissions": [
+        "CVT"
+      ],
+      "variants": [
+        {
+          "engine": "2.0L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 8.0,
+          "name": "Convenience",
+          "price": 29695,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "2.5L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 8.1,
+          "name": "Onyx",
+          "price": 34495,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "2.5L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 8.1,
+          "name": "Limited",
+          "price": 37695,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "2.5L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 8.8,
+          "name": "Wilderness",
+          "price": 38695,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "bodyType": "Sedan",
+      "driveTrain": "RWD",
+      "features": [
+        "Supercharger network access",
+        "Heat pump",
+        "Direct online ordering from Tesla"
+      ],
+      "freightPdi": 2500,
+      "fuelTypes": [
+        "Electric"
+      ],
+      "keySpecs": {
+        "cargoL": null,
+        "engine": "Electric motor",
+        "evRangeKm": 463,
+        "fuelEconomyL100km": null,
+        "groundClearanceMm": null,
+        "power": null,
+        "safetyRating": null,
+        "torque": null
+      },
+      "manufacturer": "Tesla",
+      "model": "Model 3",
+      "overview": "Battery-electric sedan sourced for Canada from Shanghai; the Premium RWD is the least expensive new Tesla in Canada at CA$39,490 with an estimated 463 km of range, according to AutoTrader Canada. Premium orders were reported paused in October 2026 due to import quota; pricing is as published by AutoTrader Canada.",
+      "priceNote": "Tesla Canada MSRPs in CAD before delivery fees and taxes, as listed by AutoTrader Canada (pre-incentive; Model 3 is noted as not eligible for the federal EV rebate). AutoTrader notes to expect roughly CA$2,500 in freight and pre-delivery charges. Variant ranges: Premium RWD 463 km, Premium AWD 570 km, Performance 505 km (AutoTrader table).",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "AutoTrader.ca",
+      "sourceUrl": "https://www.autotrader.ca/research/tesla/",
+      "status": "current",
+      "transmissions": [
+        "Single-speed"
+      ],
+      "variants": [
+        {
+          "engine": "Electric motor",
+          "fuel": "Electric",
+          "fuelEconomyL100km": null,
+          "name": "Premium RWD",
+          "price": 39490,
+          "priceType": "msrp",
+          "transmission": "Single-speed"
+        },
+        {
+          "engine": "Electric motor",
+          "fuel": "Electric",
+          "fuelEconomyL100km": null,
+          "name": "Premium AWD",
+          "price": 49990,
+          "priceType": "msrp",
+          "transmission": "Single-speed"
+        },
+        {
+          "engine": "Electric motor",
+          "fuel": "Electric",
+          "fuelEconomyL100km": null,
+          "name": "Performance",
+          "price": 74990,
+          "priceType": "msrp",
+          "transmission": "Single-speed"
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "bodyType": "SUV",
+      "driveTrain": "RWD",
+      "features": [
+        "Supercharger network access",
+        "Heat pump",
+        "Hatchback body with front trunk",
+        "Towing rated up to 1,600 kg"
+      ],
+      "freightPdi": 2500,
+      "fuelTypes": [
+        "Electric"
+      ],
+      "keySpecs": {
+        "cargoL": 835,
+        "engine": "Electric motor",
+        "evRangeKm": 463,
+        "fuelEconomyL100km": null,
+        "groundClearanceMm": null,
+        "power": null,
+        "safetyRating": null,
+        "torque": null
+      },
+      "manufacturer": "Tesla",
+      "model": "Model Y",
+      "overview": "Five-seat battery-electric SUV built for Canada in Berlin, Germany; the RWD starts at CA$49,990 with 463 km of range and qualifies for the CA$5,000 federal rebate at its list price, according to AutoTrader Canada.",
+      "priceNote": "List prices in CAD before freight and taxes, pre-incentive MSRP (RWD advertised at $44,990 after the $5,000 federal EVAP rebate by some trackers; the $49,990 pre-rebate list price is recorded here). Freight and PDI of CA$2,500 per AutoTrader Canada's Model Y research page. Variant ranges: RWD 463 km, Premium AWD 542 km, Performance 494 km. Cargo of 835 L behind rear seats for RWD is from EVSearch Canada.",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "AutoTrader.ca",
+      "sourceUrl": "https://www.autotrader.ca/research/tesla/model-y/",
+      "status": "current",
+      "transmissions": [
+        "Single-speed"
+      ],
+      "variants": [
+        {
+          "engine": "Electric motor",
+          "fuel": "Electric",
+          "fuelEconomyL100km": null,
+          "name": "RWD",
+          "price": 49990,
+          "priceType": "msrp",
+          "transmission": "Single-speed"
+        },
+        {
+          "engine": "Electric motor",
+          "fuel": "Electric",
+          "fuelEconomyL100km": null,
+          "name": "Premium AWD",
+          "price": 64990,
+          "priceType": "msrp",
+          "transmission": "Single-speed"
+        },
+        {
+          "engine": "Electric motor",
+          "fuel": "Electric",
+          "fuelEconomyL100km": null,
+          "name": "Performance",
+          "price": 74990,
+          "priceType": "msrp",
+          "transmission": "Single-speed"
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "bodyType": "SUV",
+      "driveTrain": "AWD",
+      "features": [
+        "12.9-inch infotainment touchscreen",
+        "Digital instrument panel",
+        "Wireless Apple CarPlay and Android Auto",
+        "Adaptive cruise control with Travel Assist",
+        "Wireless charging pad (Comfortline)",
+        "Power liftgate (Comfortline and above)"
+      ],
+      "freightPdi": 2200,
+      "fuelTypes": [
+        "Gasoline"
+      ],
+      "keySpecs": {
+        "cargoL": 1065,
+        "engine": "2.0L turbocharged inline-4",
+        "fuelEconomyL100km": 9.3,
+        "groundClearanceMm": 179,
+        "power": "201 hp",
+        "safetyRating": null,
+        "torque": "221 lb-ft"
+      },
+      "manufacturer": "Volkswagen",
+      "model": "Tiguan",
+      "overview": "Completely redesigned third-generation compact SUV for 2025 with standard 4Motion AWD in Canada and a 2.0L turbocharged four-cylinder producing 201 hp, according to CarGurus Canada.",
+      "priceNote": "Base MSRP in CAD before $2,200 delivery/freight charge and taxes, as listed by Unhaggle Canada; CarGurus Canada lists the same trims at $39,331 / $42,831 / $46,331 / $50,331 including the $2,200 destination charge and other fees, which is consistent after fees. Cargo (1,065 L, seats in place), ground clearance (179 mm) and combined fuel economy (9.3 L/100 km) are from the Unhaggle specification page.",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "Unhaggle Canada",
+      "sourceUrl": "https://unhaggle.com/2025-Volkswagen-Tiguan-Canada-Prices/2.0%20TSI%20Comfortline%204MOTION/",
+      "status": "current",
+      "transmissions": [
+        "8-speed automatic"
+      ],
+      "variants": [
+        {
+          "engine": "2.0L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 9.3,
+          "name": "Trendline 4MOTION",
+          "price": 36495,
+          "priceType": "msrp",
+          "transmission": "8-speed automatic"
+        },
+        {
+          "engine": "2.0L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 9.3,
+          "name": "Comfortline 4MOTION",
+          "price": 39995,
+          "priceType": "msrp",
+          "transmission": "8-speed automatic"
+        },
+        {
+          "engine": "2.0L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "Comfortline R-Line Black 4MOTION",
+          "price": 43495,
+          "priceType": "msrp",
+          "transmission": "8-speed automatic"
+        },
+        {
+          "engine": "2.0L",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "Highline R-Line 4MOTION",
+          "price": 47495,
+          "priceType": "msrp",
+          "transmission": "8-speed automatic"
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "bodyType": "SUV",
+      "driveTrain": "AWD",
+      "features": [
+        "Nissan Safety Shield 360",
+        "ProPILOT Assist (SV and above)",
+        "ProPILOT Assist 2.1 (available on Platinum)",
+        "Google built-in (SL and above)",
+        "Intelligent Around View Monitor (Platinum)",
+        "Wireless Apple CarPlay and Android Auto"
+      ],
+      "freightPdi": 2030,
+      "fuelTypes": [
+        "Gasoline"
+      ],
+      "keySpecs": {
+        "cargoL": 1028,
+        "engine": "1.5L VC-Turbo 3-cylinder",
+        "fuelEconomyL100km": 7.7,
+        "groundClearanceMm": 210,
+        "power": "201 hp",
+        "safetyRating": null,
+        "torque": "225 lb-ft"
+      },
+      "manufacturer": "Nissan",
+      "model": "Rogue",
+      "overview": "Compact SUV that for 2025 adds available ProPILOT Assist 2.1 hands-off freeway driving on Platinum and Google built-in, with a starting MSRP of CA$33,998, according to Nissan Canada's official pricing release. All-wheel drive, heated front seats and heated steering wheel are standard in Canada according to CarGurus Canada.",
+      "priceNote": "Base MSRP in CAD excluding $2,030 freight and PDI charges and taxes, as published in Nissan Canada's official 2025 Rogue pricing release (canada.nissannews.com) and corroborated by Unhaggle Canada and AutoTrader Canada, which list the same trim prices. Key specs (cargo 1,028 L seats in place, ground clearance 210 mm, Platinum combined 7.7 L/100 km) are from Unhaggle Canada's Platinum AWD specification page; SV Moonroof combined 7.6 L/100 km is from AutoTrader Canada.",
+      "priceVerifiedDate": "2026-11-08",
+      "seating": 5,
+      "sourceName": "Nissan Canada (Nissan News Canada)",
+      "sourceUrl": "https://canada.nissannews.com/en-CA/releases/2025-nissan-rogue-pricing-starts-at-33998?origin=channel-351",
+      "status": "current",
+      "transmissions": [
+        "CVT"
+      ],
+      "variants": [
+        {
+          "engine": "1.5L VC-Turbo 3-cylinder",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "S AWD",
+          "price": 33998,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "1.5L VC-Turbo 3-cylinder",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 7.6,
+          "name": "SV Moonroof AWD",
+          "price": 37898,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "1.5L VC-Turbo 3-cylinder",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": null,
+          "name": "SL AWD",
+          "price": 43298,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        },
+        {
+          "engine": "1.5L VC-Turbo 3-cylinder",
+          "fuel": "Gasoline",
+          "fuelEconomyL100km": 7.7,
+          "name": "Platinum AWD",
+          "price": 45598,
+          "priceType": "msrp",
+          "transmission": "CVT"
+        }
+      ],
+      "year": 2025
+    }
+  ]
+}

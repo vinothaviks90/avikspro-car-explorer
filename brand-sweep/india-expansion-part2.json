@@ -1,0 +1,919 @@
+[
+  {
+    "manufacturer": "BMW",
+    "model": "5 Series",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD",
+    "overview": "BMW 5 Series long-wheelbase executive sedan sold in India in a single 530Li M Sport variant, with 130 mm more rear legroom than the standard car, powered by a 2.0L TwinPower Turbo petrol with 48V mild hybrid.",
+    "keySpecs": {
+      "engine": "1998 cc 2.0L TwinPower Turbo petrol",
+      "power": "255 bhp",
+      "torque": "400 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 15.7,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "14.9-inch central display with iDrive 8.5",
+      "Panoramic glass sunroof",
+      "Bowers & Wilkins 18-speaker surround sound",
+      "Parking Assistant Professional with 360-degree view",
+      "4-zone climate control"
+    ],
+    "variants": [
+      {
+        "name": "530Li M Sport",
+        "price": 7700000,
+        "priceType": "ex-showroom",
+        "engine": "1998 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (8-speed Steptronic)",
+        "fuelEconomyKmL": 15.7
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/bmw/5-series",
+    "freightPdi": null,
+    "colours": [
+      "Carbon Black",
+      "Mineral White",
+      "Phytonic Blue",
+      "Sparkling Copper Grey Metallic"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/BMW_G60_520i_1X7A2443.jpg/1024px-BMW_G60_520i_1X7A2443.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "BMW",
+    "model": "X5",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "BMW X5 luxury SUV, locally assembled in India, with 3.0L inline-six petrol (xDrive40i) and diesel (xDrive30d) engines in xLine and M Sport trims.",
+    "keySpecs": {
+      "engine": "2993 cc - 2998 cc 3.0L inline-six petrol/diesel",
+      "power": "281.68 - 375.48 bhp",
+      "torque": "520 Nm - 650 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 12.0,
+      "cargoL": 645,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Curved display with iDrive 8",
+      "Panoramic glass roof",
+      "Harman Kardon surround sound",
+      "Adaptive 2-axle air suspension",
+      "Parking Assistant Plus with 360-degree view"
+    ],
+    "variants": [
+      {
+        "name": "xDrive40i xLine",
+        "price": 9690000,
+        "priceType": "ex-showroom",
+        "engine": "2998 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 12.0
+      },
+      {
+        "name": "xDrive30d xLine",
+        "price": 9890000,
+        "priceType": "ex-showroom",
+        "engine": "2993 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 12.0
+      },
+      {
+        "name": "xDrive40i M Sport",
+        "price": 11100000,
+        "priceType": "ex-showroom",
+        "engine": "2998 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 12.0
+      },
+      {
+        "name": "xDrive30d M Sport",
+        "price": 11300000,
+        "priceType": "ex-showroom",
+        "engine": "2993 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 12.0
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/bmw/x5",
+    "freightPdi": null,
+    "colours": [
+      "Skyscraper Grey Metallic",
+      "Individual Tanzanite Blue",
+      "Mineral White Metallic",
+      "M Carbon Black Metallic",
+      "M Brooklyn Grey Metallic",
+      "Black Sapphire Metallic"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/BMW_X5_%28G05%29_China.jpg/1024px-BMW_X5_%28G05%29_China.jpg",
+    "imageCredit": "Dinkun Chen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_X5_(G05)_China.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2020_BMW_X5_%28G05%29_interior.jpg/1024px-2020_BMW_X5_%28G05%29_interior.jpg",
+    "interiorCredit": "User3204",
+    "interiorLicense": "CC0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg"
+  },
+  {
+    "manufacturer": "BMW",
+    "model": "iX",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Electric"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "BMW iX electric flagship SUV (CBU) with a 111.5 kWh battery, dual motors, 523 PS and up to 635 km WLTP-claimed range, sold in a single xDrive50 variant.",
+    "keySpecs": {
+      "engine": "Dual electric motors, 111.5 kWh battery",
+      "power": "516.29 bhp",
+      "torque": "765 Nm",
+      "safetyRating": "5 Star",
+      "fuelEconomyKmL": null,
+      "cargoL": null,
+      "groundClearanceMm": 202
+    },
+    "features": [
+      "Curved display with iDrive 8.5",
+      "Harman Kardon surround sound",
+      "Sky Lounge panoramic roof",
+      "195 kW DC fast charging (10-80% in 35 min)",
+      "Driving Assistant and Parking Assistant Plus"
+    ],
+    "variants": [
+      {
+        "name": "xDrive50",
+        "price": 14000000,
+        "priceType": "ex-showroom",
+        "engine": "111.5 kWh battery, dual motor",
+        "fuel": "Electric",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/bmw/ix",
+    "freightPdi": null,
+    "colours": [
+      "Mineral White",
+      "Black Sapphire",
+      "Phytonic Blue",
+      "Storm Bay Metallic",
+      "Sophisto Grey Brilliant Effect",
+      "Individual Aventurine Red Metallic",
+      "Oxide Grey Metallic"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/BMW_iX_1X7A0304.jpg/1024px-BMW_iX_1X7A0304.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_iX_1X7A0304.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BMW_iX_Dashboard_CRI_04_2022_5612.jpg/1024px-BMW_iX_Dashboard_CRI_04_2022_5612.jpg",
+    "interiorCredit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:BMW_iX_Dashboard_CRI_04_2022_5612.jpg"
+  },
+  {
+    "manufacturer": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD",
+    "overview": "Mercedes-Benz C-Class luxury sedan with 48V mild-hybrid petrol (C 200, C 300) and diesel (C 220d) engines, 9G-TRONIC automatic and rear-wheel drive.",
+    "keySpecs": {
+      "engine": "1496 cc - 1999 cc petrol/diesel with 48V mild hybrid",
+      "power": "197.13 - 254.79 bhp",
+      "torque": "400 Nm - 440 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 16.9,
+      "cargoL": 540,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "11.9-inch portrait MBUX touchscreen",
+      "12.3-inch digital instrument cluster",
+      "Panoramic sunroof",
+      "360-degree camera",
+      "Electric memory front seats with heating and ventilation"
+    ],
+    "variants": [
+      {
+        "name": "C 200",
+        "price": 6120000,
+        "priceType": "ex-showroom",
+        "engine": "1496 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 16.9
+      },
+      {
+        "name": "C 220d",
+        "price": 6200000,
+        "priceType": "ex-showroom",
+        "engine": "1993 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 23.0
+      },
+      {
+        "name": "Celebration Edition",
+        "price": 6240000,
+        "priceType": "ex-showroom",
+        "engine": "1999 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 15.0
+      },
+      {
+        "name": "C 300",
+        "price": 6700000,
+        "priceType": "ex-showroom",
+        "engine": "1999 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 15.0
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/carmodels/Mercedes-Benz/Mercedes-Benz_C-Class",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/MERCEDES-BENZ_C-CLASS_LWB_%28V206%29_China.jpg/1024px-MERCEDES-BENZ_C-CLASS_LWB_%28V206%29_China.jpg",
+    "imageCredit": "Dinkun Chen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_C-CLASS_LWB_(V206)_China.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Mercedes-Benz",
+    "model": "E-Class",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "RWD",
+    "overview": "Mercedes-Benz E-Class long-wheelbase sedan, made in India, with E 200 petrol, E 220d diesel and the six-cylinder E 450 4MATIC flagship; 8 airbags including an India-first centre airbag.",
+    "keySpecs": {
+      "engine": "1993 cc - 2999 cc petrol/diesel",
+      "power": "194 - 375 bhp",
+      "torque": "320 Nm - 500 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 15.0,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "MBUX Superscreen with 14.4-inch central display",
+      "Burmester 4D sound with Dolby Atmos",
+      "Panoramic sunroof",
+      "36-degree reclining rear seats with boss mode",
+      "360-degree camera"
+    ],
+    "variants": [
+      {
+        "name": "E 200",
+        "price": 8200000,
+        "priceType": "ex-showroom",
+        "engine": "1999 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 15.0
+      },
+      {
+        "name": "Celebration Edition",
+        "price": 8270000,
+        "priceType": "ex-showroom",
+        "engine": "2999 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 12.0
+      },
+      {
+        "name": "E 220d",
+        "price": 8400000,
+        "priceType": "ex-showroom",
+        "engine": "1993 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 15.0
+      },
+      {
+        "name": "E 450",
+        "price": 9650000,
+        "priceType": "ex-showroom",
+        "engine": "2998 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 12.0
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/mercedes-benz/e-class",
+    "freightPdi": null,
+    "colours": [
+      "Nautik Blue Metallic",
+      "Verde Silver Metallic",
+      "Obsidian Black Metallic",
+      "High Tech Silver Metallic",
+      "Polar White",
+      "Graphite Grey Metallic"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mercedes-Benz_W214_1X7A1841.jpg/1024px-Mercedes-Benz_W214_1X7A1841.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/2023_Mercedes-Benz_E-Class_interior.jpg/1024px-2023_Mercedes-Benz_E-Class_interior.jpg",
+    "interiorCredit": "deathpallie325",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-Benz_E-Class_interior.jpg"
+  },
+  {
+    "manufacturer": "Mercedes-Benz",
+    "model": "GLA",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol",
+      "Diesel"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "FWD / AWD",
+    "overview": "Mercedes-Benz GLA entry-level luxury SUV with a 1.3L turbo-petrol (GLA 200) and 2.0L diesel with 4MATIC all-wheel drive (GLA 220d), with 7 airbags.",
+    "keySpecs": {
+      "engine": "1332 cc - 1950 cc petrol/diesel",
+      "power": "160.92 - 187.74 bhp",
+      "torque": "270 Nm - 400 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 17.4,
+      "cargoL": 425,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Dual 10.25-inch MBUX displays",
+      "Panoramic sunroof",
+      "360-degree camera",
+      "Wireless Apple CarPlay",
+      "64-colour ambient lighting"
+    ],
+    "variants": [
+      {
+        "name": "200",
+        "price": 5180000,
+        "priceType": "ex-showroom",
+        "engine": "1332 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (7-speed DCT)",
+        "fuelEconomyKmL": 17.4
+      },
+      {
+        "name": "220d 4MATIC",
+        "price": 5300000,
+        "priceType": "ex-showroom",
+        "engine": "1950 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (8-speed DCT)",
+        "fuelEconomyKmL": 18.9
+      },
+      {
+        "name": "220d 4MATIC AMG Line",
+        "price": 5500000,
+        "priceType": "ex-showroom",
+        "engine": "1950 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (8-speed DCT)",
+        "fuelEconomyKmL": 18.9
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/mercedes-benz/gla",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/MERCEDES-BENZ_GLA_%28H247%29_China.jpg/1024px-MERCEDES-BENZ_GLA_%28H247%29_China.jpg",
+    "imageCredit": "Dinkun Chen",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Mercedes-Benz_GLA_200d_4MATIC_%28H247%29_interior.jpg/1024px-Mercedes-Benz_GLA_200d_4MATIC_%28H247%29_interior.jpg",
+    "interiorCredit": "Tokumeigakarinoaoshima",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLA_200d_4MATIC_(H247)_interior.jpg"
+  },
+  {
+    "manufacturer": "Mercedes-Benz",
+    "model": "GLE",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Diesel",
+      "Petrol"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Mercedes-Benz GLE luxury SUV with 48V mild-hybrid 4MATIC powertrains: 300d four-cylinder diesel, 450 six-cylinder petrol and 450d six-cylinder diesel, plus Night Edition variants. Note: CarDekho's intro text calls the range 7-seaters while its FAQ lists 5 seats; 5 is used here.",
+    "keySpecs": {
+      "engine": "1950 cc - 2999 cc diesel/petrol with 48V mild hybrid",
+      "power": "265.52 - 375.48 bhp",
+      "torque": "500 Nm - 750 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 8.6,
+      "cargoL": 630,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Dual 12.3-inch MBUX displays",
+      "Burmester sound with Dolby Atmos",
+      "Panoramic sunroof",
+      "AIRMATIC air suspension (six-cylinder variants)",
+      "360-degree camera"
+    ],
+    "variants": [
+      {
+        "name": "300d 4Matic AMG Line",
+        "price": 10000000,
+        "priceType": "ex-showroom",
+        "engine": "1993 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 16.0
+      },
+      {
+        "name": "300d Night Edition",
+        "price": 10500000,
+        "priceType": "ex-showroom",
+        "engine": "1950 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 16.0
+      },
+      {
+        "name": "450 4Matic",
+        "price": 11100000,
+        "priceType": "ex-showroom",
+        "engine": "2999 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 8.6
+      },
+      {
+        "name": "450 Night Edition",
+        "price": 11400000,
+        "priceType": "ex-showroom",
+        "engine": "2999 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 8.6
+      },
+      {
+        "name": "450d 4Matic",
+        "price": 11700000,
+        "priceType": "ex-showroom",
+        "engine": "2989 cc",
+        "fuel": "Diesel",
+        "transmission": "Automatic (9G-TRONIC)",
+        "fuelEconomyKmL": 8.6
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/mercedes-benz/gle",
+    "freightPdi": null,
+    "colours": [
+      "White",
+      "High Tech Silver",
+      "Blue",
+      "Black",
+      "Grey"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mercedes-Benz_GLE-Klasse_%28V167%29_GLE_300_d_4MATIC_%282021%29_%2853325763767%29.jpg/1024px-Mercedes-Benz_GLE-Klasse_%28V167%29_GLE_300_d_4MATIC_%282021%29_%2853325763767%29.jpg",
+    "imageCredit": "Flickr contributor via Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE-Klasse_(V167)_GLE_300_d_4MATIC_(2021)_(53325763767).jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/MERCEDES-BENZ_GLE_%28W167%29_CHINA_VERSION_INTERIOR.jpg/1024px-MERCEDES-BENZ_GLE_%28W167%29_CHINA_VERSION_INTERIOR.jpg",
+    "interiorCredit": "Dinkun Chen",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLE_(W167)_CHINA_VERSION_INTERIOR.jpg"
+  },
+  {
+    "manufacturer": "Audi",
+    "model": "A6",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "Sedan",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "FWD",
+    "overview": "Audi A6 executive sedan with a 2.0L 45 TFSI petrol engine (265 PS / 370 Nm) and 7-speed S tronic, in Premium Plus and Technology variants.",
+    "keySpecs": {
+      "engine": "1984 cc 2.0L TFSI petrol",
+      "power": "241.3 bhp",
+      "torque": "370 Nm",
+      "safetyRating": "5 Star",
+      "fuelEconomyKmL": 14.11,
+      "cargoL": 530,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Matrix LED headlights with dynamic indicators",
+      "MMI touch display with Navigation Plus",
+      "Audi Virtual Cockpit Plus",
+      "4-zone climate with air ionizer",
+      "Park Assist Plus with 360-degree cameras"
+    ],
+    "variants": [
+      {
+        "name": "45 TFSI Premium Plus",
+        "price": 6481000,
+        "priceType": "ex-showroom",
+        "engine": "1984 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (7-speed S tronic)",
+        "fuelEconomyKmL": 14.11
+      },
+      {
+        "name": "45 TFSI Technology",
+        "price": 7166000,
+        "priceType": "ex-showroom",
+        "engine": "1984 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (7-speed S tronic)",
+        "fuelEconomyKmL": 14.11
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/carmodels/Audi/Audi_A6",
+    "freightPdi": null,
+    "colours": [
+      "Firmament Blue Metallic",
+      "Manhattan Grey Metallic",
+      "Madeira Brown Metallic",
+      "Mythos Black Metallic",
+      "Glacier White Metallic"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/18_Audi_A6_C8_sedans_1.jpg/1024px-18_Audi_A6_C8_sedans_1.jpg",
+    "imageCredit": "Wikimedia Commons contributor",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:18_Audi_A6_C8_sedans_1.jpg",
+    "interiorImage": null,
+    "interiorCredit": null,
+    "interiorLicense": null,
+    "interiorPage": null
+  },
+  {
+    "manufacturer": "Audi",
+    "model": "Q5",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Audi Q5 luxury SUV with a 2.0L TFSI petrol engine (265 PS / 370 Nm) and quattro all-wheel drive, in Premium Plus and Technology variants.",
+    "keySpecs": {
+      "engine": "1984 cc 2.0L TFSI petrol",
+      "power": "245.59 bhp",
+      "torque": "370 Nm",
+      "safetyRating": "5 Star",
+      "fuelEconomyKmL": 13.47,
+      "cargoL": 520,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Panoramic glass sunroof",
+      "Audi Virtual Cockpit Plus",
+      "Bang & Olufsen 3D sound (Technology)",
+      "Park Assist with 360-degree cameras (Technology)",
+      "3-zone climate control"
+    ],
+    "variants": [
+      {
+        "name": "Premium Plus",
+        "price": 6555000,
+        "priceType": "ex-showroom",
+        "engine": "1984 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 13.47
+      },
+      {
+        "name": "Technology",
+        "price": 7073000,
+        "priceType": "ex-showroom",
+        "engine": "1984 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 13.47
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/audi/q5",
+    "freightPdi": null,
+    "colours": [
+      "Ibis White",
+      "Mythos Black",
+      "Navarra Blue",
+      "Manhattan Gray",
+      "Floret Silver"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Audi_Q5_FY_Facelift_IMG_4139.jpg/1024px-Audi_Q5_FY_Facelift_IMG_4139.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Audi_Q5_FY_Facelift_IMG_4139.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Audi_Q5_interior.jpg/1024px-Audi_Q5_interior.jpg",
+    "interiorCredit": "Shixart1985",
+    "interiorLicense": "CC BY 2.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Audi_Q5_interior.jpg"
+  },
+  {
+    "manufacturer": "Audi",
+    "model": "Q7",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Audi Q7 7-seater flagship SUV with a 3.0L TFSI V6 petrol engine (340 PS / 500 Nm), 8-speed tiptronic and quattro, with adaptive air suspension as standard.",
+    "keySpecs": {
+      "engine": "2995 cc 3.0L TFSI V6 petrol",
+      "power": "335 bhp",
+      "torque": "500 Nm",
+      "safetyRating": null,
+      "fuelEconomyKmL": 11.0,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Adaptive air suspension",
+      "Two-part panoramic sunroof",
+      "Dual-screen MMI Navigation Plus",
+      "Audi Virtual Cockpit Plus",
+      "Power-folding third row"
+    ],
+    "variants": [
+      {
+        "name": "Premium Plus",
+        "price": 8717000,
+        "priceType": "ex-showroom",
+        "engine": "2995 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (8-speed Tiptronic)",
+        "fuelEconomyKmL": 11.0
+      },
+      {
+        "name": "Technology",
+        "price": 9615000,
+        "priceType": "ex-showroom",
+        "engine": "2995 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic (8-speed Tiptronic)",
+        "fuelEconomyKmL": 11.0
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/audi/q7",
+    "freightPdi": null,
+    "colours": [
+      "Mythos Black",
+      "Glacier White",
+      "Sakhir Gold",
+      "Samurai Gray",
+      "Waitomo Blue"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2025_Audi_Q7_%284M%29_DSC_7473.jpg/1024px-2025_Audi_Q7_%284M%29_DSC_7473.jpg",
+    "imageCredit": "Alexander-93",
+    "imageLicense": "CC BY-SA 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Audi_Q7_(4M)_DSC_7473.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019_Audi_Q7_facelift_Interior.jpg/1024px-2019_Audi_Q7_facelift_Interior.jpg",
+    "interiorCredit": "Vauxford",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2019_Audi_Q7_facelift_Interior.jpg"
+  },
+  {
+    "manufacturer": "Lexus",
+    "model": "RX",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 5,
+    "fuelTypes": [
+      "Hybrid"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Lexus RX fifth-generation luxury hybrid SUV: RX 350h Luxury with a 2.5L petrol-hybrid (181 kW, E-Four AWD) and RX 500h F SPORT with a 2.4L turbo-hybrid (273 kW, DIRECT4 AWD). Prices from CarDekho-indexed page content; direct page open was rate-limited (HTTP 429) at verification time.",
+    "keySpecs": {
+      "engine": "2487 cc - 2393 cc petrol strong-hybrid",
+      "power": "181 kW - 273 kW",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyKmL": null,
+      "cargoL": null,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Lexus Premium System",
+      "Dynamic Rear-Wheel Steering (500h F SPORT)",
+      "Semi-aniline F SPORT seats (500h)",
+      "E-Four / DIRECT4 all-wheel drive",
+      "Hybrid powertrain across the range"
+    ],
+    "variants": [
+      {
+        "name": "350h Luxury Premium System",
+        "price": 8999000,
+        "priceType": "ex-showroom",
+        "engine": "2487 cc",
+        "fuel": "Hybrid",
+        "transmission": "Automatic (e-CVT)",
+        "fuelEconomyKmL": null
+      },
+      {
+        "name": "500h F SPORT Premium System",
+        "price": 11000000,
+        "priceType": "ex-showroom",
+        "engine": "2393 cc",
+        "fuel": "Hybrid",
+        "transmission": "Automatic (6-speed)",
+        "fuelEconomyKmL": null
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho (via CarDekho search-indexed page content; direct open rate-limited)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/lexus/rx",
+    "freightPdi": null,
+    "colours": [],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Lexus_RX350h_%28ALA10%29_Washington_DC_Metro_Area%2C_USA.jpg/1024px-Lexus_RX350h_%28ALA10%29_Washington_DC_Metro_Area%2C_USA.jpg",
+    "imageCredit": "OWS Photography",
+    "imageLicense": "CC BY 4.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Lexus_RX350h_(ALA10)_Washington_DC_Metro_Area,_USA.jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2026_Lexus_RX_450h%2B_Interior.jpg/1024px-2026_Lexus_RX_450h%2B_Interior.jpg",
+    "interiorCredit": "Szeremeta",
+    "interiorLicense": "CC BY 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:2026_Lexus_RX_450h%2B_Interior.jpg"
+  },
+  {
+    "manufacturer": "Volvo",
+    "model": "XC90",
+    "year": 2026,
+    "status": "current",
+    "bodyType": "SUV",
+    "seating": 7,
+    "fuelTypes": [
+      "Petrol"
+    ],
+    "transmissions": [
+      "Automatic"
+    ],
+    "driveTrain": "AWD",
+    "overview": "Volvo XC90 three-row flagship SUV in a single fully-loaded B5 AWD variant with a 2.0L mild-hybrid petrol powertrain. Prices from CarDekho-indexed page content; direct page open was rate-limited (HTTP 429) at verification time.",
+    "keySpecs": {
+      "engine": "1969 cc 2.0L mild-hybrid petrol",
+      "power": "247 bhp",
+      "torque": null,
+      "safetyRating": null,
+      "fuelEconomyKmL": 12.35,
+      "cargoL": 680,
+      "groundClearanceMm": null
+    },
+    "features": [
+      "Single fully-loaded B5 AWD variant",
+      "Mild-hybrid powertrain",
+      "Three-row 7-seat layout",
+      "All-wheel drive"
+    ],
+    "variants": [
+      {
+        "name": "B5 AWD",
+        "price": 9780000,
+        "priceType": "ex-showroom",
+        "engine": "1969 cc",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "fuelEconomyKmL": 12.35
+      }
+    ],
+    "priceNote": "Ex-showroom price in New Delhi as listed on CarDekho (via CarDekho search-indexed page content; direct open rate-limited)",
+    "priceVerifiedDate": "2026-11-14",
+    "sourceName": "CarDekho",
+    "sourceUrl": "https://www.cardekho.com/volvo/xc90",
+    "freightPdi": null,
+    "colours": [
+      "Mulberry Red",
+      "Onyx Black",
+      "Crystal White",
+      "Vapour Grey",
+      "Denim Blue",
+      "Bright Dusk"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Volvo_XC90_B5_AWD_%282021%29_%2852202750781%29.jpg/1024px-Volvo_XC90_B5_AWD_%282021%29_%2852202750781%29.jpg",
+    "imageCredit": "Flickr contributor via Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_B5_AWD_(2021)_(52202750781).jpg",
+    "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Volvo_XC90_II_FL2_T8_AWD_Recharge_PHEV_interior.jpg/1024px-Volvo_XC90_II_FL2_T8_AWD_Recharge_PHEV_interior.jpg",
+    "interiorCredit": "Ethan Llamas",
+    "interiorLicense": "CC BY-SA 4.0",
+    "interiorPage": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_II_FL2_T8_AWD_Recharge_PHEV_interior.jpg"
+  }
+]

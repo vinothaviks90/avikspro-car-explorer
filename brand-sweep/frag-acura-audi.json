@@ -1,0 +1,472 @@
+[
+ {
+  "manufacturer": "Acura",
+  "model": "MDX",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "10-speed automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Acura's three-row flagship SUV with Super Handling All-Wheel Drive, a 3.5L V6 in most trims and a 355 hp turbo V6 in the Type S Ultra. Refreshed for 2025 and unchanged for 2026.",
+  "keySpecs": {
+   "engine": "3.5L V6 (3.0L turbo V6 in Type S Ultra)",
+   "power": "290 hp (355 hp Type S Ultra)",
+   "torque": "267 lb-ft (354 lb-ft Type S Ultra)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.2,
+   "cargoL": 465,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Super Handling All-Wheel Drive (SH-AWD)",
+   "12.3-inch touchscreen with Google built-in",
+   "AcuraWatch driver-assist suite",
+   "Panoramic moonroof",
+   "Bang & Olufsen audio (Tech and up)"
+  ],
+  "variants": [
+   {
+    "name": "Tech",
+    "price": 68480,
+    "priceType": "msrp",
+    "engine": "3.5L V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 11.2
+   },
+   {
+    "name": "A-Spec",
+    "price": 71480,
+    "priceType": "msrp",
+    "engine": "3.5L V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 11.2
+   },
+   {
+    "name": "Platinum Elite A-Spec",
+    "price": 77480,
+    "priceType": "msrp",
+    "engine": "3.5L V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 11.2
+   },
+   {
+    "name": "Type S Ultra",
+    "price": 90480,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 12.4
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "Ballpark Cars (manufacturer list prices, updated 2026-11-08); range corroborated by The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/acura/mdx/",
+  "freightPdi": 2595,
+  "colours": []
+ },
+ {
+  "manufacturer": "Acura",
+  "model": "ADX",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "CVT"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Acura's subcompact luxury SUV, launched for 2025, with a 1.5L turbo four, CVT and standard all-wheel drive in Canada.",
+  "keySpecs": {
+   "engine": "1.5L VTEC turbo 4-cylinder",
+   "power": "190 hp",
+   "torque": "179 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 8.5,
+   "cargoL": 691,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Standard all-wheel drive",
+   "One-touch panoramic moonroof",
+   "9-inch touchscreen with wireless Apple CarPlay/Android Auto",
+   "AcuraWatch safety suite",
+   "15-speaker Bang & Olufsen audio (Platinum Elite A-Spec)"
+  ],
+  "variants": [
+   {
+    "name": "ADX",
+    "price": 46080,
+    "priceType": "msrp",
+    "engine": "1.5L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "CVT",
+    "fuelEconomyL100km": 8.5
+   },
+   {
+    "name": "A-Spec",
+    "price": 48080,
+    "priceType": "msrp",
+    "engine": "1.5L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "CVT",
+    "fuelEconomyL100km": 8.5
+   },
+   {
+    "name": "Platinum Elite A-Spec",
+    "price": 52580,
+    "priceType": "msrp",
+    "engine": "1.5L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "CVT",
+    "fuelEconomyL100km": 8.5
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "Crown Acura / Acura on Brant (Honda Canada MSRP listings)",
+  "sourceUrl": "https://www.crownacura.ca/showroom/new-2026-acura-adx-crown-acura-c1y2026m15mo1617w498smo/",
+  "freightPdi": 2595,
+  "colours": []
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "A3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "7-speed S tronic dual-clutch"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Audi's compact luxury sedan in 40 TFSI quattro form, with a 2.0L turbo four and 48V mild-hybrid assistance, standard quattro all-wheel drive in Canada.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder with 48V mild hybrid",
+   "power": "201 hp",
+   "torque": "236 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 282,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "quattro all-wheel drive",
+   "Audi virtual cockpit",
+   "MMI touch display",
+   "LED headlights",
+   "Audi pre sense front"
+  ],
+  "variants": [
+   {
+    "name": "Komfort 40 TFSI quattro",
+    "price": 43950,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Progressiv 40 TFSI quattro",
+    "price": 47050,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Technik 40 TFSI quattro",
+    "price": 51650,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/a3/2026/",
+  "freightPdi": 3060,
+  "colours": []
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "A5",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "7-speed S tronic dual-clutch"
+  ],
+  "driveTrain": "AWD",
+  "overview": "The A4's successor: a four-door liftback sedan with a 268 hp 2.0L turbo four, 48V mild-hybrid system and standard quattro all-wheel drive.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder with 48V mild hybrid",
+   "power": "268 hp",
+   "torque": "295 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 9.1,
+   "cargoL": 640,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Liftback hatch body",
+   "quattro all-wheel drive",
+   "48V mild-hybrid system with 24 hp e-motor",
+   "Audi virtual cockpit plus",
+   "Matrix LED headlights (available)"
+  ],
+  "variants": [
+   {
+    "name": "A5 TFSI",
+    "price": 59100,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.1
+   },
+   {
+    "name": "Progressiv",
+    "price": 63750,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.1
+   },
+   {
+    "name": "Technik",
+    "price": 66550,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.1
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/a5/",
+  "freightPdi": null,
+  "colours": []
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "Q3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "7-speed S tronic dual-clutch"
+  ],
+  "driveTrain": "AWD",
+  "overview": "All-new third-generation Q3 for 2026: 255 hp 2.0L turbo four, 7-speed dual-clutch, standard quattro and a new Android Automotive-based cabin. The Komfort trims were dropped in Canada.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder",
+   "power": "255 hp",
+   "torque": "273 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 9.6,
+   "cargoL": 488,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "quattro all-wheel drive",
+   "11.9-inch driver display and 12.8-inch touchscreen",
+   "Leather upholstery standard",
+   "Panoramic sunroof",
+   "Micro-LED headlamps"
+  ],
+  "variants": [
+   {
+    "name": "Progressiv",
+    "price": 51800,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.6
+   },
+   {
+    "name": "Technik",
+    "price": 55100,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.6
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/q3/",
+  "freightPdi": 3060,
+  "colours": []
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "Q7",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "transmissions": [
+   "8-speed Tiptronic automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Audi's three-row midsize SUV with a choice of 45 TFSI four-cylinder or 55 TFSI V6 (48V mild hybrid) power and standard quattro. An all-new third-generation Q7 also arrives for 2027 from $94,400.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder (45 TFSI) / 3.0L turbo V6 mild hybrid (55 TFSI)",
+   "power": "261 hp (45 TFSI) / 335 hp (55 TFSI)",
+   "torque": "273 lb-ft (45 TFSI) / 369 lb-ft (55 TFSI)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.7,
+   "cargoL": 402,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Three-row seating for seven",
+   "quattro all-wheel drive",
+   "Audi virtual cockpit",
+   "Panoramic sunroof",
+   "Towing capacity up to 7,700 lb"
+  ],
+  "variants": [
+   {
+    "name": "Komfort 45 TFSI",
+    "price": 77815,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Komfort 55 TFSI",
+    "price": 82815,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 11.7
+   },
+   {
+    "name": "Progressiv 55 TFSI",
+    "price": 87865,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 11.7
+   },
+   {
+    "name": "Technik 55 TFSI",
+    "price": 95065,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 11.7
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "Audi Lauzon / Audi Trois-Rivi\u00e8res (Audi Canada MSRP) and AutoTrader Canada",
+  "sourceUrl": "https://blogue.audi3rivieres.com/en/audi-q7-sq7-price-specs/",
+  "freightPdi": 2850,
+  "colours": []
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "Q8",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "8-speed Tiptronic automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Audi's flagship SUV coupe with a 335 hp 3.0L turbo V6 and 48V mild-hybrid system, standard quattro all-wheel drive and adaptive air suspension.",
+  "keySpecs": {
+   "engine": "3.0L turbo V6 with 48V mild hybrid",
+   "power": "335 hp",
+   "torque": "369 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 12.2,
+   "cargoL": 605,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "quattro all-wheel drive",
+   "Adaptive air suspension",
+   "Dual-touchscreen MMI cabin",
+   "Panoramic sunroof",
+   "Bang & Olufsen 3D sound (available)"
+  ],
+  "variants": [
+   {
+    "name": "Progressiv 55 TFSI",
+    "price": 94300,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 12.2
+   },
+   {
+    "name": "Technik 55 TFSI",
+    "price": 102000,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 12.2
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "AutoTrader Canada (2026 Q8 trim data)",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/q8/2026/",
+  "freightPdi": null,
+  "colours": []
+ }
+]

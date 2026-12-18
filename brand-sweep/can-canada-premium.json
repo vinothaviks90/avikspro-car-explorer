@@ -1,0 +1,2978 @@
+[
+ {
+  "manufacturer": "Acura",
+  "model": "MDX",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "10-speed automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Acura's three-row flagship SUV with Super Handling All-Wheel Drive, a 3.5L V6 in most trims and a 355 hp turbo V6 in the Type S Ultra. Refreshed for 2025 and unchanged for 2026.",
+  "keySpecs": {
+   "engine": "3.5L V6 (3.0L turbo V6 in Type S Ultra)",
+   "power": "290 hp (355 hp Type S Ultra)",
+   "torque": "267 lb-ft (354 lb-ft Type S Ultra)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.2,
+   "cargoL": 465,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Super Handling All-Wheel Drive (SH-AWD)",
+   "12.3-inch touchscreen with Google built-in",
+   "AcuraWatch driver-assist suite",
+   "Panoramic moonroof",
+   "Bang & Olufsen audio (Tech and up)"
+  ],
+  "variants": [
+   {
+    "name": "Tech",
+    "price": 68480,
+    "priceType": "msrp",
+    "engine": "3.5L V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 11.2
+   },
+   {
+    "name": "A-Spec",
+    "price": 71480,
+    "priceType": "msrp",
+    "engine": "3.5L V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 11.2
+   },
+   {
+    "name": "Platinum Elite A-Spec",
+    "price": 77480,
+    "priceType": "msrp",
+    "engine": "3.5L V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 11.2
+   },
+   {
+    "name": "Type S Ultra",
+    "price": 90480,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6",
+    "fuel": "Gasoline",
+    "transmission": "10-speed automatic",
+    "fuelEconomyL100km": 12.4
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "Ballpark Cars (manufacturer list prices, updated 2026-11-08); range corroborated by The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/acura/mdx/",
+  "freightPdi": 2595,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2022_Acura_MDX_Technology%2C_front_7.2.22.jpg/1024px-2022_Acura_MDX_Technology%2C_front_7.2.22.jpg",
+  "imageCredit": "Kevauto",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2022_Acura_MDX_Technology,_front_7.2.22.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/2018_Acura_MDX_interior.jpg/1024px-2018_Acura_MDX_interior.jpg",
+  "interiorCredit": "Deathpallie325",
+  "interiorLicense": "CC BY 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2018_Acura_MDX_interior.jpg"
+ },
+ {
+  "manufacturer": "Acura",
+  "model": "ADX",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "CVT"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Acura's subcompact luxury SUV, launched for 2025, with a 1.5L turbo four, CVT and standard all-wheel drive in Canada.",
+  "keySpecs": {
+   "engine": "1.5L VTEC turbo 4-cylinder",
+   "power": "190 hp",
+   "torque": "179 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 8.5,
+   "cargoL": 691,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Standard all-wheel drive",
+   "One-touch panoramic moonroof",
+   "9-inch touchscreen with wireless Apple CarPlay/Android Auto",
+   "AcuraWatch safety suite",
+   "15-speaker Bang & Olufsen audio (Platinum Elite A-Spec)"
+  ],
+  "variants": [
+   {
+    "name": "ADX",
+    "price": 46080,
+    "priceType": "msrp",
+    "engine": "1.5L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "CVT",
+    "fuelEconomyL100km": 8.5
+   },
+   {
+    "name": "A-Spec",
+    "price": 48080,
+    "priceType": "msrp",
+    "engine": "1.5L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "CVT",
+    "fuelEconomyL100km": 8.5
+   },
+   {
+    "name": "Platinum Elite A-Spec",
+    "price": 52580,
+    "priceType": "msrp",
+    "engine": "1.5L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "CVT",
+    "fuelEconomyL100km": 8.5
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "Crown Acura / Acura on Brant (Honda Canada MSRP listings)",
+  "sourceUrl": "https://www.crownacura.ca/showroom/new-2026-acura-adx-crown-acura-c1y2026m15mo1617w498smo/",
+  "freightPdi": 2595,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2025_Acura_ADX_A-Spec%2C_front_7.19.25.jpg/1024px-2025_Acura_ADX_A-Spec%2C_front_7.19.25.jpg",
+  "imageCredit": "Kevauto",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Acura_ADX_A-Spec,_front_7.19.25.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "A3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "7-speed S tronic dual-clutch"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Audi's compact luxury sedan in 40 TFSI quattro form, with a 2.0L turbo four and 48V mild-hybrid assistance, standard quattro all-wheel drive in Canada.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder with 48V mild hybrid",
+   "power": "201 hp",
+   "torque": "236 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 282,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "quattro all-wheel drive",
+   "Audi virtual cockpit",
+   "MMI touch display",
+   "LED headlights",
+   "Audi pre sense front"
+  ],
+  "variants": [
+   {
+    "name": "Komfort 40 TFSI quattro",
+    "price": 43950,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Progressiv 40 TFSI quattro",
+    "price": 47050,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Technik 40 TFSI quattro",
+    "price": 51650,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/a3/2026/",
+  "freightPdi": 3060,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/2024_Audi_A3_8Y_Sedan_IMG_1019.jpg/1024px-2024_Audi_A3_8Y_Sedan_IMG_1019.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Audi_A3_8Y_Sedan_IMG_1019.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/2022_Audi_A3_interior.jpg/1024px-2022_Audi_A3_interior.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Audi_A3_interior.jpg"
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "A5",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Sedan",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "7-speed S tronic dual-clutch"
+  ],
+  "driveTrain": "AWD",
+  "overview": "The A4's successor: a four-door liftback sedan with a 268 hp 2.0L turbo four, 48V mild-hybrid system and standard quattro all-wheel drive.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder with 48V mild hybrid",
+   "power": "268 hp",
+   "torque": "295 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 9.1,
+   "cargoL": 640,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Liftback hatch body",
+   "quattro all-wheel drive",
+   "48V mild-hybrid system with 24 hp e-motor",
+   "Audi virtual cockpit plus",
+   "Matrix LED headlights (available)"
+  ],
+  "variants": [
+   {
+    "name": "A5 TFSI",
+    "price": 59100,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.1
+   },
+   {
+    "name": "Progressiv",
+    "price": 63750,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.1
+   },
+   {
+    "name": "Technik",
+    "price": 66550,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.1
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/a5/",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Audi_A5_B10_DSC_7178.jpg/1024px-Audi_A5_B10_DSC_7178.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7178.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "Q3",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "7-speed S tronic dual-clutch"
+  ],
+  "driveTrain": "AWD",
+  "overview": "All-new third-generation Q3 for 2026: 255 hp 2.0L turbo four, 7-speed dual-clutch, standard quattro and a new Android Automotive-based cabin. The Komfort trims were dropped in Canada.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder",
+   "power": "255 hp",
+   "torque": "273 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 9.6,
+   "cargoL": 488,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "quattro all-wheel drive",
+   "11.9-inch driver display and 12.8-inch touchscreen",
+   "Leather upholstery standard",
+   "Panoramic sunroof",
+   "Micro-LED headlamps"
+  ],
+  "variants": [
+   {
+    "name": "Progressiv",
+    "price": 51800,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.6
+   },
+   {
+    "name": "Technik",
+    "price": 55100,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "7-speed S tronic",
+    "fuelEconomyL100km": 9.6
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/q3/",
+  "freightPdi": 3060,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Audi_Q3_FJ_IAA_2025_DSC_2505.jpg/1024px-Audi_Q3_FJ_IAA_2025_DSC_2505.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Audi_Q3_FJ_IAA_2025_DSC_2505.jpg",
+  "interiorImage": null,
+  "interiorCredit": null,
+  "interiorLicense": null,
+  "interiorPage": null
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "Q7",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "transmissions": [
+   "8-speed Tiptronic automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Audi's three-row midsize SUV with a choice of 45 TFSI four-cylinder or 55 TFSI V6 (48V mild hybrid) power and standard quattro. An all-new third-generation Q7 also arrives for 2027 from $94,400.",
+  "keySpecs": {
+   "engine": "2.0L turbo 4-cylinder (45 TFSI) / 3.0L turbo V6 mild hybrid (55 TFSI)",
+   "power": "261 hp (45 TFSI) / 335 hp (55 TFSI)",
+   "torque": "273 lb-ft (45 TFSI) / 369 lb-ft (55 TFSI)",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.7,
+   "cargoL": 402,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Three-row seating for seven",
+   "quattro all-wheel drive",
+   "Audi virtual cockpit",
+   "Panoramic sunroof",
+   "Towing capacity up to 7,700 lb"
+  ],
+  "variants": [
+   {
+    "name": "Komfort 45 TFSI",
+    "price": 77815,
+    "priceType": "msrp",
+    "engine": "2.0L turbo 4-cylinder",
+    "fuel": "Gasoline",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 10.7
+   },
+   {
+    "name": "Komfort 55 TFSI",
+    "price": 82815,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 11.7
+   },
+   {
+    "name": "Progressiv 55 TFSI",
+    "price": 87865,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 11.7
+   },
+   {
+    "name": "Technik 55 TFSI",
+    "price": 95065,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 11.7
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "Audi Lauzon / Audi Trois-Rivières (Audi Canada MSRP) and AutoTrader Canada",
+  "sourceUrl": "https://blogue.audi3rivieres.com/en/audi-q7-sq7-price-specs/",
+  "freightPdi": 2850,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2025_Audi_Q7_%284M%29_DSC_7473.jpg/1024px-2025_Audi_Q7_%284M%29_DSC_7473.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Audi_Q7_(4M)_DSC_7473.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019_Audi_Q7_facelift_Interior.jpg/1024px-2019_Audi_Q7_facelift_Interior.jpg",
+  "interiorCredit": "Vauxford",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2019_Audi_Q7_facelift_Interior.jpg"
+ },
+ {
+  "manufacturer": "Audi",
+  "model": "Q8",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "transmissions": [
+   "8-speed Tiptronic automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Audi's flagship SUV coupe with a 335 hp 3.0L turbo V6 and 48V mild-hybrid system, standard quattro all-wheel drive and adaptive air suspension.",
+  "keySpecs": {
+   "engine": "3.0L turbo V6 with 48V mild hybrid",
+   "power": "335 hp",
+   "torque": "369 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 12.2,
+   "cargoL": 605,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "quattro all-wheel drive",
+   "Adaptive air suspension",
+   "Dual-touchscreen MMI cabin",
+   "Panoramic sunroof",
+   "Bang & Olufsen 3D sound (available)"
+  ],
+  "variants": [
+   {
+    "name": "Progressiv 55 TFSI",
+    "price": 94300,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 12.2
+   },
+   {
+    "name": "Technik 55 TFSI",
+    "price": 102000,
+    "priceType": "msrp",
+    "engine": "3.0L turbo V6 mild hybrid",
+    "fuel": "Hybrid",
+    "transmission": "8-speed Tiptronic",
+    "fuelEconomyL100km": 12.2
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "sourceName": "AutoTrader Canada (2026 Q8 trim data)",
+  "sourceUrl": "https://www.autotrader.ca/research/audi/q8/2026/",
+  "freightPdi": null,
+  "colours": [],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Audi_Q8_Facelift_DSC_7380.jpg/1024px-Audi_Q8_Facelift_DSC_7380.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Audi_Q8_Facelift_DSC_7380.jpg",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2021_Audi_Q8_interior.jpg/1024px-2021_Audi_Q8_interior.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2021_Audi_Q8_interior.jpg"
+ },
+ {
+  "bodyType": "Sedan",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "BMW Curved Display with Operating System 8.5",
+   "xDrive all-wheel drive standard",
+   "Plug-in hybrid 550e available",
+   "Harman Kardon audio",
+   "Driving Assistant available"
+  ],
+  "freightPdi": 2520,
+  "fuelTypes": [
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/BMW_5_SERIES_LWB_SEDAN_%28BMW_G38%29_China.jpg/1024px-BMW_5_SERIES_LWB_SEDAN_%28BMW_G38%29_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_5_SERIES_LWB_SEDAN_(BMW_G38)_China.jpg",
+  "interiorCredit": "Damian B Oh",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/BMW_G60E_i5_Espresso_Brown_%281%29.jpg/1024px-BMW_G60E_i5_Espresso_Brown_%281%29.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:BMW_G60E_i5_Espresso_Brown_(1).jpg",
+  "keySpecs": {
+   "cargoL": 520,
+   "engine": "2.0L turbo 4-cylinder mild hybrid (3.0L inline-6 on 540i/550e)",
+   "fuelEconomyL100km": 7.9,
+   "groundClearanceMm": null,
+   "power": "255 hp (483 hp 550e; 375 hp 540i)",
+   "safetyRating": null,
+   "torque": "295 lb-ft (516 lb-ft 550e; 398 lb-ft 540i)"
+  },
+  "manufacturer": "BMW",
+  "model": "5 Series",
+  "overview": "Executive sedan (G60) sold in Canada with mild-hybrid gasoline and plug-in hybrid powertrains, including the limited 540i xDrive Legacy Edition (151 units for Canada, per BMW Group Canada). The all-electric i5 is a separate model line and is not included here.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada / BMW Group Canada release via BMW Toronto (manufacturer page is configurator-based and could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/bmw/5-series/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder mild hybrid, 255 hp, 295 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 7.9,
+    "name": "530i xDrive",
+    "price": 72900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "3.0L inline-6 plug-in hybrid, 483 hp, 516 lb-ft",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "550e xDrive",
+    "price": 85900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "3.0L turbo inline-6 mild hybrid, 375 hp, 398 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "540i xDrive Legacy Edition",
+    "price": 94500,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "BMW Curved Display with Operating System 9",
+   "xDrive all-wheel drive standard",
+   "Power tailgate",
+   "Panoramic sunroof available",
+   "Harman Kardon audio available"
+  ],
+  "freightPdi": 2520,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/BMW_U11_X1_M35i_DSC_9809.jpg/1024px-BMW_U11_X1_M35i_DSC_9809.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_U11_X1_M35i_DSC_9809.jpg",
+  "interiorCredit": "Pixelatedfacealex",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/BMW_X1_U11_Interior1.jpg/1024px-BMW_X1_U11_Interior1.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:BMW_X1_U11_Interior1.jpg",
+  "keySpecs": {
+   "cargoL": 476,
+   "engine": "2.0L turbocharged 4-cylinder",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "241 hp (312 hp M35i)",
+   "safetyRating": null,
+   "torque": "295 lb-ft"
+  },
+  "manufacturer": "BMW",
+  "model": "X1",
+  "overview": "BMW's entry luxury SUV (U11 generation). Canada gets the xDrive28i, an M Sport Edition and the M35i; the electric iX1 is not sold in Canada. 2027 models are reaching dealers but Canadian 2027 pricing was not published at verification.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (manufacturer page is configurator-based and could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/bmw/x1/",
+  "status": "current",
+  "transmissions": [
+   "7-speed dual-clutch automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder, 241 hp, 295 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "xDrive28i",
+    "price": 50900,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 241 hp, 295 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "xDrive28i M Sport Edition",
+    "price": 59100,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 312 hp, 295 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "M35i xDrive",
+    "price": 60900,
+    "priceType": "msrp",
+    "transmission": "7-speed dual-clutch automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "xDrive all-wheel drive standard",
+   "BMW Curved Display",
+   "Plug-in hybrid xDrive50e with electric-only driving",
+   "Optional third-row seating",
+   "Air suspension available"
+  ],
+  "freightPdi": 2520,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/BMW_X5_%28G05%29_China.jpg/1024px-BMW_X5_%28G05%29_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_X5_(G05)_China.jpg",
+  "interiorCredit": "User3204",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/2020_BMW_X5_%28G05%29_interior.jpg/1024px-2020_BMW_X5_%28G05%29_interior.jpg",
+  "interiorLicense": "CC0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg",
+  "keySpecs": {
+   "cargoL": 645,
+   "engine": "3.0L turbo inline-6 mild hybrid (4.4L twin-turbo V8 on M60i/M)",
+   "fuelEconomyL100km": 9.4,
+   "groundClearanceMm": null,
+   "power": "375 hp (523 hp M60i; 617 hp X5 M Competition)",
+   "safetyRating": null,
+   "torque": "398 lb-ft (553 lb-ft M60i/M)"
+  },
+  "manufacturer": "BMW",
+  "model": "X5",
+  "overview": "Midsize luxury SUV (G05). An all-new fifth-generation 2027 X5 arrived in Canada in October 2026 (X5 40 xDrive, $95,500), but only that one trim is priced so far; the complete verified range below is the 2026 lineup. Optional third row available on some trims.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (manufacturer page is configurator-based and could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/bmw/x5/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L turbo inline-6 mild hybrid, 375 hp, 398 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.4,
+    "name": "xDrive40i",
+    "price": 89900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "3.0L turbo inline-6 plug-in hybrid, 483 hp, 516 lb-ft",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "xDrive50e",
+    "price": 95900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "4.4L twin-turbo V8 mild hybrid, 523 hp, 553 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 12.3,
+    "name": "M60i xDrive",
+    "price": 113900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "4.4L twin-turbo V8 mild hybrid, 617 hp, 553 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 15.8,
+    "name": "X5 M Competition",
+    "price": 153900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Three-row seating, 7 seats (6 optional)",
+   "BMW Curved Display",
+   "Two-axle air suspension standard",
+   "Panoramic glass roof",
+   "xDrive all-wheel drive standard"
+  ],
+  "freightPdi": 2520,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/BMW_G07_X7_M60i_1X7A7226.jpg/1024px-BMW_G07_X7_M60i_1X7A7226.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:BMW_G07_X7_M60i_1X7A7226.jpg",
+  "interiorCredit": "Pixelatedfacealex",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2025_BMW_X7_M60i_Interior.jpg/1024px-2025_BMW_X7_M60i_Interior.jpg",
+  "interiorLicense": "CC BY 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2025_BMW_X7_M60i_Interior.jpg",
+  "keySpecs": {
+   "cargoL": 326,
+   "engine": "3.0L turbo inline-6 mild hybrid (4.4L twin-turbo V8 on M60i/Alpina XB7)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "375 hp (523 hp M60i; 631 hp Alpina XB7)",
+   "safetyRating": null,
+   "torque": "383 lb-ft (553 lb-ft M60i; 590 lb-ft Alpina)"
+  },
+  "manufacturer": "BMW",
+  "model": "X7",
+  "overview": "BMW's largest SUV (G07) with standard three-row seating for seven (six-seat captain's chair layout optional). All versions use mild-hybrid powertrains; the range tops out with the Alpina XB7.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 7,
+  "sourceName": "The Car Guide via AutoTrader Canada (manufacturer page is configurator-based and could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/bmw/x7/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L turbo inline-6 mild hybrid, 375 hp, 383 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "xDrive40i",
+    "price": 116900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "4.4L twin-turbo V8 mild hybrid, 523 hp, 553 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "M60i xDrive",
+    "price": 138900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "4.4L twin-turbo V8 mild hybrid, 631 hp, 590 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Alpina XB7",
+    "price": 182900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Electric range up to approx. 586 km (xDrive60)",
+   "Dual-motor xDrive all-wheel drive",
+   "BMW Curved Display",
+   "DC fast charging",
+   "Heat pump standard"
+  ],
+  "freightPdi": 2555,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2025_BMW_iX_DSC_2685.jpg/1024px-2025_BMW_iX_DSC_2685.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_BMW_iX_DSC_2685.jpg",
+  "interiorCredit": "Mariordo (Mario Roberto Durán Ortiz)",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/BMW_iX_Dashboard_CRI_04_2022_5612.jpg/1024px-BMW_iX_Dashboard_CRI_04_2022_5612.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:BMW_iX_Dashboard_CRI_04_2022_5612.jpg",
+  "keySpecs": {
+   "cargoL": 500,
+   "engine": "Dual electric motors (single motor equivalent figures vary by trim)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "402 hp (536 hp xDrive60; 650 hp M70)",
+   "safetyRating": null,
+   "torque": "443 lb-ft (564 lb-ft xDrive60; 811 lb-ft M70)"
+  },
+  "manufacturer": "BMW",
+  "model": "iX",
+  "overview": "BMW's flagship electric SUV, refreshed for 2026 with more power and range (up to about 586 km on xDrive60). BMW Canada has indicated the iX will not return for another model year in Canada, so 2026 is the final year, sold from inventory.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "Unhaggle / AutoTrader Canada 2026 iX trim data (manufacturer page is configurator-based and could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/bmw/ix/",
+  "status": "current",
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Dual electric motors, 402 hp, 443 lb-ft, range up to 502 km",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "xDrive45",
+    "price": 89900,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 536 hp, 564 lb-ft, range up to 586 km",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "xDrive60",
+    "price": 94900,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 536 hp, 564 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "xDrive60 M Sport Edition",
+    "price": 112500,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 650 hp, 811 lb-ft, range approx. 488 km",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "M70 xDrive",
+    "price": 129900,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Sedan",
+  "colours": [],
+  "driveTrain": "RWD",
+  "features": [
+   "33-inch diagonal LED display",
+   "AKG Studio audio system",
+   "UltraView dual-pane sunroof (Premium Luxury)",
+   "Google built-in compatibility",
+   "Super Cruise available on select trims"
+  ],
+  "freightPdi": 2600,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2021_Cadillac_CT5-V%2C_Front_Right_2%2C_11-21-2021.jpg/1024px-2021_Cadillac_CT5-V%2C_Front_Right_2%2C_11-21-2021.jpg",
+  "imageCredit": "Elise240SX",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2021_Cadillac_CT5-V,_Front_Right_2,_11-21-2021.jpg",
+  "interiorCredit": null,
+  "interiorImage": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "keySpecs": {
+   "cargoL": 337,
+   "engine": "2.0L turbo 4-cylinder (3.0L twin-turbo V6 optional; 6.2L supercharged V8 on Blackwing)",
+   "fuelEconomyL100km": 9.0,
+   "groundClearanceMm": null,
+   "power": "237 hp (335 hp V6; 360 hp CT5-V; 668 hp Blackwing)",
+   "safetyRating": null,
+   "torque": "258 lb-ft (405 lb-ft V6/V; 659 lb-ft Blackwing)"
+  },
+  "manufacturer": "Cadillac",
+  "model": "CT5",
+  "overview": "Cadillac's midsize luxury sport sedan, refreshed for 2025. Premium Luxury and Sport use a 2.0L turbo four (a 3.0L twin-turbo V6 is optional on Premium Luxury); the CT5-V steps up to the 360 hp V6 and the hand-built CT5-V Blackwing tops the range with a 668 hp supercharged V8 and an available manual gearbox. AWD is a $2,500 option on Premium Luxury/Sport. Prices verified from CarGurus Canada (citing Cadillac Canada list prices) and Canadian dealer build pages.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "CarGurus Canada research (Cadillac Canada list prices) and MacDonald Cadillac / Steele Cadillac dealer build pages",
+  "sourceUrl": "https://www.cargurus.ca/research/articles/2026-cadillac-ct5-price-specs-and-release-date",
+  "status": "current",
+  "transmissions": [
+   "10-speed automatic",
+   "6-speed manual"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder, 237 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.0,
+    "name": "Premium Luxury",
+    "price": 57799,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 237 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.0,
+    "name": "Sport",
+    "price": 57799,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 237 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.6,
+    "name": "Premium Luxury AWD",
+    "price": 60299,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 237 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.6,
+    "name": "Sport AWD",
+    "price": 60299,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo V6, 335 hp, 405 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Premium Luxury V6",
+    "price": 62174,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo V6, 360 hp, 405 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "CT5-V",
+    "price": 70499,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "6.2L supercharged V8, 668 hp, 659 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "CT5-V Blackwing",
+    "price": 111599,
+    "priceType": "msrp",
+    "transmission": "6-speed manual"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Cadillac Smart System safety suite",
+   "Panoramic sunroof available",
+   "Hands-free power liftgate available",
+   "Bose audio available",
+   "Heated front seats standard"
+  ],
+  "freightPdi": 2600,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2020_Cadillac_XT5_au_SIAM_2020.jpg/1024px-2020_Cadillac_XT5_au_SIAM_2020.jpg",
+  "imageCredit": "Bull-Doser",
+  "imageLicense": "Public domain",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2020_Cadillac_XT5_au_SIAM_2020.jpg",
+  "interiorCredit": null,
+  "interiorImage": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "keySpecs": {
+   "cargoL": 861,
+   "engine": "2.0L turbo 4-cylinder (3.6L V6 on Sport)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "235 hp (310 hp V6)",
+   "safetyRating": null,
+   "torque": "258 lb-ft (271 lb-ft V6)"
+  },
+  "manufacturer": "Cadillac",
+  "model": "XT5",
+  "overview": "Two-row midsize luxury SUV in its final years of the current generation (a redesigned XT5 follows for 2027). Luxury is offered with FWD or AWD; Premium Luxury and Sport are AWD. The 2.0L turbo four is standard, with a 3.6L V6 available on Premium Luxury and standard on Sport.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada / Steele Cadillac (manufacturer page could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/cadillac/xt5/",
+  "status": "current",
+  "transmissions": [
+   "9-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder, 235 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Luxury",
+    "price": 51199,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 235 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Luxury AWD",
+    "price": 53699,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder, 235 hp, 258 lb-ft (3.6L V6 available)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Premium Luxury AWD",
+    "price": 62799,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.6L V6, 310 hp, 271 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Sport AWD",
+    "price": 69999,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "RWD",
+  "features": [
+   "33-inch diagonal LED display",
+   "Super Cruise hands-free driving available",
+   "AKG Studio 19-speaker audio available",
+   "Google built-in",
+   "DC fast charging"
+  ],
+  "freightPdi": 2600,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cadillac_Lyriq%2C_Auto_2024%2C_Zurich_%28PANA0503%29.jpg/1024px-Cadillac_Lyriq%2C_Auto_2024%2C_Zurich_%28PANA0503%29.jpg",
+  "imageCredit": "Matti Blume",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Cadillac_Lyriq,_Auto_2024,_Zurich_(PANA0503).jpg",
+  "interiorCredit": "Damian B Oh",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Cadillac_Lyriq_L233_Oxford_Stone_%282%29.jpg/1024px-Cadillac_Lyriq_L233_Oxford_Stone_%282%29.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Cadillac_Lyriq_L233_Oxford_Stone_(2).jpg",
+  "keySpecs": {
+   "cargoL": 793,
+   "engine": "Single or dual electric motors, Ultium battery",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "365 hp RWD (515 hp AWD; 615 hp Lyriq-V)",
+   "safetyRating": null,
+   "torque": "325 lb-ft RWD (450 lb-ft AWD)"
+  },
+  "manufacturer": "Cadillac",
+  "model": "Lyriq",
+  "overview": "Cadillac's midsize electric luxury SUV on the Ultium platform, offered in Luxury, Sport, Premium and Signature tiers with rear- or all-wheel drive, plus the 615 hp Lyriq-V performance flagship.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (manufacturer page could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/cadillac/lyriq/",
+  "status": "current",
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Single electric motor, 365 hp, 325 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Luxury RWD",
+    "price": 70399,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Single electric motor, 365 hp, 325 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Sport RWD",
+    "price": 70399,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 515 hp, 450 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Luxury AWD",
+    "price": 74899,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 515 hp, 450 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Sport AWD",
+    "price": 74899,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 515 hp, 450 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium Luxury AWD",
+    "price": 78999,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 515 hp, 450 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium Sport AWD",
+    "price": 78999,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 515 hp, 450 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Signature Luxury AWD",
+    "price": 84499,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 515 hp, 450 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Signature Sport AWD",
+    "price": 84499,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 615 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Lyriq-V AWD",
+    "price": 91299,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 615 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Lyriq-V Premium AWD",
+    "price": 97399,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "RWD",
+  "features": [
+   "33-inch diagonal LED display",
+   "Super Cruise standard",
+   "AKG 19-speaker audio",
+   "Google built-in",
+   "DC fast charging"
+  ],
+  "freightPdi": 2600,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2025_Cadillac_Optiq%2C_front_5.3.25.jpg/1024px-2025_Cadillac_Optiq%2C_front_5.3.25.jpg",
+  "imageCredit": "Kevauto",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Cadillac_Optiq,_front_5.3.25.jpg",
+  "interiorCredit": null,
+  "interiorImage": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "keySpecs": {
+   "cargoL": 736,
+   "engine": "Single or dual electric motors, Ultium battery",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "315 hp RWD (519 hp Optiq-V)",
+   "safetyRating": null,
+   "torque": null
+  },
+  "manufacturer": "Cadillac",
+  "model": "Optiq",
+  "overview": "Cadillac's compact electric luxury SUV and the brand's entry EV, with Luxury, Sport, Premium Luxury and Premium Sport trims in rear- or all-wheel drive, plus the 519 hp Optiq-V. Prices from CarGurus Canada citing Cadillac Canada list prices, cross-checked against The Car Guide specification pages.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "CarGurus Canada research (Cadillac Canada list prices) / The Car Guide specifications",
+  "sourceUrl": "https://www.cargurus.ca/research/articles/2026-cadillac-optiq-price-specs-and-release-date",
+  "status": "current",
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Single electric motor, 315 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Luxury RWD",
+    "price": 57399,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Single electric motor, 315 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Sport RWD",
+    "price": 57399,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Single electric motor, 315 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium Luxury RWD",
+    "price": 60499,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Single electric motor, 315 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium Sport RWD",
+    "price": 60499,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Luxury AWD",
+    "price": 61899,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Sport AWD",
+    "price": 61899,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium Luxury AWD",
+    "price": 64999,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium Sport AWD",
+    "price": 64999,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 519 hp, 650 lb-ft",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Optiq-V AWD",
+    "price": 78599,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Sedan",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Lexus Safety System+ 3.0",
+   "F SPORT styling available",
+   "Lexus Interface touchscreen display",
+   "Heated and ventilated front seats available",
+   "Mark Levinson audio available"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2021_Lexus_IS_300_AWD%2C_front_3.26.21.jpg/1024px-2021_Lexus_IS_300_AWD%2C_front_3.26.21.jpg",
+  "imageCredit": "Kevauto",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2021_Lexus_IS_300_AWD,_front_3.26.21.jpg",
+  "interiorCredit": "Ethan Llamas",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lexus_IS_350_F_Sport_GSE31_FL3_interior.jpg/1024px-Lexus_IS_350_F_Sport_GSE31_FL3_interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Lexus_IS_350_F_Sport_GSE31_FL3_interior.jpg",
+  "keySpecs": {
+   "cargoL": 306,
+   "engine": "3.5L V6",
+   "fuelEconomyL100km": 10.8,
+   "groundClearanceMm": null,
+   "power": "311 hp",
+   "safetyRating": null,
+   "torque": "280 lb-ft"
+  },
+  "manufacturer": "Lexus",
+  "model": "IS",
+  "overview": "For 2026 the Canadian IS range is a single model: the IS 350 AWD (the IS 300 and IS 500 are gone). Two list-price configurations are published, $56,855 (F SPORT Design) and $57,235. Prices and fuel economy from Ballpark Cars (Lexus Canada list prices); lexus.ca pages could not be read directly.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "Ballpark Cars (Lexus Canada list prices)",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/lexus/is/",
+  "status": "current",
+  "transmissions": [
+   "6-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.5L V6, 311 hp, 280 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.8,
+    "name": "IS 350 AWD F SPORT Design",
+    "price": 56855,
+    "priceType": "msrp",
+    "transmission": "6-speed automatic"
+   },
+   {
+    "engine": "3.5L V6, 311 hp, 280 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.8,
+    "name": "IS 350 AWD",
+    "price": 57235,
+    "priceType": "msrp",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Lexus Safety System+ 3.0",
+   "Lexus Interface with 14-inch touchscreen available",
+   "F SPORT packages available",
+   "Panoramic moonroof available",
+   "Plug-in hybrid NX 450h+ with electric-only driving"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/LEXUS_NX_250_%28NX_260%29_China.jpg/1024px-LEXUS_NX_250_%28NX_260%29_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:LEXUS_NX_250_(NX_260)_China.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Lexus_NX_350h_F_SPORT_2WD_%286AA-AAZH20-AWXLB%28F%29%29_interior.jpg/1024px-Lexus_NX_350h_F_SPORT_2WD_%286AA-AAZH20-AWXLB%28F%29%29_interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Lexus_NX_350h_F_SPORT_2WD_(6AA-AAZH20-AWXLB(F))_interior.jpg",
+  "keySpecs": {
+   "cargoL": 643,
+   "engine": "2.4L turbo 4-cylinder / 2.5L hybrid / 2.5L plug-in hybrid",
+   "fuelEconomyL100km": 9.9,
+   "groundClearanceMm": null,
+   "power": "275 hp (240 hp 350h; 304 hp 450h+)",
+   "safetyRating": null,
+   "torque": "317 lb-ft (350)"
+  },
+  "manufacturer": "Lexus",
+  "model": "NX",
+  "overview": "Compact luxury SUV offered as the gasoline NX 350, hybrid NX 350h and plug-in hybrid NX 450h+, each in several packages (Premium, Luxury, Ultra Luxury, Executive, F SPORT). Variants below are each powertrain's verified starting price from Lexus Canada list-price trackers and The Car Guide data; some higher-package prices were not published in the sources opened.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "Ballpark Cars (Lexus Canada list prices) / The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/lexus/nx/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic",
+   "e-CVT"
+  ],
+  "variants": [
+   {
+    "engine": "2.4L turbo 4-cylinder, 275 hp, 317 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 9.9,
+    "name": "NX 350",
+    "price": 55080,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.5L 4-cylinder hybrid, 240 hp combined",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 6.0,
+    "name": "NX 350h",
+    "price": 58025,
+    "priceType": "msrp",
+    "transmission": "e-CVT"
+   },
+   {
+    "engine": "2.5L 4-cylinder plug-in hybrid, 304 hp combined",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": 6.6,
+    "name": "NX 450h+",
+    "price": 59990,
+    "priceType": "msrp",
+    "transmission": "e-CVT"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Three-row seating for 6 or 7",
+   "Lexus Safety System+ 3.0",
+   "14-inch touchscreen",
+   "F SPORT Performance hybrid available",
+   "Plug-in hybrid TX 550h+ available"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/24_Lexus_TX_350_Luxury.jpg/1024px-24_Lexus_TX_350_Luxury.jpg",
+  "imageCredit": "HJUdall",
+  "imageLicense": "CC0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:24_Lexus_TX_350_Luxury.jpg",
+  "interiorCredit": null,
+  "interiorImage": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "keySpecs": {
+   "cargoL": 572,
+   "engine": "2.4L turbo 4-cylinder (hybrid and plug-in hybrid versions available)",
+   "fuelEconomyL100km": 10.3,
+   "groundClearanceMm": null,
+   "power": "275 hp (366 hp 500h; 404 hp 550h+)",
+   "safetyRating": null,
+   "torque": "317 lb-ft (409 lb-ft 500h)"
+  },
+  "manufacturer": "Lexus",
+  "model": "TX",
+  "overview": "Three-row flagship family SUV. The TX 350 (gasoline) spans $69,855 to $81,484 (F SPORT) across packages; the TX 500h hybrid starts at $85,400; the TX 550h+ plug-in hybrid's Canadian package prices were not published in the sources opened, so it is not listed as a priced variant. Prices from Lexus Canada list-price tracking and The Car Guide data.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 7,
+  "sourceName": "Ballpark Cars (Lexus Canada list prices) / The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/lexus/tx/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic",
+   "6-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.4L turbo 4-cylinder, 275 hp, 317 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.3,
+    "name": "TX 350",
+    "price": 69855,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.4L turbo 4-cylinder, 275 hp, 317 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 10.3,
+    "name": "TX 350 F SPORT",
+    "price": 81484,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.4L turbo 4-cylinder hybrid, 366 hp, 409 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 8.6,
+    "name": "TX 500h",
+    "price": 85400,
+    "priceType": "msrp",
+    "transmission": "6-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Hybrid-only powertrain",
+   "Lexus Safety System+ 3.0",
+   "F SPORT Design and F SPORT packages",
+   "Power back door with kick sensor available",
+   "Heated front seats and steering wheel"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/0_Lexus_UX_250h_1.jpg/1024px-0_Lexus_UX_250h_1.jpg",
+  "imageCredit": "Benespit",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:0_Lexus_UX_250h_1.jpg",
+  "interiorCredit": "AIMHO'S REBELLION 8490s",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2020_Lexus_UX_200_Premium_interior_view_in_Brunei.jpg/1024px-2020_Lexus_UX_200_Premium_interior_view_in_Brunei.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2020_Lexus_UX_200_Premium_interior_view_in_Brunei.jpg",
+  "keySpecs": {
+   "cargoL": 487,
+   "engine": "2.0L 4-cylinder hybrid (fifth-generation hybrid system)",
+   "fuelEconomyL100km": 5.6,
+   "groundClearanceMm": null,
+   "power": "196 hp combined",
+   "safetyRating": null,
+   "torque": "139 lb-ft (engine)"
+  },
+  "manufacturer": "Lexus",
+  "model": "UX",
+  "overview": "Lexus's smallest SUV, sold only as the UX 300h hybrid with standard AWD. Four trims are listed for 2026 (300h, Premium, F SPORT Design, F SPORT), but only the base trim's MSRP was published in the sources opened, so only it is priced below; the others are noted here rather than priced without verification.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (lexus.ca could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/lexus/ux/2026/",
+  "status": "current",
+  "transmissions": [
+   "e-CVT"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L 4-cylinder hybrid, 196 hp combined",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 5.6,
+    "name": "UX 300h",
+    "price": 45045,
+    "priceType": "msrp",
+    "transmission": "e-CVT"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "FWD",
+  "features": [
+   "All-electric, range up to approx. 480 km (350e)",
+   "DIRECT4 all-wheel drive (450e/550e)",
+   "Lexus Safety System+ 3.0",
+   "14-inch touchscreen",
+   "Steer-by-wire available (market dependent)"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/LEXUS_RZ_450e_%28XEBM15%29_China.jpg/1024px-LEXUS_RZ_450e_%28XEBM15%29_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:LEXUS_RZ_450e_(XEBM15)_China.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_interior_of_RZ_450e_PROTOTYPE.jpg/1024px-The_interior_of_RZ_450e_PROTOTYPE.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:The_interior_of_RZ_450e_PROTOTYPE.jpg",
+  "keySpecs": {
+   "cargoL": null,
+   "engine": "Single electric motor (FWD) or dual motors (AWD)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "221 hp (308 hp 450e; 402 hp 550e)",
+   "safetyRating": null,
+   "torque": null
+  },
+  "manufacturer": "Lexus",
+  "model": "RZ",
+  "overview": "Lexus's dedicated battery-electric SUV, updated for 2026 with a new front-wheel-drive RZ 350e, the dual-motor RZ 450e and the 402 hp RZ 550e F SPORT. Prices are starting prices for each powertrain plus the Executive 450e, from The Car Guide data; some package prices were not published in the sources opened.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (lexus.ca could not be read directly)",
+  "sourceUrl": "https://www.autotrader.ca/research/lexus/rz/2026/",
+  "status": "current",
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Single electric motor, 221 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "RZ 350e",
+    "price": 59990,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 308 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "RZ 450e",
+    "price": 66990,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 402 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "RZ 550e F SPORT",
+    "price": 77990,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 308 hp",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "RZ 450e Executive",
+    "price": 82960,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Body-on-frame construction with full-time 4WD",
+   "Overtrail off-road grades available",
+   "14-inch touchscreen",
+   "Torsen limited-slip centre differential",
+   "Seating for up to 7 (grade dependent)"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2024_Lexus_GX_550_Luxury%2B%2C_front_12.8.24.jpg/1024px-2024_Lexus_GX_550_Luxury%2B%2C_front_12.8.24.jpg",
+  "imageCredit": "Kevauto",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Lexus_GX_550_Luxury%2B,_front_12.8.24.jpg",
+  "interiorCredit": "Autosdeprimera",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/2024_Lexus_GX_550_Luxury%2B_%28United_States%29_interior.png/1024px-2024_Lexus_GX_550_Luxury%2B_%28United_States%29_interior.png",
+  "interiorLicense": "CC BY 3.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Lexus_GX_550_Luxury%2B_(United_States)_interior.png",
+  "keySpecs": {
+   "cargoL": null,
+   "engine": "3.4L twin-turbo V6",
+   "fuelEconomyL100km": 13.5,
+   "groundClearanceMm": 221,
+   "power": "349 hp",
+   "safetyRating": null,
+   "torque": "479 lb-ft"
+  },
+  "manufacturer": "Lexus",
+  "model": "GX",
+  "overview": "Body-on-frame luxury off-road SUV (GX 550), sold in Signature, Premium, Luxury, Executive and Overtrail grades. The two verified Lexus Canada list-price configurations are shown below ($87,390 and $88,785); higher-grade prices were not published in the sources opened.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 7,
+  "sourceName": "Ballpark Cars (Lexus Canada list prices)",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/lexus/gx/",
+  "status": "current",
+  "transmissions": [
+   "10-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.4L twin-turbo V6, 349 hp, 479 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.5,
+    "name": "GX 550 Signature",
+    "price": 87390,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   },
+   {
+    "engine": "3.4L twin-turbo V6, 349 hp, 479 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": 13.5,
+    "name": "GX 550 Premium",
+    "price": 88785,
+    "priceType": "msrp",
+    "transmission": "10-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Sedan",
+  "colours": [],
+  "driveTrain": "RWD",
+  "features": [
+   "800-volt architecture with up to 320 kW DC fast charging",
+   "85 kWh battery, range up to approx. 602 km (250+)",
+   "MBUX with MB.OS and AI assistant",
+   "Panoramic glass roof standard",
+   "Two-speed transmission"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Mercedes-Benz_CLA_250%2B_Coup%C3%A9_%28C174%2C_2025%29_%2854837710776%29.jpg/1024px-Mercedes-Benz_CLA_250%2B_Coup%C3%A9_%28C174%2C_2025%29_%2854837710776%29.jpg",
+  "imageCredit": "Charles from Port Chester, New York",
+  "imageLicense": "CC0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2025)_(54837710776).jpg",
+  "interiorCredit": null,
+  "interiorImage": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "keySpecs": {
+   "cargoL": 405,
+   "engine": "Single electric motor (250+) / dual motors (350 4MATIC), 85 kWh battery",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "268 hp (349 hp 350 4MATIC)",
+   "safetyRating": null,
+   "torque": "247 lb-ft (380 lb-ft 350 4MATIC)"
+  },
+  "manufacturer": "Mercedes-Benz",
+  "model": "CLA",
+  "overview": "The all-new CLA with EQ Technology is Mercedes-Benz's electric entry model in Canada, sold as the rear-drive CLA 250+ and dual-motor CLA 350 4MATIC with up to roughly 602 km of range. The outgoing gasoline CLA coupe (CLA 250, AMG CLA 35/45 S) also remains on sale for 2026, but its base MSRPs could not be verified from an opened page, so only the electric models are priced here. Prices from a Mercedes-Benz Canada dealer price table (Mercedes-Benz Brampton).",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "Mercedes-Benz Brampton (dealer) Canadian CLA price table; mercedes-benz.ca could not be read directly",
+  "sourceUrl": "https://www.mercedes-benz-brampton.ca/en/news/view/why-the-2027-mercedes-benz-cla-won-car-of-the-year-2026-602-km-of-range-and-320-kw-charging/171544",
+  "status": "current",
+  "transmissions": [
+   "2-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Single electric motor, 268 hp, 247 lb-ft, range up to 602 km",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "CLA 250+ Electric",
+    "price": 49900,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual electric motors, 349 hp, 380 lb-ft, range up to 502 km",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "CLA 350 4MATIC Electric",
+    "price": 55900,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "4MATIC all-wheel drive",
+   "MBUX infotainment",
+   "Panoramic roof available",
+   "AMG Line available",
+   "Heated front seats"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/MERCEDES-BENZ_GLA_%28H247%29_China.jpg/1024px-MERCEDES-BENZ_GLA_%28H247%29_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLA_(H247)_China.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mercedes-AMG_GLA_35_4MATIC_%28H247%29_interior.jpg/1024px-Mercedes-AMG_GLA_35_4MATIC_%28H247%29_interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLA_35_4MATIC_(H247)_interior.jpg",
+  "keySpecs": {
+   "cargoL": 435,
+   "engine": "2.0L turbo 4-cylinder mild hybrid",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "221 hp (302 hp AMG GLA 35)",
+   "safetyRating": null,
+   "torque": "258 lb-ft (295 lb-ft AMG GLA 35)"
+  },
+  "manufacturer": "Mercedes-Benz",
+  "model": "GLA",
+  "overview": "Subcompact luxury SUV (H247). Two trims for 2026: the GLA 250 4MATIC and the AMG GLA 35, both with 2.0L turbo mild-hybrid power and 8-speed dual-clutch gearboxes.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (mercedes-benz.ca does not publish prices online)",
+  "sourceUrl": "https://www.autotrader.ca/research/mercedes-benz/gla/2026/",
+  "status": "current",
+  "transmissions": [
+   "8-speed dual-clutch automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder mild hybrid, 221 hp, 258 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "GLA 250 4MATIC",
+    "price": 44500,
+    "priceType": "msrp",
+    "transmission": "8-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder mild hybrid, 302 hp, 295 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "AMG GLA 35 4MATIC",
+    "price": 63700,
+    "priceType": "msrp",
+    "transmission": "8-speed dual-clutch automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Optional third-row seating (7 seats)",
+   "4MATIC all-wheel drive",
+   "MBUX infotainment",
+   "Power tailgate",
+   "AMG Line available"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/MERCEDES-BENZ_GLB_China.jpg/1024px-MERCEDES-BENZ_GLB_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_GLB_China.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2022_Mercedes-Benz_GLB_interior.jpg/1024px-2022_Mercedes-Benz_GLB_interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Mercedes-Benz_GLB_interior.jpg",
+  "keySpecs": {
+   "cargoL": 620,
+   "engine": "2.0L turbo 4-cylinder (mild hybrid on AMG GLB 35)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "221 hp (302 hp AMG GLB 35)",
+   "safetyRating": null,
+   "torque": "258 lb-ft (295 lb-ft AMG GLB 35)"
+  },
+  "manufacturer": "Mercedes-Benz",
+  "model": "GLB",
+  "overview": "Boxy compact SUV (X247) with an optional third row for seven seats. Two trims for 2026: GLB 250 4MATIC and AMG GLB 35, both all-wheel drive with 8-speed dual-clutch gearboxes.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (mercedes-benz.ca does not publish prices online)",
+  "sourceUrl": "https://www.autotrader.ca/research/mercedes-benz/glb/2026/",
+  "status": "current",
+  "transmissions": [
+   "8-speed dual-clutch automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder, 221 hp, 258 lb-ft",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "GLB 250 4MATIC",
+    "price": 48900,
+    "priceType": "msrp",
+    "transmission": "8-speed dual-clutch automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder mild hybrid, 302 hp, 295 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "AMG GLB 35 4MATIC",
+    "price": 69650,
+    "priceType": "msrp",
+    "transmission": "8-speed dual-clutch automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "4MATIC all-wheel drive standard",
+   "Optional third-row seating",
+   "MBUX with dual 12.3-inch displays",
+   "GLE 450e plug-in hybrid with approx. 79 km electric range",
+   "Towing up to 3,493 kg (450/450e/580)"
+  ],
+  "freightPdi": 4050,
+  "fuelTypes": [
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2023_Mercedes-AMG_GLE_53_4MATIC_1X7A7376.jpg/1024px-2023_Mercedes-AMG_GLE_53_4MATIC_1X7A7376.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_GLE_53_4MATIC_1X7A7376.jpg",
+  "interiorCredit": "deathpallie325",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/2022_Mercedes-Benz_GLE63_AMG_interior.jpg/1024px-2022_Mercedes-Benz_GLE63_AMG_interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2022_Mercedes-Benz_GLE63_AMG_interior.jpg",
+  "keySpecs": {
+   "cargoL": 892,
+   "engine": "2.0L turbo four / 3.0L inline-6 / 4.0L V8, all mild hybrid; plug-in hybrid 450e",
+   "fuelEconomyL100km": 10.8,
+   "groundClearanceMm": null,
+   "power": "255 hp (375 hp 450; 510 hp 580; 603 hp AMG 63 S)",
+   "safetyRating": null,
+   "torque": "295 lb-ft (369 lb-ft 450; 538 lb-ft 580)"
+  },
+  "manufacturer": "Mercedes-Benz",
+  "model": "GLE",
+  "overview": "Midsize luxury SUV (and sloped-roof GLE Coupe), built in Alabama. The 2026 range adds a V8 GLE 580 in Canada and includes the GLE 450e plug-in hybrid (79 km electric range). An extensively updated 2027 GLE has been revealed but Canadian 2027 pricing is not yet published. Prices and NRCan figures from The Car Guide via AutoTrader Canada; fees of $4,050 apply on top of MSRP.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (Mercedes-Benz Canada does not publish prices online)",
+  "sourceUrl": "https://www.autotrader.ca/research/mercedes-benz/gle/",
+  "status": "current",
+  "transmissions": [
+   "9-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder mild hybrid, 255 hp, 295 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 10.8,
+    "name": "GLE 350 4MATIC SUV",
+    "price": 85400,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L inline-6 mild hybrid, 375 hp, 369 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.2,
+    "name": "GLE 450 4MATIC SUV",
+    "price": 92800,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo 4-cylinder plug-in hybrid, 381 hp, 479 lb-ft, 79 km electric range",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "GLE 450e 4MATIC SUV",
+    "price": 93400,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L inline-6 mild hybrid, 375 hp, 369 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.2,
+    "name": "GLE 450 4MATIC Coupe",
+    "price": 102800,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 mild hybrid, 510 hp, 538 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 13.4,
+    "name": "GLE 580 4MATIC SUV",
+    "price": 119400,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L inline-6 mild hybrid, 429 hp",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 11.7,
+    "name": "AMG GLE 53 4MATIC+ SUV",
+    "price": 119400,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L inline-6 mild hybrid, 429 hp",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "AMG GLE 53 4MATIC+ Coupe",
+    "price": 124800,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 mild hybrid, 603 hp",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 14.0,
+    "name": "AMG GLE 63 S 4MATIC+ SUV",
+    "price": 165400,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 mild hybrid, 603 hp",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "AMG GLE 63 S 4MATIC+ Coupe",
+    "price": 172400,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Sedan",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "MBUX Superscreen available",
+   "4MATIC all-wheel drive on every version",
+   "Wagon offered as E 450 All-Terrain and AMG E 53 Hybrid",
+   "Burmester 4D audio available",
+   "Digital Light headlamps available"
+  ],
+  "freightPdi": 3995,
+  "fuelTypes": [
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/MERCEDES-BENZ_E_CLASS_%28W214%29_China.jpg/1024px-MERCEDES-BENZ_E_CLASS_%28W214%29_China.jpg",
+  "imageCredit": "Dinkun Chen",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_E_CLASS_(W214)_China.jpg",
+  "interiorCredit": "Tokumeigakarinoaoshima",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mercedes-AMG_E_53_HYBRID_4MATIC%2B_%28W214%29_interior.jpg/1024px-Mercedes-AMG_E_53_HYBRID_4MATIC%2B_%28W214%29_interior.jpg",
+  "interiorLicense": "CC0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_E_53_HYBRID_4MATIC%2B_(W214)_interior.jpg",
+  "keySpecs": {
+   "cargoL": 360,
+   "engine": "2.0L turbo four or 3.0L turbo six, mild hybrid; AMG E 53 plug-in hybrid",
+   "fuelEconomyL100km": 8.7,
+   "groundClearanceMm": null,
+   "power": "255 hp (375 hp E 450; 577 hp AMG E 53 system)",
+   "safetyRating": null,
+   "torque": "295 lb-ft (369 lb-ft E 450; 553 lb-ft AMG E 53)"
+  },
+  "manufacturer": "Mercedes-Benz",
+  "model": "E-Class",
+  "overview": "Midsize luxury sedan (W214) and wagon. Every 2026 Canadian version has 4MATIC all-wheel drive and a 9-speed automatic; the AMG E 53 Hybrid plug-in (up to 71 km electric range) tops the range in sedan and wagon form. Prices from The Car Guide via AutoTrader Canada; fees of $3,995 apply on top of MSRP for the E 350/E 450/All-Terrain.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (Mercedes-Benz Canada does not publish prices online)",
+  "sourceUrl": "https://www.autotrader.ca/research/mercedes-benz/e-class/",
+  "status": "current",
+  "transmissions": [
+   "9-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbo 4-cylinder mild hybrid, 255 hp, 295 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 8.7,
+    "name": "E 350 4MATIC Sedan",
+    "price": 75550,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L turbo inline-6 mild hybrid, 375 hp, 369 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.4,
+    "name": "E 450 4MATIC Sedan",
+    "price": 85650,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L turbo inline-6 mild hybrid, 375 hp, 369 lb-ft",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.3,
+    "name": "E 450 4MATIC All-Terrain Wagon",
+    "price": 92250,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L turbo inline-6 plug-in hybrid, 577 hp system, 553 lb-ft",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "AMG E 53 Hybrid 4MATIC+ Sedan",
+    "price": 106700,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   },
+   {
+    "engine": "3.0L turbo inline-6 plug-in hybrid, 577 hp system, 553 lb-ft",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "AMG E 53 Hybrid 4MATIC+ Wagon",
+    "price": 109900,
+    "priceType": "msrp",
+    "transmission": "9-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Porsche Active Suspension Management (PASM)",
+   "Two-chamber air suspension on higher trims",
+   "Matrix LED headlights",
+   "Porsche Communication Management with curved OLED instrument cluster",
+   "Available rear-axle steering"
+  ],
+  "freightPdi": 3200,
+  "fuelTypes": [
+   "Gasoline",
+   "Plug-in Hybrid",
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Porsche_Cayenne_%282023%E2%80%93%29_IMG_5392.jpg/1024px-Porsche_Cayenne_%282023%E2%80%93%29_IMG_5392.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(2023%E2%80%93)_IMG_5392.jpg",
+  "interiorCredit": "Vauxford",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2018_Porsche_Cayenne_S_Interior.jpg/1024px-2018_Porsche_Cayenne_S_Interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_S_Interior.jpg",
+  "keySpecs": {
+   "cargoL": 772,
+   "engine": "3.0L turbocharged V6 (base); V8, plug-in hybrid and electric powertrains available",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "348 hp (Cayenne)",
+   "safetyRating": null,
+   "torque": "368 lb-ft (Cayenne)"
+  },
+  "manufacturer": "Porsche",
+  "model": "Cayenne",
+  "overview": "Porsche Canada has moved to the 2027 Cayenne lineup, which adds the fully electric Cayenne and Cayenne Turbo alongside the V6 and V8 gas and plug-in hybrid models. Prices below are the standard SUV body; most variants are also offered as a Coupé at higher prices.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "Ballpark Cars (manufacturer list-price tracker; Porsche Canada configurator does not publish a readable price list) — corroborated by The Car Guide via AutoTrader Canada",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/porsche/cayenne/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic (Tiptronic S)",
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L turbocharged V6",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne",
+    "price": 96400,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "3.0L turbocharged V6 plug-in hybrid (463 hp combined)",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne E-Hybrid",
+    "price": 112700,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 (468 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne S",
+    "price": 115600,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "V6 plug-in hybrid (512 hp combined)",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne S E-Hybrid",
+    "price": 121200,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric (402 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne Electric",
+    "price": 131300,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 (493 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne GTS",
+    "price": 139200,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric (up to 1,139 hp with Launch Control)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne Turbo Electric",
+    "price": 178300,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 plug-in hybrid (729 hp combined)",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne Turbo E-Hybrid",
+    "price": 184000,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "4.0L twin-turbo V8 (650 hp, Coupé only)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Cayenne Turbo GT",
+    "price": 231400,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2027
+ },
+ {
+  "bodyType": "Sedan",
+  "colours": [],
+  "driveTrain": "AWD (RWD on base Taycan)",
+  "features": [
+   "800-volt architecture with DC fast charging up to 320 kW",
+   "Porsche InnoDrive adaptive cruise control (available)",
+   "Curved 16.8-inch instrument display",
+   "Available passenger display",
+   "Air suspension standard on most trims"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg/1024px-2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg",
+  "interiorCredit": "Aos.1905",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Porsche_Taycan_GTS_%28interior%29_%28taken_in_2022%29_%28Kyoto%2C_Japan%29.jpg/1024px-Porsche_Taycan_GTS_%28interior%29_%28taken_in_2022%29_%28Kyoto%2C_Japan%29.jpg",
+  "interiorLicense": "CC BY 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_GTS_(interior)_(taken_in_2022)_(Kyoto,_Japan).jpg",
+  "keySpecs": {
+   "cargoL": 407,
+   "engine": "Dual-motor electric (single-motor RWD on base Taycan)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "Up to 598 hp with Launch Control (Taycan 4S)",
+   "safetyRating": null,
+   "torque": null
+  },
+  "manufacturer": "Porsche",
+  "model": "Taycan",
+  "overview": "Facelifted (J1 II) all-electric Taycan sedan, also offered as the Cross Turismo wagon. Canadian prices verified below for the 4S and up; the base rear-wheel-drive Taycan and Taycan 4 are also sold in Canada but their base MSRPs were not published in sources that could be opened, so they are not priced here.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 4,
+  "sourceName": "Ballpark Cars (manufacturer list-price tracker; Porsche Canada configurator does not publish a readable price list)",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/porsche/taycan/",
+  "status": "current",
+  "transmissions": [
+   "2-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan 4S",
+    "price": 142600,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan 4S Cross Turismo",
+    "price": 143100,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan GTS",
+    "price": 167800,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan Turbo",
+    "price": 197900,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan Turbo S",
+    "price": 236700,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan Turbo GT",
+    "price": 270700,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Taycan Turbo GT with Weissach Package",
+    "price": 270700,
+    "priceType": "msrp",
+    "transmission": "2-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Coupe",
+  "colours": [],
+  "driveTrain": "RWD / AWD (model dependent)",
+  "features": [
+   "Rear-engine layout with rear- or all-wheel drive",
+   "Porsche Active Suspension Management (PASM)",
+   "12.6-inch curved digital instrument cluster (992.2)",
+   "Available front-axle lift system",
+   "Sport Chrono package available across the range"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Gasoline",
+   "Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Porsche_992_Carrera_4_GTS_1X7A7209.jpg/1024px-Porsche_992_Carrera_4_GTS_1X7A7209.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_4_GTS_1X7A7209.jpg",
+  "interiorCredit": null,
+  "interiorImage": null,
+  "interiorLicense": null,
+  "interiorPage": null,
+  "keySpecs": {
+   "cargoL": 135,
+   "engine": "3.0L twin-turbo flat-6 (Carrera)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "394 hp (Carrera)",
+   "safetyRating": null,
+   "torque": "331 lb-ft (Carrera)"
+  },
+  "manufacturer": "Porsche",
+  "model": "911",
+  "overview": "The 992-generation 911 range spans the Carrera coupe and cabriolet to the T-Hybrid GTS and Turbo S, the Targa, and the track-focused GT3. Principal Canadian variants are listed; the full lineup includes additional cabriolet, Targa and GT3 Touring configurations.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 4,
+  "sourceName": "Ballpark Cars (manufacturer list-price tracker; Porsche Canada configurator does not publish a readable price list)",
+  "sourceUrl": "https://cars.ballparkmath.ca/ca/porsche/911/",
+  "status": "current",
+  "transmissions": [
+   "8-speed PDK automatic",
+   "6-speed manual",
+   "7-speed PDK automatic"
+  ],
+  "variants": [
+   {
+    "engine": "3.0L twin-turbo flat-6 (394 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Carrera",
+    "price": 144900,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo flat-6 (394 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Carrera T",
+    "price": 155800,
+    "priceType": "msrp",
+    "transmission": "6-speed manual"
+   },
+   {
+    "engine": "3.0L twin-turbo flat-6 (394 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Carrera Cabriolet",
+    "price": 159200,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo flat-6 (480 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Carrera S",
+    "price": 165900,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo flat-6 (480 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Carrera 4S",
+    "price": 174700,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.6L flat-6 T-Hybrid (541 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Carrera GTS",
+    "price": 189600,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.0L twin-turbo flat-6 (480 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "Targa 4S",
+    "price": 190900,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.6L flat-6 T-Hybrid (541 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Carrera 4 GTS",
+    "price": 198400,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "4.0L naturally aspirated flat-6 (510 hp)",
+    "fuel": "Gasoline",
+    "fuelEconomyL100km": null,
+    "name": "GT3",
+    "price": 245300,
+    "priceType": "msrp",
+    "transmission": "6-speed manual / 7-speed PDK automatic"
+   },
+   {
+    "engine": "3.6L twin-turbo flat-6 T-Hybrid (701 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Turbo S",
+    "price": 289300,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   },
+   {
+    "engine": "3.6L twin-turbo flat-6 T-Hybrid (701 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "Turbo S Cabriolet",
+    "price": 304500,
+    "priceType": "msrp",
+    "transmission": "8-speed PDK automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "Pickup",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Stainless-steel exoskeleton body",
+   "Steer-by-wire with rear-wheel steering",
+   "Up to 523 km range (Premium AWD)",
+   "Powershare bidirectional charging",
+   "48-volt electrical architecture"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2024_Tesla_Cybertruck%2C_Moab_02.jpg/1024px-2024_Tesla_Cybertruck%2C_Moab_02.jpg",
+  "imageCredit": "A1C6",
+  "imageLicense": "CC0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck,_Moab_02.jpg",
+  "interiorCredit": "Mpelas199",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Tesla_Cybertruck_-_Interior_-_Tesla_Store_Athens_2024.jpg/1024px-Tesla_Cybertruck_-_Interior_-_Tesla_Store_Athens_2024.jpg",
+  "interiorLicense": "CC0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Tesla_Cybertruck_-_Interior_-_Tesla_Store_Athens_2024.jpg",
+  "keySpecs": {
+   "cargoL": 1897,
+   "engine": "Dual-motor electric (Premium AWD); tri-motor (Cyberbeast)",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": null,
+   "power": "600 hp (Premium AWD)",
+   "safetyRating": null,
+   "torque": null
+  },
+  "manufacturer": "Tesla",
+  "model": "Cybertruck",
+  "overview": "Tesla's stainless-steel electric pickup. Canada is offered only the two all-wheel-drive versions (the cheaper US rear-wheel-drive and Long Range versions are not sold here). Both tow up to 4,990 kg. Prices as listed by The Car Guide for Tesla Canada on 2026-11-14; Tesla's own Canadian pages do not render prices in text form.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (Tesla Canada's own pages were opened but do not render prices as readable text)",
+  "sourceUrl": "https://www.autotrader.ca/research/tesla/cybertruck/",
+  "status": "current",
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Dual-motor electric (600 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Premium AWD",
+    "price": 139990,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Tri-motor electric (845 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Cyberbeast",
+    "price": 167990,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD (B5); FWD on B4 trims",
+  "features": [
+   "Google built-in infotainment",
+   "Pilot Assist driver assistance",
+   "Pixel LED headlights (available)",
+   "Harman Kardon premium sound (available)",
+   "Panoramic roof (available)"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Volvo_XC40_1X7A6310.jpg/1024px-Volvo_XC40_1X7A6310.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Volvo_XC40_1X7A6310.jpg",
+  "interiorCredit": "Vauxford",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2018_Volvo_XC40_Interior.jpg/1024px-2018_Volvo_XC40_Interior.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC40_Interior.jpg",
+  "keySpecs": {
+   "cargoL": 452,
+   "engine": "2.0L turbocharged 4-cylinder mild hybrid (B5)",
+   "fuelEconomyL100km": 9.1,
+   "groundClearanceMm": 211,
+   "power": "247 hp (B5)",
+   "safetyRating": null,
+   "torque": "258 lb-ft (B5)"
+  },
+  "manufacturer": "Volvo",
+  "model": "XC40",
+  "overview": "Volvo's compact SUV with 48V mild-hybrid powertrains. Canadian prices verified for the B5 AWD trims (247 hp); the front-wheel-drive B4 trims (194 hp, 8.5 L/100 km combined) are also listed for 2026 but their prices were shown as N/A in the source, so they are not priced here.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (Volvo Canada does not publish a readable price list)",
+  "sourceUrl": "https://www.autotrader.ca/research/volvo/xc40/2026/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbocharged 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.1,
+    "name": "B5 AWD Core Dark Theme",
+    "price": 45650,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L turbocharged 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.1,
+    "name": "B5 AWD Plus Dark Theme",
+    "price": 51450,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L turbocharged 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.1,
+    "name": "B5 AWD Ultra Dark Theme",
+    "price": 56000,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L turbocharged 4-cylinder mild hybrid",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 9.1,
+    "name": "B5 AWD Ultra Black Edition",
+    "price": 57000,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "AWD",
+  "features": [
+   "Google built-in infotainment with 11.2-inch display",
+   "Pilot Assist driver assistance",
+   "Available air suspension",
+   "Available Bowers & Wilkins premium sound",
+   "Seven seats across three rows"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Hybrid",
+   "Plug-in Hybrid"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2025_Volvo_XC90_II_DSC_2665.jpg/1024px-2025_Volvo_XC90_II_DSC_2665.jpg",
+  "imageCredit": "Alexander Migl",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_2665.jpg",
+  "interiorCredit": "Ethan Llamas",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2024_Volvo_XC90_B6_Inscription_AWD_MHEV_dashboard%2C_06-21-2024.jpg/1024px-2024_Volvo_XC90_B6_Inscription_AWD_MHEV_dashboard%2C_06-21-2024.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:2024_Volvo_XC90_B6_Inscription_AWD_MHEV_dashboard,_06-21-2024.jpg",
+  "keySpecs": {
+   "cargoL": 414,
+   "engine": "2.0L turbocharged 4-cylinder mild hybrid (B5/B6); T8 plug-in hybrid available",
+   "fuelEconomyL100km": 10.4,
+   "groundClearanceMm": null,
+   "power": "247 hp (B5); 295 hp (B6); 455 hp (T8)",
+   "safetyRating": null,
+   "torque": "310 lb-ft (B6)"
+  },
+  "manufacturer": "Volvo",
+  "model": "XC90",
+  "overview": "Volvo's three-row flagship SUV, refreshed for 2025 and carried into 2026 with B5/B6 mild-hybrid and T8 plug-in hybrid powertrains. The source lists price ranges per trim level spanning powertrains; the variants below are the starting price of each trim/powertrain combination within those ranges.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 7,
+  "sourceName": "The Car Guide via AutoTrader Canada (Volvo Canada does not publish a readable price list)",
+  "sourceUrl": "https://www.autotrader.ca/research/volvo/xc90/2026/",
+  "status": "current",
+  "transmissions": [
+   "8-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "2.0L turbocharged 4-cylinder mild hybrid (247 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "B5 Core",
+    "price": 76950,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo/supercharged 4-cylinder mild hybrid (295 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 10.4,
+    "name": "B6 Plus",
+    "price": 79900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L turbo/supercharged 4-cylinder mild hybrid (295 hp)",
+    "fuel": "Hybrid",
+    "fuelEconomyL100km": 10.4,
+    "name": "B6 Ultra",
+    "price": 83900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L 4-cylinder plug-in hybrid (455 hp)",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "T8 Core",
+    "price": 88950,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L 4-cylinder plug-in hybrid (455 hp)",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "T8 Plus",
+    "price": 91900,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   },
+   {
+    "engine": "2.0L 4-cylinder plug-in hybrid (455 hp)",
+    "fuel": "Plug-in Hybrid",
+    "fuelEconomyL100km": null,
+    "name": "T8 Ultra",
+    "price": 96500,
+    "priceType": "msrp",
+    "transmission": "8-speed automatic"
+   }
+  ],
+  "year": 2026
+ },
+ {
+  "bodyType": "SUV",
+  "colours": [],
+  "driveTrain": "RWD (Single Motor) / AWD (Twin Motor Performance)",
+  "features": [
+   "Google built-in infotainment with 12.3-inch centre display",
+   "Up to 440 km range (Single Motor Extended Range)",
+   "DC fast charging up to 153 kW",
+   "Eligible for the federal EVAP rebate on qualifying trims",
+   "Harman Kardon soundbar audio (available)"
+  ],
+  "freightPdi": null,
+  "fuelTypes": [
+   "Electric"
+  ],
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Volvo_EX30_1X7A1945.jpg/1024px-Volvo_EX30_1X7A1945.jpg",
+  "imageCredit": "Alexander-93",
+  "imageLicense": "CC BY-SA 4.0",
+  "imagePage": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_1X7A1945.jpg",
+  "interiorCredit": "Damian B Oh",
+  "interiorImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Volvo_EX30_Ultra_SEA_Mist_%281%29.jpg/1024px-Volvo_EX30_Ultra_SEA_Mist_%281%29.jpg",
+  "interiorLicense": "CC BY-SA 4.0",
+  "interiorPage": "https://commons.wikimedia.org/wiki/File:Volvo_EX30_Ultra_SEA_Mist_(1).jpg",
+  "keySpecs": {
+   "cargoL": 318,
+   "engine": "Single-motor electric (RWD); Twin Motor Performance dual-motor available",
+   "fuelEconomyL100km": null,
+   "groundClearanceMm": 177,
+   "power": "268 hp (Single Motor)",
+   "safetyRating": null,
+   "torque": "253 lb-ft (Single Motor)"
+  },
+  "manufacturer": "Volvo",
+  "model": "EX30",
+  "overview": "Volvo's smallest electric SUV, built in Ghent, Belgium. Volvo Car Canada lowered EX30 MSRPs during 2026 (base cut from $49,950 to $44,000); the prices below are the current post-reduction figures. An EX30 Cross Country variant (from $49,000) is also offered for 2026.",
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "priceVerifiedDate": "2026-11-14",
+  "seating": 5,
+  "sourceName": "The Car Guide via AutoTrader Canada (current post-reduction MSRPs; Volvo Canada price cut reported by Empty Tank Canada, May 2026)",
+  "sourceUrl": "https://www.autotrader.ca/research/volvo/ex30/2026/",
+  "status": "current",
+  "transmissions": [
+   "Single-speed automatic"
+  ],
+  "variants": [
+   {
+    "engine": "Single-motor electric (268 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Core Single Motor Extended Range",
+    "price": 44000,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Single-motor electric (268 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Plus Single Motor Extended Range",
+    "price": 45000,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Single-motor electric (268 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Ultra Single Motor Extended Range",
+    "price": 46000,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric (422 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Plus Twin Motor Performance",
+    "price": 48000,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   },
+   {
+    "engine": "Dual-motor electric (422 hp)",
+    "fuel": "Electric",
+    "fuelEconomyL100km": null,
+    "name": "Ultra Twin Motor Performance",
+    "price": 49000,
+    "priceType": "msrp",
+    "transmission": "Single-speed automatic"
+   }
+  ],
+  "year": 2026
+ }
+]

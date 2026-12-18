@@ -1,0 +1,337 @@
+[
+ {
+  "manufacturer": "Chrysler",
+  "model": "Pacifica",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Minivan",
+  "seating": 7,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "FWD/AWD",
+  "overview": "Seven-passenger minivan built in Windsor, Ontario, powered by a 3.6L Pentastar V6 with a 9-speed automatic and front-wheel drive or available all-wheel drive. Canadian models seat seven (the 8-passenger layout is a US order-guide option only), and the Pinnacle is AWD-only in Canada. The plug-in hybrid was cancelled for 2026, so only the gasoline V6 is sold.",
+  "keySpecs": {
+   "engine": "3.6L Pentastar V6",
+   "power": "287 hp",
+   "torque": "262 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 10.6,
+   "cargoL": 914,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Stow 'n Go second- and third-row seating",
+   "10.1-inch Uconnect 5 touchscreen with wireless Apple CarPlay and Android Auto",
+   "Heated front seats and heated steering wheel",
+   "Adaptive cruise control and blind-spot monitoring"
+  ],
+  "variants": [
+   {
+    "name": "Select FWD",
+    "price": 54400,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 10.6
+   },
+   {
+    "name": "Select AWD",
+    "price": 59390,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 12.0
+   },
+   {
+    "name": "Limited FWD",
+    "price": 63400,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 10.6
+   },
+   {
+    "name": "Limited AWD",
+    "price": 69190,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 12.0
+   },
+   {
+    "name": "Pinnacle AWD",
+    "price": 76995,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 12.0
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "sourceName": "The Car Guide / Mont-Joli Chrysler (2026 Pacifica Canada pricing)",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/chrysler/pacifica/2026/specifications/select-fwd/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2295,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Dodge",
+  "model": "Durango",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "SUV",
+  "seating": 7,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Three-row midsize SUV with standard all-wheel drive in Canada. The base SXT is a two-row, 5-passenger model in Canada; GT trims and up add the third row and seat 7 (6 with optional second-row captain's chairs). Engines run from a 3.6L V6 through 5.7L and 6.4L HEMI V8s to the 710 hp supercharged SRT Hellcat; the R/T 392 returned for 2026 but no verified Canadian MSRP was published for it, so it is not priced below.",
+  "keySpecs": {
+   "engine": "3.6L Pentastar V6",
+   "power": "295 hp",
+   "torque": "260 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.9,
+   "cargoL": 487,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "10.1-inch Uconnect touchscreen with Apple CarPlay and Android Auto",
+   "Heated front seats and heated steering wheel",
+   "Blind-spot monitoring",
+   "Towing up to 3,946 kg with the HEMI V8"
+  ],
+  "variants": [
+   {
+    "name": "SXT",
+    "price": 60595,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.9
+   },
+   {
+    "name": "GT HEMI V8 Plus",
+    "price": 75395,
+    "priceType": "msrp",
+    "engine": "5.7L HEMI V8",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 14.3
+   },
+   {
+    "name": "SRT Hellcat Jailbreak",
+    "price": 134995,
+    "priceType": "msrp",
+    "engine": "6.2L supercharged HEMI V8",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "sourceName": "The Car Guide; SRT Hellcat Jailbreak price via AutoTrader.ca (The Car Guide data)",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/dodge/durango/2026/specifications/sxt/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2195,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Dodge",
+  "model": "Hornet",
+  "year": 2025,
+  "status": "discontinued",
+  "bodyType": "SUV",
+  "seating": 5,
+  "fuelTypes": [
+   "Gasoline",
+   "Plug-in Hybrid"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "AWD",
+  "overview": "Compact SUV built in Italy and sold in Canada for model years 2023-2025 with standard all-wheel drive. Production ended and Stellantis confirmed in January 2026 that the Hornet would not return (US tariffs and soft sales; 1,690 sold in Canada in 2025), so there is no 2026 model; the prices below are the last verified Canadian MSRPs. The R/T plug-in hybrid makes 288 hp and offers 53 km of electric range.",
+  "keySpecs": {
+   "engine": "2.0L turbocharged 4-cylinder",
+   "power": "268 hp",
+   "torque": "295 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": null,
+   "cargoL": 650,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Standard all-wheel drive",
+   "53 km of electric range (R/T plug-in hybrid)",
+   "Turbocharged power in every trim"
+  ],
+  "variants": [
+   {
+    "name": "GT AWD",
+    "price": 41495,
+    "priceType": "msrp",
+    "engine": "2.0L turbo",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "GT Plus AWD",
+    "price": 44385,
+    "priceType": "msrp",
+    "engine": "2.0L turbo",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "R/T PHEV AWD",
+    "price": 55995,
+    "priceType": "msrp",
+    "engine": "1.3L turbo plug-in hybrid",
+    "fuel": "Plug-in Hybrid",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "R/T Plus PHEV AWD",
+    "price": 60995,
+    "priceType": "msrp",
+    "engine": "1.3L turbo plug-in hybrid",
+    "fuel": "Plug-in Hybrid",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   }
+  ],
+  "priceNote": "Last Canadian MSRP (2025, final year on sale) before freight/PDI and taxes, as listed on source",
+  "sourceName": "Unhaggle",
+  "sourceUrl": "https://unhaggle.com/2025-Dodge-Hornet-Canada-Prices/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2195,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ },
+ {
+  "manufacturer": "Ram",
+  "model": "1500",
+  "year": 2026,
+  "status": "current",
+  "bodyType": "Pickup Truck",
+  "seating": 6,
+  "fuelTypes": [
+   "Gasoline"
+  ],
+  "transmissions": [
+   "Automatic"
+  ],
+  "driveTrain": "4x4",
+  "overview": "Full-size pickup sold in Canada in Quad Cab and Crew Cab form with four-wheel drive, seating up to six with a front bench seat. Engines are a 3.6L Pentastar V6 with eTorque (305 hp), 3.0L Hurricane twin-turbo sixes in 420 hp standard-output and 540 hp high-output forms, and the 5.7L HEMI V8 (395 hp), which returned for 2026. Canadian models carry a 10-year/160,000 km powertrain warranty, and towing reaches up to about 5,217 kg with the Hurricane engine.",
+  "keySpecs": {
+   "engine": "3.6L Pentastar V6 with eTorque",
+   "power": "305 hp",
+   "torque": "271 lb-ft",
+   "safetyRating": null,
+   "fuelEconomyL100km": 11.0,
+   "cargoL": 1736,
+   "groundClearanceMm": null
+  },
+  "features": [
+   "Uconnect 5 with available 14.5-inch touchscreen",
+   "Available 10.25-inch front passenger display",
+   "10-year/160,000 km powertrain warranty (Canada)",
+   "Class IV trailer hitch receiver"
+  ],
+  "variants": [
+   {
+    "name": "Tradesman",
+    "price": 55790,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6 eTorque",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Big Horn Quad Cab",
+    "price": 64095,
+    "priceType": "msrp",
+    "engine": "3.6L Pentastar V6 eTorque",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.0
+   },
+   {
+    "name": "Sport Crew Cab",
+    "price": 77395,
+    "priceType": "msrp",
+    "engine": "3.0L Hurricane twin-turbo",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.7
+   },
+   {
+    "name": "Rebel Crew Cab",
+    "price": 77895,
+    "priceType": "msrp",
+    "engine": "3.0L Hurricane twin-turbo",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 11.7
+   },
+   {
+    "name": "Laramie",
+    "price": 86109,
+    "priceType": "msrp",
+    "engine": "3.0L Hurricane twin-turbo",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Limited",
+    "price": 96140,
+    "priceType": "msrp",
+    "engine": "3.0L Hurricane twin-turbo",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": null
+   },
+   {
+    "name": "Tungsten Crew Cab",
+    "price": 109045,
+    "priceType": "msrp",
+    "engine": "3.0L Hurricane twin-turbo HO",
+    "fuel": "Gasoline",
+    "transmission": "Automatic",
+    "fuelEconomyL100km": 13.8
+   }
+  ],
+  "priceNote": "Base MSRP before freight/PDI and taxes, as listed on source",
+  "sourceName": "The Car Guide / Dunn Ram Trucks (confirmed Canadian MSRP)",
+  "sourceUrl": "https://www.guideautoweb.com/en/makes/ram/1500/2026/specifications/big-horn-quad-cab-6.4/",
+  "priceVerifiedDate": "2026-11-09",
+  "freightPdi": 2695,
+  "colors": [],
+  "colorsSourceName": "",
+  "colorsSourceUrl": ""
+ }
+]
